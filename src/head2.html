@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus IA Pharma</title>
+<link rel="icon" href="logo-icon.png">
+<meta name="claude:search" content="Plataforma de formación personal tipo Moodle sobre inteligencia artificial en la industria farmacéutica, con estética oscura en negro y rojo. Nueve módulos con lecciones largas, tests de 20 preguntas que rotan, avance bloqueado hasta aprobar, favoritos, glosario, bibliografía oficial y documentos en PDF. Aula virtual, campus online o máster autodidacta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,600;0,800;1,700;1,800&family=Manrope:wght@400;500;700;800&family=Anton&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--bg2:#141414;--card:#1e1e1e;--ink:#d6dcdc;--mut:#939393;--line:#3c3c3c;--vi:#ff3131;--mg:#ff3131;--ok:#3ddc84;--okb:rgba(61,220,132,.14);--ko:#ff3131;--kob:rgba(255,49,49,.14);--hd:Poppins,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .5em;font-family:var(--hd)}h1{font-size:clamp(34px,6vw,64px);font-weight:800;text-transform:uppercase}h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;font-style:italic}h2 em{color:var(--vi)}h3{font-family:Manrope,sans-serif;font-weight:800;font-size:19px;margin-top:1.5em}
+a{color:var(--vi)}button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--mg);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px clamp(14px,3vw,28px);max-width:1320px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--hd);font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:17px;line-height:1;color:var(--ink);text-decoration:none}
+.brand img{flex:none;display:block}
+.tabs{display:flex;gap:2px;flex-wrap:wrap;border:1.5px solid var(--line);border-radius:30px;padding:4px 10px}
+.tabs a{padding:6px 14px;border-radius:20px;color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;min-height:40px;display:inline-flex;align-items:center}
+.tabs a:hover{color:var(--vi)}.tabs a.on{color:var(--vi)}
+.gp{display:flex;align-items:center;gap:10px;margin-left:auto;min-width:170px}
+.bar{flex:1;height:8px;background:var(--line);border-radius:6px;overflow:hidden;min-width:80px}.bar i{display:block;height:100%;background:var(--vi);width:0}
+.gp b{font-size:13.5px;white-space:nowrap;font-weight:500}
+.menu{display:none;border:1px solid var(--line);background:var(--card);border-radius:8px;min-height:40px;padding:0 12px}
+.wrap{display:grid;grid-template-columns:290px minmax(0,1fr);max-width:1320px;margin:0 auto}
+nav.side{border-right:1px solid var(--line);padding:16px 12px;position:sticky;top:61px;align-self:start;max-height:calc(100vh - 61px);overflow:auto}
+nav.side a{display:flex;gap:9px;align-items:flex-start;padding:7px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.38}
+nav.side a:hover{background:var(--card)}nav.side a.on{background:var(--card);box-shadow:inset 3px 0 var(--vi);color:#fff}
+nav.side a.lk{color:var(--mut);opacity:.6}
+nav.side .mod{font-weight:600;margin-top:8px}nav.side .sub{padding-left:28px}
+.ck{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--line);display:inline-grid;place-items:center;font-size:10px;color:#fff;margin-top:1px}
+.ck.y{background:var(--ok);border-color:var(--ok)}.ck.p{border-color:var(--vi);background:linear-gradient(90deg,var(--vi) var(--p),transparent var(--p))}
+.ck.l{border:0;color:var(--mut);font-size:12px}
+main{padding:clamp(18px,4vw,44px);max-width:900px;width:100%}
+@media(max-width:960px){.wrap{grid-template-columns:1fr}.menu{display:inline-block}nav.side{display:none;position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}nav.side.open{display:block}.gp{order:5;width:100%;margin-left:0}}
+</style>
+<header class="top"><div class="in">
+<button class="menu" id="menuBtn" aria-expanded="false">Temario</button>
+<a class="brand" href="#inicio"><img src="logo-icon.png" width="40" height="40" alt=""><span>Campus IA <span style="color:var(--vi)">Pharma</span></span></a>
+<nav class="tabs" id="tabs" aria-label="Secciones"><a href="#inicio">Inicio</a><a href="#favoritos">Favoritos</a><a href="#glosario">Glosario</a><a href="#bibliografia">Bibliografía</a><a href="#ayuda">Ayuda</a></nav>
+<div class="gp"><div class="bar" aria-hidden="true"><i id="gbar"></i></div><b id="gtxt">Cargando…</b></div>
+</div></header>
+<div class="wrap">
+<nav class="side" id="side" aria-label="Temario"></nav>
+<main id="main"><p>Cargando la plataforma…</p></main>
+</div>
+<footer class="foot">© 2026 NexoraX Campus IA Pharma. Todos los derechos reservados.</footer>
+<style>
+.hero{text-align:center;padding:clamp(26px,5vw,56px) 0 clamp(20px,3vw,30px)}
+.hero h1{color:var(--ink);margin:0 auto .3em;max-width:16ch}.hero h1 .u{position:relative;display:inline-block}.hero h1 .u svg{position:absolute;left:-2%;bottom:-.18em;width:104%;height:.42em;overflow:visible}
+.hero p.lead{font-size:17px;color:var(--ink);max-width:58ch;margin:0 auto 22px}
+.band{overflow:hidden;background:var(--vi);color:#fff;margin:0 calc(-1*clamp(18px,4vw,44px)) 28px;padding:10px 0;white-space:nowrap}
+.band div{display:inline-flex;gap:40px;padding-left:40px;font-family:Anton,Impact,sans-serif;font-size:clamp(20px,2.6vw,28px);text-transform:uppercase;letter-spacing:.02em;animation:mq 40s linear infinite}
+.band span::after{content:"•";margin-left:40px}@keyframes mq{to{transform:translateX(-50%)}}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;justify-content:center}
+.pills span{font-size:13px;padding:6px 12px;border-radius:6px;border:1px solid var(--line);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 26px;border-radius:30px;border:0;background:var(--vi);color:#fff;font-family:var(--hd);font-weight:800;font-size:14.5px;text-transform:uppercase;letter-spacing:.02em;text-decoration:none}.btn::after{content:"→"}.btn.alt::after,.btn[disabled]::after{content:none}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.btn.alt:hover{border-color:var(--vi);color:var(--vi)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;gap:8px}
+.card:hover{border-color:var(--vi)}.card small{color:var(--mut);font-style:italic}.card .n{font-size:13px;font-weight:800;color:var(--vi);text-transform:uppercase;letter-spacing:.02em}.card .n::before{content:"→ "}.card strong{font-size:18px;font-weight:800;color:var(--ink)}
+.card.lk{opacity:.55}.card .bar{flex:none}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3.5vw,40px)}
+.lesson p{max-width:70ch}.ej{background:#272424;border-left:4px solid var(--vi);padding:14px 16px;border-radius:0 10px 10px 0;margin:18px 0}
+.crumb{font-size:13.5px;color:var(--mut);margin-bottom:10px}.crumb a{color:var(--mut)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:24px}
+.list{display:flex;flex-direction:column;gap:8px;margin:18px 0}
+.list a,.list div.it{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);text-decoration:none}
+.list a:hover{border-color:var(--vi)}.list .lk{opacity:.55}
+.head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.fav{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center}
+.fav svg{width:22px;height:22px;fill:none;stroke:var(--mut);stroke-width:2}.fav.on svg{fill:var(--mg);stroke:var(--mg)}
+.fav.sm{width:36px;height:36px}.fav.sm svg{width:18px;height:18px}
+.q{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}
+.q legend{font-weight:600;padding:0;margin-bottom:8px}.q fieldset{border:0;padding:0;margin:0}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:8px;cursor:pointer;min-height:44px;border:1.5px solid transparent}
+.q label:hover{background:color-mix(in srgb,var(--vi) 8%,transparent)}.q input{width:20px;height:20px;margin:3px 0 0;flex:none;accent-color:var(--vi)}
+.q.ok{border-color:var(--ok)}.q.ko{border-color:var(--ko)}
+.q label.good{background:var(--okb);border-color:var(--ok);font-weight:500}.q label.bad{background:var(--kob);border-color:var(--ko)}
+.q label .mk{margin-left:auto;font-size:13px;font-weight:600;white-space:nowrap}.q label.good .mk{color:var(--ok)}.q label.bad .mk{color:var(--ko)}
+.rat{margin:10px 0 0;padding:12px 14px;border-radius:10px;background:#272424;font-size:15px}
+.rat b{display:block;margin-bottom:2px}.rat.ok b{color:var(--ok)}.rat.ko b{color:var(--ko)}
+.score{font-family:var(--hd);font-size:clamp(44px,8vw,72px);font-weight:800;line-height:1}
+.score.ok{color:var(--ok)}.score.ko{color:var(--ko)}
+.task{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);min-height:44px;cursor:pointer}
+.task input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--vi)}
+.note{font-size:13.5px;color:var(--mut)}
+.lock{display:flex;gap:14px;align-items:center;padding:18px;border-radius:12px;border:1.5px dashed var(--line);margin:18px 0}
+.search{width:100%;min-height:48px;font:inherit;font-size:16px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.gl{display:grid;gap:8px;margin-top:16px}.gl .g{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.gl .g dt{font-weight:600}.gl .g dd{margin:2px 0 0;color:var(--mut)}.gl .g dl{margin:0;flex:1}
+.gplain{margin-top:18px;max-width:75ch}.gplain .gt{margin:0 0 12px;line-height:1.6}.gplain .gt b{color:#fff}
+.bib h3{margin-top:28px}.bib a.b{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0;text-decoration:none;color:var(--ink)}
+.bib a.b:hover{border-color:var(--vi)}.bib a.b small{display:block;color:var(--mut)}.bib a.b span{color:var(--vi);font-weight:500}
+.help h3{margin-top:26px}
+.foot{border-top:1px solid var(--line);padding:22px clamp(14px,3vw,28px);text-align:center;font-size:13px;color:var(--mut)}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--bg2);border:1px solid var(--line);padding:12px 18px;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.3);z-index:9;max-width:90vw}
+</style>
+<script>window.M=[];window.X={};window.Q2={};</script>
