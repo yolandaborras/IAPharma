@@ -38,13 +38,18 @@ l:[
 <h3>Precio y financiación</h3>
 <p>Una vez autorizado, la empresa solicita que el medicamento sea financiado por el sistema público. En España, el Ministerio de Sanidad decide si se incluye en la prestación farmacéutica y la Comisión Interministerial de Precios de los Medicamentos fija el precio. La decisión se apoya en informes de posicionamiento terapéutico, que comparan el nuevo medicamento con las alternativas disponibles, y en criterios de coste y efectividad. A escala europea, el reglamento de evaluación de tecnologías sanitarias introduce desde 2025 evaluaciones clínicas conjuntas para algunos medicamentos.</p>
 <p>Este proceso puede durar muchos meses y es decisivo para el negocio: un medicamento autorizado pero no financiado apenas se vende. Por eso los departamentos de Market Access generan mucha evidencia (incluida evidencia de vida real) y modelos económicos.</p>
+<h3>Los plazos reales y las diferencias entre comunidades</h3>
+<p>El camino tiene varias etapas, y cada una suma tiempo. Primero llega la autorización europea. Después, el registro en España ante la AEMPS. Luego, la decisión de precio y financiación del Ministerio. Pero la financiación nacional no es el final: cada comunidad autónoma, y a menudo cada hospital, evalúa el medicamento en sus propias comisiones y lo compra por sus procedimientos. Por eso un mismo medicamento financiado puede estar disponible en unas comunidades y no en otras, o en unos hospitales sí y en otros no dentro de la misma comunidad.</p>
+<p>Los datos oficiales del Ministerio de Sanidad muestran que el tramo nacional se está acortando. La mediana del tiempo entre la autorización europea y la financiación en España ha bajado de 544 días en el primer informe a 465 días en el de noviembre de 2026. Aun así, son más de quince meses. Mientras tanto, las comunidades usan vías excepcionales, como los medicamentos en situaciones especiales, para tratar a pacientes antes de la financiación: según el informe de junio de 2026, así se adquiere el 55,2 % de los medicamentos innovadores.</p>
+<p>El tramo autonómico se mide peor, porque no hay un indicador oficial por comunidad. La referencia más citada es un análisis de IQVIA de 2022, que midió cuánto tardan los hospitales de cada comunidad en registrar la primera venta de un medicamento nuevo desde su aprobación por la AEMPS. El resultado iba de unos 14 meses en Cataluña, la más rápida, a unos 21 en el País Vasco, Navarra y La Rioja. Andalucía rondaba los 17 meses y Madrid los 18. Son datos antiguos y parciales, pero ilustran la idea clave: el código postal del paciente influye en cuándo recibe un tratamiento.</p>
+<div class="ej"><strong>Ejemplo práctico.</strong> Una farmacéutica planifica el lanzamiento de un medicamento hospitalario. Si prevé ventas desde el día de la financiación nacional, se equivocará: necesita un calendario por comunidad, e incluso por hospital. Aquí la IA aporta valor real. Un modelo que cruce fechas de financiación, actas de comisiones autonómicas y datos de consumo hospitalario puede predecir cuándo empezará a usarse el medicamento en cada territorio y dónde conviene reforzar la evidencia.</div>
 <h3>La cadena de suministro</h3>
 <p>Desde la fábrica, los medicamentos pasan normalmente por <strong>almacenes del laboratorio</strong> y <strong>distribuidores mayoristas</strong>, que abastecen a miles de farmacias varias veces al día. Algunos productos requieren cadena de frío (refrigeración controlada) durante todo el trayecto. Toda la distribución se rige por las buenas prácticas de distribución (GDP).</p>
 <p>Para luchar contra las falsificaciones, la UE exige que la mayoría de medicamentos con receta lleven un <strong>identificador único</strong> en un código bidimensional y un dispositivo antimanipulación. La farmacia verifica cada envase contra un repositorio antes de dispensarlo. Es un ejemplo de cómo la trazabilidad está presente en toda la cadena.</p>
 <h3>Problemas de suministro</h3>
 <p>Las faltas de medicamentos son un problema frecuente y de gran impacto. Pueden deberse a problemas de fabricación, de materias primas, de demanda inesperada o de logística. Las agencias publican información sobre problemas de suministro y las empresas están obligadas a comunicarlos. La previsión de la demanda y la detección temprana de riesgos en la cadena son áreas donde los modelos predictivos aportan valor.</p>
 <h3>Los profesionales sanitarios como interlocutores</h3>
-<p>Médicos, farmacéuticos de hospital y de oficina, y enfermería son los principales interlocutores de la industria. La relación está muy regulada: los códigos de buenas prácticas de la industria limitan la hospitalidad, exigen transparencia en las transferencias de valor (por ejemplo, pagos por ponencias o asesorías) y separan la información científica de la promoción.</p>
+<p>Médicos, farmacéuticos de hospital y de oficina, y enfermería son los principales interlocutores de la industria. La relación está muy regulada: los códigos de buenas prácticas de la industria (en España, el <a href="https://www.codigofarmaindustria.es/" target="_blank" rel="noopener">Código de Buenas Prácticas de Farmaindustria</a>) limitan la hospitalidad, exigen transparencia en las transferencias de valor (por ejemplo, pagos por ponencias o asesorías) y separan la información científica de la promoción.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Imagina un proyecto para prever roturas de stock. Necesitarás datos de producción y almacenes de la empresa, pedidos de mayoristas, quizá datos de consumo hospitalario y avisos públicos de problemas de suministro. Cada fuente pertenece a un actor distinto de la cadena. Saber quién es quién te permite diseñar un proyecto realista desde la primera reunión.</div>
 <h3>Ideas clave</h3>
 <p>El paciente está al final de una cadena con muchos actores: prescriptores, dispensadores, pagadores y distribuidores. La financiación pública es tan decisiva como la autorización. Y la trazabilidad y la regulación están presentes en cada eslabón.</p>
@@ -66,7 +71,11 @@ l:[
 <h3>La jerarquía de la evidencia</h3>
 <p>De mayor a menor solidez, en general: revisiones sistemáticas y metaanálisis de ensayos aleatorizados, ensayos aleatorizados, estudios observacionales (de cohortes, de casos y controles), series de casos y opinión de expertos. Los estudios observacionales, como los de vida real, son muy valiosos para preguntas que los ensayos no pueden responder, pero tienen más riesgo de sesgo.</p>
 <h3>Sesgos frecuentes</h3>
-<p><strong>Sesgo de selección</strong>: los participantes no representan a la población. <strong>Confusión</strong>: un tercer factor explica la asociación observada. <strong>Sesgo de información</strong>: errores en cómo se miden las variables. <strong>Sesgo de publicación</strong>: se publican más los resultados positivos. Entender estos sesgos es muy útil para trabajar con IA, porque un modelo entrenado con datos sesgados reproduce el sesgo.</p>
+<p><strong>Sesgo de selección</strong>: los participantes no representan a la población.</p>
+<p><strong>Confusión</strong>: un tercer factor explica la asociación observada.</p>
+<p><strong>Sesgo de información</strong>: errores en cómo se miden las variables.</p>
+<p><strong>Sesgo de publicación</strong>: se publican más los resultados positivos.</p>
+<p>Entender estos sesgos es muy útil para trabajar con IA, porque un modelo entrenado con datos sesgados reproduce el sesgo.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Un hospital observa que los pacientes tratados con un medicamento tienen peor evolución. ¿El medicamento es perjudicial? No necesariamente: quizá se receta a los pacientes más graves. Eso es confusión por indicación. Un modelo de IA entrenado con esos datos podría "aprender" que el medicamento empeora a los pacientes, cuando en realidad está aprendiendo quién está más grave. Este ejemplo resume por qué la metodología importa tanto como el algoritmo.</div>
 <h3>Ideas clave</h3>
 <p>La evidencia se construye comparando grupos comparables, con variables y análisis fijados de antemano. Aleatorización, control y enmascaramiento protegen frente a los sesgos. Y la misma lógica de preespecificar y controlar sesgos se aplica a los modelos de IA que generan evidencia.</p>
@@ -76,19 +85,73 @@ l:[
 {id:"m0-l4",t:"Vocabulario esencial y siglas del sector",b:`
 <p>El sector farmacéutico habla con siglas, casi siempre en inglés. Esta lección es tu diccionario de referencia; vuelve a ella siempre que lo necesites. Están agrupadas por área para que sea más fácil recordarlas.</p>
 <h3>Organismos y normas</h3>
-<p><strong>EMA</strong>: Agencia Europea de Medicamentos. <strong>CHMP</strong>: comité de la EMA que evalúa medicamentos de uso humano. <strong>PRAC</strong>: comité de la EMA de farmacovigilancia. <strong>AEMPS</strong>: agencia española. <strong>FDA</strong>: agencia de Estados Unidos. <strong>ICH</strong>: consejo internacional que armoniza guías técnicas. <strong>EudraLex</strong>: colección de normas de medicamentos de la UE; su volumen 4 contiene las GMP. <strong>HTA</strong>: evaluación de tecnologías sanitarias.</p>
+<p><strong>EMA</strong>: Agencia Europea de Medicamentos.</p>
+<p><strong>CHMP</strong>: comité de la EMA que evalúa medicamentos de uso humano.</p>
+<p><strong>PRAC</strong>: comité de la EMA de farmacovigilancia.</p>
+<p><strong>AEMPS</strong>: agencia española.</p>
+<p><strong>FDA</strong>: agencia de Estados Unidos.</p>
+<p><strong>ICH</strong>: consejo internacional que armoniza guías técnicas.</p>
+<p><strong>EudraLex</strong>: colección de normas de medicamentos de la UE; su volumen 4 contiene las GMP.</p>
+<p><strong>HTA</strong>: evaluación de tecnologías sanitarias.</p>
 <h3>Buenas prácticas</h3>
-<p><strong>GxP</strong>: término genérico para todas las buenas prácticas. <strong>GLP</strong>: laboratorio. <strong>GCP</strong>: clínica. <strong>GMP</strong>: fabricación. <strong>GDP</strong>: distribución. <strong>GVP</strong>: farmacovigilancia. <strong>QA</strong>: garantía de calidad. <strong>QC</strong>: control de calidad (laboratorio que analiza). <strong>QP</strong>: persona cualificada que certifica los lotes. <strong>SOP</strong>: procedimiento normalizado de trabajo. <strong>CAPA</strong>: acción correctiva y preventiva. <strong>CSV</strong>: validación de sistemas informatizados.</p>
+<p><strong>GxP</strong>: término genérico para todas las buenas prácticas.</p>
+<p><strong>GLP</strong>: laboratorio.</p>
+<p><strong>GCP</strong>: clínica.</p>
+<p><strong>GMP</strong>: fabricación.</p>
+<p><strong>GDP</strong>: distribución.</p>
+<p><strong>GVP</strong>: farmacovigilancia.</p>
+<p><strong>QA</strong>: garantía de calidad.</p>
+<p><strong>QC</strong>: control de calidad (laboratorio que analiza).</p>
+<p><strong>QP</strong>: persona cualificada que certifica los lotes.</p>
+<p><strong>SOP</strong>: procedimiento normalizado de trabajo.</p>
+<p><strong>CAPA</strong>: acción correctiva y preventiva.</p>
+<p><strong>CSV</strong>: validación de sistemas informatizados.</p>
 <h3>Desarrollo clínico</h3>
-<p><strong>Promotor</strong> (sponsor): quien impulsa el ensayo. <strong>CRO</strong>: empresa que ejecuta ensayos por encargo. <strong>IP</strong>: investigador principal. <strong>CEIm</strong>: comité de ética de la investigación con medicamentos. <strong>CRF/eCRF</strong>: cuaderno de recogida de datos. <strong>EDC</strong>: sistema de captura electrónica de datos. <strong>CTMS</strong>: sistema de gestión de ensayos. <strong>TMF</strong>: archivo maestro del ensayo. <strong>CSR</strong>: informe final del estudio. <strong>SAE</strong>: acontecimiento adverso grave. <strong>CTIS</strong>: portal europeo de ensayos.</p>
+<p><strong>Promotor</strong> (sponsor): quien impulsa el ensayo.</p>
+<p><strong>CRO</strong>: empresa que ejecuta ensayos por encargo.</p>
+<p><strong>IP</strong>: investigador principal.</p>
+<p><strong>CEIm</strong>: comité de ética de la investigación con medicamentos.</p>
+<p><strong>CRF/eCRF</strong>: cuaderno de recogida de datos.</p>
+<p><strong>EDC</strong>: sistema de captura electrónica de datos.</p>
+<p><strong>CTMS</strong>: sistema de gestión de ensayos.</p>
+<p><strong>TMF</strong>: archivo maestro del ensayo.</p>
+<p><strong>CSR</strong>: informe final del estudio.</p>
+<p><strong>SAE</strong>: acontecimiento adverso grave.</p>
+<p><strong>CTIS</strong>: portal europeo de ensayos.</p>
 <h3>Regulatorio</h3>
-<p><strong>MA</strong>: autorización de comercialización. <strong>MAH</strong>: titular de la autorización. <strong>CTD/eCTD</strong>: formato del dosier de registro y su versión electrónica. <strong>SmPC</strong>: ficha técnica. <strong>PIL</strong>: prospecto. <strong>Variación</strong>: cambio en una autorización existente. <strong>EPAR</strong>: informe público europeo de evaluación. <strong>Asesoramiento científico</strong>: consulta formal a la agencia durante el desarrollo.</p>
+<p><strong>MA</strong>: autorización de comercialización.</p>
+<p><strong>MAH</strong>: titular de la autorización.</p>
+<p><strong>CTD/eCTD</strong>: formato del dosier de registro y su versión electrónica.</p>
+<p><strong>SmPC</strong>: ficha técnica.</p>
+<p><strong>PIL</strong>: prospecto.</p>
+<p><strong>Variación</strong>: cambio en una autorización existente.</p>
+<p><strong>EPAR</strong>: informe público europeo de evaluación.</p>
+<p><strong>Asesoramiento científico</strong>: consulta formal a la agencia durante el desarrollo.</p>
 <h3>Seguridad</h3>
-<p><strong>RAM/ADR</strong>: reacción adversa a medicamento. <strong>ICSR</strong>: notificación individual de caso. <strong>PSUR</strong>: informe periódico de seguridad. <strong>RMP</strong>: plan de gestión de riesgos. <strong>QPPV</strong>: responsable de farmacovigilancia en la UE. <strong>MedDRA</strong>: terminología médica regulatoria. <strong>Señal</strong>: posible nueva asociación que merece investigarse.</p>
+<p><strong>RAM/ADR</strong>: reacción adversa a medicamento.</p>
+<p><strong>ICSR</strong>: notificación individual de caso.</p>
+<p><strong>PSUR</strong>: informe periódico de seguridad.</p>
+<p><strong>RMP</strong>: plan de gestión de riesgos.</p>
+<p><strong>QPPV</strong>: responsable de farmacovigilancia en la UE.</p>
+<p><strong>MedDRA</strong>: terminología médica regulatoria.</p>
+<p><strong>Señal</strong>: posible nueva asociación que merece investigarse.</p>
 <h3>Datos</h3>
-<p><strong>CDISC</strong>: organización de estándares de datos clínicos; <strong>SDTM</strong> y <strong>ADaM</strong> son sus formatos principales. <strong>RWD/RWE</strong>: datos y evidencia de vida real. <strong>EHR</strong>: historia clínica electrónica. <strong>FHIR</strong>: estándar de interoperabilidad. <strong>OMOP</strong>: modelo común de datos para análisis. <strong>ALCOA+</strong>: principios de integridad de datos. <strong>LIMS</strong>: sistema de gestión del laboratorio. <strong>MES</strong>: sistema de ejecución de fabricación.</p>
+<p><strong>CDISC</strong>: organización de estándares de datos clínicos; <strong>SDTM</strong> y <strong>ADaM</strong> son sus formatos principales.</p>
+<p><strong>RWD/RWE</strong>: datos y evidencia de vida real.</p>
+<p><strong>EHR</strong>: historia clínica electrónica.</p>
+<p><strong>FHIR</strong>: estándar de interoperabilidad.</p>
+<p><strong>OMOP</strong>: modelo común de datos para análisis.</p>
+<p><strong>ALCOA+</strong>: principios de integridad de datos.</p>
+<p><strong>LIMS</strong>: sistema de gestión del laboratorio.</p>
+<p><strong>MES</strong>: sistema de ejecución de fabricación.</p>
 <h3>Negocio</h3>
-<p><strong>Pipeline</strong>: cartera de productos en desarrollo. <strong>Blockbuster</strong>: medicamento con ventas muy altas. <strong>Pérdida de exclusividad</strong> (LoE): fin de la protección, entrada de genéricos o biosimilares. <strong>Market Access</strong>: acceso al mercado. <strong>KOL</strong>: líder de opinión clínica. <strong>MSL</strong>: enlace científico de Medical Affairs con profesionales. <strong>Fuera de indicación</strong> (off-label): uso no recogido en la ficha técnica.</p>
+<p><strong>Pipeline</strong>: cartera de productos en desarrollo.</p>
+<p><strong>Blockbuster</strong>: medicamento con ventas muy altas.</p>
+<p><strong>Pérdida de exclusividad</strong> (LoE): fin de la protección, entrada de genéricos o biosimilares.</p>
+<p><strong>Market Access</strong>: acceso al mercado.</p>
+<p><strong>KOL</strong>: líder de opinión clínica.</p>
+<p><strong>MSL</strong>: enlace científico de Medical Affairs con profesionales.</p>
+<p><strong>Fuera de indicación</strong> (off-label): uso no recogido en la ficha técnica.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Lee esta frase de una reunión real: "El MAH debe incluir la nueva señal en el PSUR y valorar si actualiza el RMP y la SmPC mediante una variación". Traducción: el titular de la autorización debe incluir la posible nueva asociación de seguridad en el informe periódico y valorar si actualiza el plan de gestión de riesgos y la ficha técnica mediante un trámite de cambio. Si entiendes esto, ya puedes seguir una conversación de farmacovigilancia.</div>
 <h3>Cómo estudiar este vocabulario</h3>
 <p>No intentes memorizarlo todo de golpe. Vuelve a esta lección cada vez que una sigla te frene en los módulos siguientes. Al terminar el curso, haz la prueba de explicar en voz alta veinte siglas al azar: si puedes, dominas el idioma del sector.</p>
@@ -100,7 +163,7 @@ l:[
 <h3>Por qué la industria invierte en IA</h3>
 <p>Desarrollar un medicamento es largo, caro y con alta tasa de fracaso. A la vez, el sector genera enormes cantidades de datos y documentos, y opera con una fuerte presión de plazos y costes. La IA promete actuar sobre los tres frentes: decidir antes qué proyectos tienen futuro, hacer más eficientes los procesos y aprovechar mejor el conocimiento acumulado.</p>
 <h3>El mapa de oportunidades</h3>
-<p>Ordenado por la cadena de valor: <strong>investigación</strong> (análisis de datos científicos, priorización de hipótesis), <strong>desarrollo clínico</strong> (diseño de protocolos, selección de centros, reclutamiento, monitorización, redacción de documentos), <strong>regulatorio</strong> (preparación de dosieres, respuestas a agencias, vigilancia normativa), <strong>fabricación y calidad</strong> (mantenimiento predictivo, control de procesos, inspección visual, gestión de desviaciones), <strong>farmacovigilancia</strong> (procesamiento de casos, detección de señales), <strong>Medical Affairs y comercial</strong> (información médica, revisión de materiales, análisis de mercado) y <strong>funciones de soporte</strong> (legal, compras, recursos humanos, como en cualquier empresa).</p>
+<p>La IA tiene aplicaciones en toda la cadena de valor del medicamento, desde la investigación hasta las funciones de soporte. Pulsa cada eslabón del mapa para ver sus usos principales.</p>
 <h3>Qué tipo de IA se usa en cada sitio</h3>
 <p>El <strong>aprendizaje automático clásico</strong> (modelos predictivos sobre datos tabulares o series temporales) domina en fabricación, cadena de suministro y operaciones clínicas. La <strong>visión artificial</strong> se usa en inspección y en análisis de imágenes. La <strong>IA generativa y los agentes</strong> se han extendido rápidamente en todas las áreas documentales: regulatorio, clínica, farmacovigilancia, calidad y Medical Affairs. En investigación se usan además modelos científicos especializados.</p>
 <h3>Lo que frena la adopción</h3>

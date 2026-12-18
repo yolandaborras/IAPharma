@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Campus IA Pharma</title>
-<link rel="icon" href="logo-icon.png">
-<meta name="claude:search" content="Plataforma de formación personal tipo Moodle sobre inteligencia artificial en la industria farmacéutica, con estética oscura en negro y rojo. Nueve módulos con lecciones largas, tests de 20 preguntas que rotan, avance bloqueado hasta aprobar, favoritos, glosario, bibliografía oficial y documentos en PDF. Aula virtual, campus online o máster autodidacta.">
+<link rel="icon" href="logo-icon.png"><script>try{if(localStorage.getItem("campus-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+<meta name="claude:search" content="Plataforma de formación personal tipo Moodle sobre inteligencia artificial en la industria farmacéutica, con estética oscura en negro y rojo. Nueve módulos con lecciones largas, tests de 20 preguntas que rotan, avance bloqueado hasta aprobar, favoritos, glosario, bibliografía oficial y documentos en PDF. Aula virtual, campus online o programa avanzado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,600;0,800;1,700;1,800&family=Manrope:wght@400;500;700;800&family=Anton&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#000;--bg2:#141414;--card:#1e1e1e;--ink:#d6dcdc;--mut:#939393;--line:#3c3c3c;--vi:#ff3131;--mg:#ff3131;--ok:#3ddc84;--okb:rgba(61,220,132,.14);--ko:#ff3131;--kob:rgba(255,49,49,.14);--hd:Poppins,system-ui,sans-serif}
+:root{color-scheme:dark;--ej:#272424;--hi:#fff;--topbg:rgba(0,0,0,.92);--inp:#0d0d0d;--bar2:#d6dcdc;--bg:#000;--bg2:#141414;--card:#1e1e1e;--ink:#d6dcdc;--mut:#939393;--line:#3c3c3c;--vi:#ff3131;--mg:#ff3131;--ok:#3ddc84;--okb:rgba(61,220,132,.14);--ko:#ff3131;--kob:rgba(255,49,49,.14);--hd:Poppins,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.08;margin:0 0 .5em;font-family:var(--hd)}h1{font-size:clamp(34px,6vw,64px);font-weight:800;text-transform:uppercase}h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;font-style:italic}h2 em{color:var(--vi)}h3{font-family:Manrope,sans-serif;font-weight:800;font-size:19px;margin-top:1.5em}
@@ -20,34 +20,41 @@ a{color:var(--vi)}button{font:inherit;cursor:pointer;color:inherit}
 </head>
 <body>
 <style>
-.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:5;background:var(--topbg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .in{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px clamp(14px,3vw,28px);max-width:1320px;margin:0 auto}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--hd);font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:17px;line-height:1;color:var(--ink);text-decoration:none}
 .brand img{flex:none;display:block}
-.tabs{display:flex;gap:2px;flex-wrap:wrap;border:1.5px solid var(--line);border-radius:30px;padding:4px 10px}
+.tabs{display:flex;gap:2px;flex-wrap:wrap}
 .tabs a{padding:6px 14px;border-radius:20px;color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;min-height:40px;display:inline-flex;align-items:center}
 .tabs a:hover{color:var(--vi)}.tabs a.on{color:var(--vi)}
 .gp{display:flex;align-items:center;gap:10px;margin-left:auto;min-width:170px}
 .bar{flex:1;height:8px;background:var(--line);border-radius:6px;overflow:hidden;min-width:80px}.bar i{display:block;height:100%;background:var(--vi);width:0}
 .gp b{font-size:13.5px;white-space:nowrap;font-weight:500}
+.lng select{min-height:40px;font:inherit;font-size:14.5px;font-weight:500;background:transparent;color:var(--ink);border:0;padding:0 4px;cursor:pointer;-webkit-appearance:none;appearance:none}.lng select:hover{color:var(--vi)}.lng select:focus,.lng select:focus-visible{outline:none;box-shadow:none}.lng select:focus-visible{text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--vi)}.lng select option{background:var(--bg2);color:var(--ink)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.goog-te-banner-frame,.skiptranslate iframe{display:none!important}body{top:0!important}
+.sidetg{display:inline-grid;place-items:center;width:40px;height:40px;border:0;background:transparent;color:var(--mut);border-radius:8px}.sidetg:hover,.sidetg[aria-pressed=true]{color:var(--vi)}
+.wrap.nosb{grid-template-columns:minmax(0,1fr)}.wrap.nosb nav.side{display:none}.wrap.nosb main{margin:0 auto;max-width:1000px}
+.notes{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.notes h3{margin:0 0 4px}.notes textarea{width:100%;min-height:140px;margin-top:10px;font:inherit;font-size:16px;line-height:1.55;background:var(--inp);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;resize:vertical}.notes textarea:focus{outline:none;border-color:var(--vi)}
 .menu{display:none;border:1px solid var(--line);background:var(--card);border-radius:8px;min-height:40px;padding:0 12px}
 .wrap{display:grid;grid-template-columns:290px minmax(0,1fr);max-width:1320px;margin:0 auto}
 nav.side{border-right:1px solid var(--line);padding:16px 12px;position:sticky;top:61px;align-self:start;max-height:calc(100vh - 61px);overflow:auto}
 nav.side a{display:flex;gap:9px;align-items:flex-start;padding:7px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.38}
-nav.side a:hover{background:var(--card)}nav.side a.on{background:var(--card);box-shadow:inset 3px 0 var(--vi);color:#fff}
+nav.side a:hover{background:var(--card)}nav.side a.on{background:var(--card);box-shadow:inset 3px 0 var(--vi);color:var(--hi)}
 nav.side a.lk{color:var(--mut);opacity:.6}
 nav.side .mod{font-weight:600;margin-top:8px}nav.side .sub{padding-left:28px}
 .ck{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--line);display:inline-grid;place-items:center;font-size:10px;color:#fff;margin-top:1px}
 .ck.y{background:var(--ok);border-color:var(--ok)}.ck.p{border-color:var(--vi);background:linear-gradient(90deg,var(--vi) var(--p),transparent var(--p))}
 .ck.l{border:0;color:var(--mut);font-size:12px}
 main{padding:clamp(18px,4vw,44px);max-width:900px;width:100%}
-@media(max-width:960px){.wrap{grid-template-columns:1fr}.menu{display:inline-block}nav.side{display:none;position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}nav.side.open{display:block}.gp{order:5;width:100%;margin-left:0}}
+@media(max-width:960px){.wrap{grid-template-columns:1fr}.menu{display:inline-block}.sidetg{display:none}nav.side{display:none;position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}nav.side.open{display:block}.gp{order:5;width:100%;margin-left:0}}
 </style>
 <header class="top"><div class="in">
 <button class="menu" id="menuBtn" aria-expanded="false">Temario</button>
-<a class="brand" href="#inicio"><img src="logo-icon.png" width="40" height="40" alt=""><span>Campus IA <span style="color:var(--vi)">Pharma</span></span></a>
+<button class="sidetg" id="sideTg" aria-pressed="false" aria-label="Ocultar el menú lateral" title="Ocultar el menú lateral"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><line x1="9" y1="4" x2="9" y2="20" stroke="currentColor" stroke-width="2"/></svg></button>
+<a class="brand" href="#inicio"><img class="lg-d" src="logo-icon.png" width="40" height="40" alt=""><img class="lg-l" src="logo-icon-light.png" width="40" height="40" alt=""><span>Campus IA <span style="color:var(--vi)">Pharma</span></span></a>
 <nav class="tabs" id="tabs" aria-label="Secciones"><a href="#inicio">Inicio</a><a href="#favoritos">Favoritos</a><a href="#glosario">Glosario</a><a href="#bibliografia">Bibliografía</a><a href="#ayuda">Ayuda</a></nav>
-<div class="gp"><div class="bar" aria-hidden="true"><i id="gbar"></i></div><b id="gtxt">Cargando…</b></div>
+<label class="lng notranslate"><span class="sr">Idioma</span><select id="lang" aria-label="Idioma"></select></label><span id="trBusy" class="note notranslate" hidden>Traduciendo…</span>
+<div class="gp"><div class="bar" aria-hidden="true"><i id="gbar"></i></div><b id="gtxt">Cargando…</b><button class="thtg" id="thTg" type="button" aria-label="Cambiar a modo claro" title="Cambiar a modo claro"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
 </div></header>
 <div class="wrap">
 <nav class="side" id="side" aria-label="Temario"></nav>
@@ -56,7 +63,7 @@ main{padding:clamp(18px,4vw,44px);max-width:900px;width:100%}
 <footer class="foot">© 2026 NexoraX Campus IA Pharma. Todos los derechos reservados.</footer>
 <style>
 .hero{text-align:center;padding:clamp(26px,5vw,56px) 0 clamp(20px,3vw,30px)}
-.hero h1{color:var(--ink);margin:0 auto .3em;max-width:16ch}.hero h1 .u{position:relative;display:inline-block}.hero h1 .u svg{position:absolute;left:-2%;bottom:-.18em;width:104%;height:.42em;overflow:visible}
+.hero h1{color:var(--ink);margin:0 auto .3em;max-width:18ch}.hero h1 .u{position:relative;display:inline-block}.hero h1 .u svg{position:absolute;left:-2%;bottom:-.18em;width:104%;height:.42em;overflow:visible}
 .hero p.lead{font-size:17px;color:var(--ink);max-width:58ch;margin:0 auto 22px}
 .band{overflow:hidden;background:var(--vi);color:#fff;margin:0 calc(-1*clamp(18px,4vw,44px)) 28px;padding:10px 0;white-space:nowrap}
 .band div{display:inline-flex;gap:40px;padding-left:40px;font-family:Anton,Impact,sans-serif;font-size:clamp(20px,2.6vw,28px);text-transform:uppercase;letter-spacing:.02em;animation:mq 40s linear infinite}
@@ -71,7 +78,7 @@ main{padding:clamp(18px,4vw,44px);max-width:900px;width:100%}
 .card:hover{border-color:var(--vi)}.card small{color:var(--mut);font-style:italic}.card .n{font-size:13px;font-weight:800;color:var(--vi);text-transform:uppercase;letter-spacing:.02em}.card .n::before{content:"→ "}.card strong{font-size:18px;font-weight:800;color:var(--ink)}
 .card.lk{opacity:.55}.card .bar{flex:none}
 .lesson{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3.5vw,40px)}
-.lesson p{max-width:70ch}.ej{background:#272424;border-left:4px solid var(--vi);padding:14px 16px;border-radius:0 10px 10px 0;margin:18px 0}
+.lesson p{max-width:70ch}.ej{background:var(--ej);border-left:4px solid var(--vi);padding:14px 16px;border-radius:0 10px 10px 0;margin:18px 0}
 .crumb{font-size:13.5px;color:var(--mut);margin-bottom:10px}.crumb a{color:var(--mut)}
 .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:24px}
 .list{display:flex;flex-direction:column;gap:8px;margin:18px 0}
@@ -88,7 +95,7 @@ main{padding:clamp(18px,4vw,44px);max-width:900px;width:100%}
 .q.ok{border-color:var(--ok)}.q.ko{border-color:var(--ko)}
 .q label.good{background:var(--okb);border-color:var(--ok);font-weight:500}.q label.bad{background:var(--kob);border-color:var(--ko)}
 .q label .mk{margin-left:auto;font-size:13px;font-weight:600;white-space:nowrap}.q label.good .mk{color:var(--ok)}.q label.bad .mk{color:var(--ko)}
-.rat{margin:10px 0 0;padding:12px 14px;border-radius:10px;background:#272424;font-size:15px}
+.rat{margin:10px 0 0;padding:12px 14px;border-radius:10px;background:var(--ej);font-size:15px}
 .rat b{display:block;margin-bottom:2px}.rat.ok b{color:var(--ok)}.rat.ko b{color:var(--ko)}
 .score{font-family:var(--hd);font-size:clamp(44px,8vw,72px);font-weight:800;line-height:1}
 .score.ok{color:var(--ok)}.score.ko{color:var(--ko)}
@@ -99,11 +106,39 @@ main{padding:clamp(18px,4vw,44px);max-width:900px;width:100%}
 .search{width:100%;min-height:48px;font:inherit;font-size:16px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .gl{display:grid;gap:8px;margin-top:16px}.gl .g{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .gl .g dt{font-weight:600}.gl .g dd{margin:2px 0 0;color:var(--mut)}.gl .g dl{margin:0;flex:1}
-.gplain{margin-top:18px;max-width:75ch}.gplain .gt{margin:0 0 12px;line-height:1.6}.gplain .gt b{color:#fff}
-.bib h3{margin-top:28px}.bib a.b{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0;text-decoration:none;color:var(--ink)}
-.bib a.b:hover{border-color:var(--vi)}.bib a.b small{display:block;color:var(--mut)}.bib a.b span{color:var(--vi);font-weight:500}
+.gplain{margin-top:18px;max-width:75ch}.gplain .gt{margin:0 0 12px;line-height:1.6}.gplain .gt b{color:var(--hi)}.gplain .gt a.gl-a{color:var(--vi);font-weight:700;text-decoration:none;border-bottom:1px solid currentColor}.gplain .gt a.gl-a:hover{color:var(--hi)}
+.bib h3{margin-top:28px}.bib a.b{display:block;position:relative;padding:4px 0 4px 20px;margin:6px 0;text-decoration:none;color:var(--ink)}.bib a.b::before{content:"•";position:absolute;left:3px;top:3px;color:var(--vi);font-weight:800}
+.bib a.b:hover span{text-decoration:underline}.bib a.b small{display:block;color:var(--mut)}.bib a.b span{color:var(--vi);font-weight:500}
 .help h3{margin-top:26px}
 .foot{border-top:1px solid var(--line);padding:22px clamp(14px,3vw,28px);text-align:center;font-size:13px;color:var(--mut)}
+.cert{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);background:#fff;color:#141414;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.cert .cb{background:#000;display:grid;place-items:center;padding:24px;border-right:5px solid var(--vi)}.cert .cb img{width:100%;max-width:200px}
+.cert .cc{padding:clamp(18px,3vw,36px)}.cert p{margin:0 0 8px}.cert .ck2{color:var(--vi);font-family:var(--hd);font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:14px}
+.cert .cs{color:#5a5a5a;font-size:14px}.cert .cn{font-family:var(--hd);font-weight:800;font-size:clamp(26px,4vw,40px);line-height:1.1;border-bottom:3px solid var(--vi);display:inline-block;padding-bottom:4px;margin-bottom:14px}
+.cert .ct{font-size:15px;color:#333;max-width:62ch}.cert .cm{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 16px;font-size:13.5px;margin:14px 0;color:#333}.cert .cm b{color:var(--vi);margin-right:6px}
+.cert .cf{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #ddd;padding-top:12px;font-size:13px;color:#5a5a5a}.cert .cf b{color:#141414;font-size:15px}.cert .cl{font-size:11.5px;color:#767676;margin-top:12px}
+@media(max-width:700px){.cert{grid-template-columns:1fr}.cert .cb{border-right:0;border-bottom:5px solid var(--vi)}}
+.prep{position:fixed;right:18px;bottom:18px;z-index:10;width:min(420px,calc(100vw - 36px));background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 12px 40px rgba(0,0,0,.5)}.prep p{margin:8px 0}
+.fig{margin:24px 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--bg2)}
+.flow,.split{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}.split .col{display:flex;flex-direction:column;gap:8px;flex:1 1 150px}
+.fig .st{flex:1 1 120px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--vi);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.35}
+.fig .st b{display:block;color:var(--vi);font-family:var(--hd);font-size:13px;margin-bottom:2px}
+.fig .arr{align-self:center;color:var(--vi);font-weight:800;font-size:18px}
+.fig-cap{font-size:13px;color:var(--mut);margin:12px 0 0!important}
+.hb-t{font-size:13.5px;font-weight:700;margin:4px 0 10px!important}.hb-t+.hb{margin-bottom:18px}.hb{display:grid;grid-template-columns:minmax(120px,auto) minmax(0,1fr);gap:8px 14px;align-items:center;font-size:13.5px}.hb .hl{color:var(--mut)}.hb .hr{display:flex;align-items:center;gap:10px}.hb .hr i{display:block;height:14px;background:var(--bar2);border-radius:3px;flex:none}.hb .hr i.hi{background:var(--vi)}.hb .hr b{font-weight:700;white-space:nowrap}@media(max-width:600px){.hb{grid-template-columns:1fr;gap:2px}.hb .hr{margin-bottom:8px}}
+.lesson a{color:var(--vi);text-decoration:underline;text-underline-offset:3px}.figi .st{display:flex;flex-direction:column}.figi .ic{width:64px;height:64px;flex:none;color:var(--vi);margin:auto;padding:0;box-sizing:content-box}.figi .split>.st .ic{margin-top:auto;margin-bottom:auto}.figi .col .ic{width:48px;height:48px}.figi .st .ic{margin-top:14px}.lesson p,.lesson li,.lesson .ej,.lead,.note,.help p,.help li,.bib p,.bib li,p.gt,.cert p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}.fig p,.fig .fig-cap,.fig-cap{text-align:left!important;hyphens:manual}.pyi .pyb{font:inherit;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;text-align:center;max-width:100%;cursor:pointer;transition:border-color .15s,background .15s}.pyi .pyb:hover{border-color:var(--vi)}.pyi .pyb.top{background:var(--vi);color:#fff;border-color:var(--vi);font-weight:700}.pyi .pyb.on{outline:2px solid var(--hi);outline-offset:2px}.pyi .pyb:focus-visible{outline:2px solid var(--hi);outline-offset:2px}.pyp{margin-top:14px;border-left:3px solid var(--vi);padding:4px 0 4px 14px;min-height:48px}.pyp .pyh{color:var(--mut);font-size:14px;margin:0!important}.pyd{display:none;font-size:14.5px;line-height:1.55;text-align:justify;hyphens:auto}.pyd b{color:var(--hi)}.pyp.sel .pyh{display:none}.pyd.on{display:block}html[data-theme=light]{color-scheme:light;--bg:#f4f4f4;--bg2:#f1f1f1;--card:#fff;--ink:#1b1b1b;--mut:#5c5c5c;--line:#d9d9d9;--vi:#d81f1f;--mg:#d81f1f;--ok:#127a3e;--okb:rgba(18,122,62,.12);--ko:#c41a1a;--kob:rgba(216,31,31,.1);--ej:#fbefef;--hi:#000;--topbg:rgba(255,255,255,.94);--inp:#fff;--bar2:#9aa3a3}html[data-theme=light] .fig .st,html[data-theme=light] .pyr div,html[data-theme=light] .pyi .pyb{background:#fff}html[data-theme=light] .fig{background:#f6f6f6}html[data-theme=light] .cert{border-color:#d9d9d9}
+.lg-l{display:none!important}html[data-theme=light] .lg-d{display:none!important}html[data-theme=light] .lg-l{display:block!important}
+.thtg{flex:none;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;padding:0}.thtg:hover{border-color:var(--vi);color:var(--vi)}.thtg:focus-visible{outline:2px solid var(--vi);outline-offset:2px}.thtg svg{width:19px;height:19px}.thtg .sun{display:none}html[data-theme=light] .thtg .sun{display:block}html[data-theme=light] .thtg .moon{display:none}
+.vmap{display:flex;flex-direction:column;gap:10px}.vrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.vrow .arr{display:none}.vmap .vmb{min-width:0;hyphens:auto;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px;border-top:3px solid var(--vi);padding:10px 12px;line-height:1.3}.vmap .vmb b{color:var(--vi);font-family:var(--hd);font-size:13px}.vmap .vmb small{color:var(--mut);font-size:12px;margin-top:auto;padding-top:6px}.vmap .vsup{flex:none;width:100%;flex-direction:row;align-items:center;gap:10px;border-top:1px solid var(--line);border-left:3px solid var(--mut)}.vmap .vsup small{margin:0 0 0 auto;padding:0}.vmap .arr{align-self:center;color:var(--vi);font-weight:800}.vch{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.vch span{font-size:13.5px;border:1px solid var(--vi);border-radius:20px;padding:4px 12px}
+@media(max-width:700px){.vrow{grid-template-columns:repeat(2,minmax(0,1fr))}}.vch{position:relative}.vch .vtip{cursor:help}.vch .vtip:hover,.vch .vtip:focus{background:var(--vi);color:#fff;outline:none}.tipt{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:6;background:var(--card);color:var(--ink);border:1px solid var(--vi);border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.45;text-align:left;box-shadow:0 8px 24px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .15s,transform .15s;pointer-events:none}.vtip:hover .tipt,.vtip:focus .tipt{opacity:1;visibility:visible;transform:none}.pyd:has(.vtip){padding-bottom:4px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chips span{font-size:13px;border:1px solid var(--line);border-radius:20px;padding:4px 12px}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:6px}.pyr div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;text-align:center;font-size:14px;max-width:100%}.pyr .top{background:var(--vi);color:#fff;border-color:var(--vi);font-weight:700}
+.t22{border-collapse:collapse;font-size:14px;min-width:420px}.t22 th,.t22 td{border:1px solid var(--line);padding:10px 14px;text-align:left}.t22 td{background:var(--card)}.t22 td b{color:var(--vi)}
+.vm{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center}.vm .vv{font-size:12px;color:var(--mut);text-align:center}.vm .vb{grid-column:1/-1;text-align:center;border-top-color:var(--ink)}
+.tree{display:flex;flex-direction:column;gap:8px}.tree .br{margin-left:22px;padding:8px 12px;border-left:2px solid var(--line);font-size:14px}.tree .si,.tree .no{display:inline-block;font-weight:800;margin-right:8px;font-size:12px;padding:1px 8px;border-radius:10px}.tree .si{background:var(--okb);color:var(--ok)}.tree .no{background:var(--kob);color:var(--ko)}
+.rm{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:6px;font-size:13.5px;text-align:center}.rm span{padding:10px 6px;border-radius:8px}.rm .h{color:var(--mut);font-size:12.5px}.rm .v{text-align:right}.rm .r1{background:rgba(61,220,132,.16)}.rm .r2{background:rgba(255,190,60,.18)}.rm .r3{background:rgba(255,49,49,.25);font-weight:700}
+.q22{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:8px;font-size:14px}.q22 .ax{color:var(--mut);font-size:12.5px;align-self:center;text-align:center}.q22 div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}.q22 div b{display:block}.q22 .qb{border-color:var(--vi);background:rgba(255,49,49,.12)}
+.stack{display:flex;flex-direction:column;gap:6px}.stack .st,.tree .st{flex:none}
+@media(max-width:600px){.fig .arr{width:100%;text-align:center;transform:rotate(90deg)}.vm{grid-template-columns:1fr}.vm .vv{display:none}}
 .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--bg2);border:1px solid var(--line);padding:12px 18px;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.3);z-index:9;max-width:90vw}
 </style>
 <script>window.M=[];window.X={};window.Q2={};</script>
@@ -148,13 +183,18 @@ l:[
 <h3>Precio y financiación</h3>
 <p>Una vez autorizado, la empresa solicita que el medicamento sea financiado por el sistema público. En España, el Ministerio de Sanidad decide si se incluye en la prestación farmacéutica y la Comisión Interministerial de Precios de los Medicamentos fija el precio. La decisión se apoya en informes de posicionamiento terapéutico, que comparan el nuevo medicamento con las alternativas disponibles, y en criterios de coste y efectividad. A escala europea, el reglamento de evaluación de tecnologías sanitarias introduce desde 2025 evaluaciones clínicas conjuntas para algunos medicamentos.</p>
 <p>Este proceso puede durar muchos meses y es decisivo para el negocio: un medicamento autorizado pero no financiado apenas se vende. Por eso los departamentos de Market Access generan mucha evidencia (incluida evidencia de vida real) y modelos económicos.</p>
+<h3>Los plazos reales y las diferencias entre comunidades</h3>
+<p>El camino tiene varias etapas, y cada una suma tiempo. Primero llega la autorización europea. Después, el registro en España ante la AEMPS. Luego, la decisión de precio y financiación del Ministerio. Pero la financiación nacional no es el final: cada comunidad autónoma, y a menudo cada hospital, evalúa el medicamento en sus propias comisiones y lo compra por sus procedimientos. Por eso un mismo medicamento financiado puede estar disponible en unas comunidades y no en otras, o en unos hospitales sí y en otros no dentro de la misma comunidad.</p>
+<p>Los datos oficiales del Ministerio de Sanidad muestran que el tramo nacional se está acortando. La mediana del tiempo entre la autorización europea y la financiación en España ha bajado de 544 días en el primer informe a 465 días en el de noviembre de 2026. Aun así, son más de quince meses. Mientras tanto, las comunidades usan vías excepcionales, como los medicamentos en situaciones especiales, para tratar a pacientes antes de la financiación: según el informe de junio de 2026, así se adquiere el 55,2 % de los medicamentos innovadores.</p>
+<p>El tramo autonómico se mide peor, porque no hay un indicador oficial por comunidad. La referencia más citada es un análisis de IQVIA de 2022, que midió cuánto tardan los hospitales de cada comunidad en registrar la primera venta de un medicamento nuevo desde su aprobación por la AEMPS. El resultado iba de unos 14 meses en Cataluña, la más rápida, a unos 21 en el País Vasco, Navarra y La Rioja. Andalucía rondaba los 17 meses y Madrid los 18. Son datos antiguos y parciales, pero ilustran la idea clave: el código postal del paciente influye en cuándo recibe un tratamiento.</p>
+<div class="ej"><strong>Ejemplo práctico.</strong> Una farmacéutica planifica el lanzamiento de un medicamento hospitalario. Si prevé ventas desde el día de la financiación nacional, se equivocará: necesita un calendario por comunidad, e incluso por hospital. Aquí la IA aporta valor real. Un modelo que cruce fechas de financiación, actas de comisiones autonómicas y datos de consumo hospitalario puede predecir cuándo empezará a usarse el medicamento en cada territorio y dónde conviene reforzar la evidencia.</div>
 <h3>La cadena de suministro</h3>
 <p>Desde la fábrica, los medicamentos pasan normalmente por <strong>almacenes del laboratorio</strong> y <strong>distribuidores mayoristas</strong>, que abastecen a miles de farmacias varias veces al día. Algunos productos requieren cadena de frío (refrigeración controlada) durante todo el trayecto. Toda la distribución se rige por las buenas prácticas de distribución (GDP).</p>
 <p>Para luchar contra las falsificaciones, la UE exige que la mayoría de medicamentos con receta lleven un <strong>identificador único</strong> en un código bidimensional y un dispositivo antimanipulación. La farmacia verifica cada envase contra un repositorio antes de dispensarlo. Es un ejemplo de cómo la trazabilidad está presente en toda la cadena.</p>
 <h3>Problemas de suministro</h3>
 <p>Las faltas de medicamentos son un problema frecuente y de gran impacto. Pueden deberse a problemas de fabricación, de materias primas, de demanda inesperada o de logística. Las agencias publican información sobre problemas de suministro y las empresas están obligadas a comunicarlos. La previsión de la demanda y la detección temprana de riesgos en la cadena son áreas donde los modelos predictivos aportan valor.</p>
 <h3>Los profesionales sanitarios como interlocutores</h3>
-<p>Médicos, farmacéuticos de hospital y de oficina, y enfermería son los principales interlocutores de la industria. La relación está muy regulada: los códigos de buenas prácticas de la industria limitan la hospitalidad, exigen transparencia en las transferencias de valor (por ejemplo, pagos por ponencias o asesorías) y separan la información científica de la promoción.</p>
+<p>Médicos, farmacéuticos de hospital y de oficina, y enfermería son los principales interlocutores de la industria. La relación está muy regulada: los códigos de buenas prácticas de la industria (en España, el <a href="https://www.codigofarmaindustria.es/" target="_blank" rel="noopener">Código de Buenas Prácticas de Farmaindustria</a>) limitan la hospitalidad, exigen transparencia en las transferencias de valor (por ejemplo, pagos por ponencias o asesorías) y separan la información científica de la promoción.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Imagina un proyecto para prever roturas de stock. Necesitarás datos de producción y almacenes de la empresa, pedidos de mayoristas, quizá datos de consumo hospitalario y avisos públicos de problemas de suministro. Cada fuente pertenece a un actor distinto de la cadena. Saber quién es quién te permite diseñar un proyecto realista desde la primera reunión.</div>
 <h3>Ideas clave</h3>
 <p>El paciente está al final de una cadena con muchos actores: prescriptores, dispensadores, pagadores y distribuidores. La financiación pública es tan decisiva como la autorización. Y la trazabilidad y la regulación están presentes en cada eslabón.</p>
@@ -176,7 +216,11 @@ l:[
 <h3>La jerarquía de la evidencia</h3>
 <p>De mayor a menor solidez, en general: revisiones sistemáticas y metaanálisis de ensayos aleatorizados, ensayos aleatorizados, estudios observacionales (de cohortes, de casos y controles), series de casos y opinión de expertos. Los estudios observacionales, como los de vida real, son muy valiosos para preguntas que los ensayos no pueden responder, pero tienen más riesgo de sesgo.</p>
 <h3>Sesgos frecuentes</h3>
-<p><strong>Sesgo de selección</strong>: los participantes no representan a la población. <strong>Confusión</strong>: un tercer factor explica la asociación observada. <strong>Sesgo de información</strong>: errores en cómo se miden las variables. <strong>Sesgo de publicación</strong>: se publican más los resultados positivos. Entender estos sesgos es muy útil para trabajar con IA, porque un modelo entrenado con datos sesgados reproduce el sesgo.</p>
+<p><strong>Sesgo de selección</strong>: los participantes no representan a la población.</p>
+<p><strong>Confusión</strong>: un tercer factor explica la asociación observada.</p>
+<p><strong>Sesgo de información</strong>: errores en cómo se miden las variables.</p>
+<p><strong>Sesgo de publicación</strong>: se publican más los resultados positivos.</p>
+<p>Entender estos sesgos es muy útil para trabajar con IA, porque un modelo entrenado con datos sesgados reproduce el sesgo.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Un hospital observa que los pacientes tratados con un medicamento tienen peor evolución. ¿El medicamento es perjudicial? No necesariamente: quizá se receta a los pacientes más graves. Eso es confusión por indicación. Un modelo de IA entrenado con esos datos podría "aprender" que el medicamento empeora a los pacientes, cuando en realidad está aprendiendo quién está más grave. Este ejemplo resume por qué la metodología importa tanto como el algoritmo.</div>
 <h3>Ideas clave</h3>
 <p>La evidencia se construye comparando grupos comparables, con variables y análisis fijados de antemano. Aleatorización, control y enmascaramiento protegen frente a los sesgos. Y la misma lógica de preespecificar y controlar sesgos se aplica a los modelos de IA que generan evidencia.</p>
@@ -186,19 +230,73 @@ l:[
 {id:"m0-l4",t:"Vocabulario esencial y siglas del sector",b:`
 <p>El sector farmacéutico habla con siglas, casi siempre en inglés. Esta lección es tu diccionario de referencia; vuelve a ella siempre que lo necesites. Están agrupadas por área para que sea más fácil recordarlas.</p>
 <h3>Organismos y normas</h3>
-<p><strong>EMA</strong>: Agencia Europea de Medicamentos. <strong>CHMP</strong>: comité de la EMA que evalúa medicamentos de uso humano. <strong>PRAC</strong>: comité de la EMA de farmacovigilancia. <strong>AEMPS</strong>: agencia española. <strong>FDA</strong>: agencia de Estados Unidos. <strong>ICH</strong>: consejo internacional que armoniza guías técnicas. <strong>EudraLex</strong>: colección de normas de medicamentos de la UE; su volumen 4 contiene las GMP. <strong>HTA</strong>: evaluación de tecnologías sanitarias.</p>
+<p><strong>EMA</strong>: Agencia Europea de Medicamentos.</p>
+<p><strong>CHMP</strong>: comité de la EMA que evalúa medicamentos de uso humano.</p>
+<p><strong>PRAC</strong>: comité de la EMA de farmacovigilancia.</p>
+<p><strong>AEMPS</strong>: agencia española.</p>
+<p><strong>FDA</strong>: agencia de Estados Unidos.</p>
+<p><strong>ICH</strong>: consejo internacional que armoniza guías técnicas.</p>
+<p><strong>EudraLex</strong>: colección de normas de medicamentos de la UE; su volumen 4 contiene las GMP.</p>
+<p><strong>HTA</strong>: evaluación de tecnologías sanitarias.</p>
 <h3>Buenas prácticas</h3>
-<p><strong>GxP</strong>: término genérico para todas las buenas prácticas. <strong>GLP</strong>: laboratorio. <strong>GCP</strong>: clínica. <strong>GMP</strong>: fabricación. <strong>GDP</strong>: distribución. <strong>GVP</strong>: farmacovigilancia. <strong>QA</strong>: garantía de calidad. <strong>QC</strong>: control de calidad (laboratorio que analiza). <strong>QP</strong>: persona cualificada que certifica los lotes. <strong>SOP</strong>: procedimiento normalizado de trabajo. <strong>CAPA</strong>: acción correctiva y preventiva. <strong>CSV</strong>: validación de sistemas informatizados.</p>
+<p><strong>GxP</strong>: término genérico para todas las buenas prácticas.</p>
+<p><strong>GLP</strong>: laboratorio.</p>
+<p><strong>GCP</strong>: clínica.</p>
+<p><strong>GMP</strong>: fabricación.</p>
+<p><strong>GDP</strong>: distribución.</p>
+<p><strong>GVP</strong>: farmacovigilancia.</p>
+<p><strong>QA</strong>: garantía de calidad.</p>
+<p><strong>QC</strong>: control de calidad (laboratorio que analiza).</p>
+<p><strong>QP</strong>: persona cualificada que certifica los lotes.</p>
+<p><strong>SOP</strong>: procedimiento normalizado de trabajo.</p>
+<p><strong>CAPA</strong>: acción correctiva y preventiva.</p>
+<p><strong>CSV</strong>: validación de sistemas informatizados.</p>
 <h3>Desarrollo clínico</h3>
-<p><strong>Promotor</strong> (sponsor): quien impulsa el ensayo. <strong>CRO</strong>: empresa que ejecuta ensayos por encargo. <strong>IP</strong>: investigador principal. <strong>CEIm</strong>: comité de ética de la investigación con medicamentos. <strong>CRF/eCRF</strong>: cuaderno de recogida de datos. <strong>EDC</strong>: sistema de captura electrónica de datos. <strong>CTMS</strong>: sistema de gestión de ensayos. <strong>TMF</strong>: archivo maestro del ensayo. <strong>CSR</strong>: informe final del estudio. <strong>SAE</strong>: acontecimiento adverso grave. <strong>CTIS</strong>: portal europeo de ensayos.</p>
+<p><strong>Promotor</strong> (sponsor): quien impulsa el ensayo.</p>
+<p><strong>CRO</strong>: empresa que ejecuta ensayos por encargo.</p>
+<p><strong>IP</strong>: investigador principal.</p>
+<p><strong>CEIm</strong>: comité de ética de la investigación con medicamentos.</p>
+<p><strong>CRF/eCRF</strong>: cuaderno de recogida de datos.</p>
+<p><strong>EDC</strong>: sistema de captura electrónica de datos.</p>
+<p><strong>CTMS</strong>: sistema de gestión de ensayos.</p>
+<p><strong>TMF</strong>: archivo maestro del ensayo.</p>
+<p><strong>CSR</strong>: informe final del estudio.</p>
+<p><strong>SAE</strong>: acontecimiento adverso grave.</p>
+<p><strong>CTIS</strong>: portal europeo de ensayos.</p>
 <h3>Regulatorio</h3>
-<p><strong>MA</strong>: autorización de comercialización. <strong>MAH</strong>: titular de la autorización. <strong>CTD/eCTD</strong>: formato del dosier de registro y su versión electrónica. <strong>SmPC</strong>: ficha técnica. <strong>PIL</strong>: prospecto. <strong>Variación</strong>: cambio en una autorización existente. <strong>EPAR</strong>: informe público europeo de evaluación. <strong>Asesoramiento científico</strong>: consulta formal a la agencia durante el desarrollo.</p>
+<p><strong>MA</strong>: autorización de comercialización.</p>
+<p><strong>MAH</strong>: titular de la autorización.</p>
+<p><strong>CTD/eCTD</strong>: formato del dosier de registro y su versión electrónica.</p>
+<p><strong>SmPC</strong>: ficha técnica.</p>
+<p><strong>PIL</strong>: prospecto.</p>
+<p><strong>Variación</strong>: cambio en una autorización existente.</p>
+<p><strong>EPAR</strong>: informe público europeo de evaluación.</p>
+<p><strong>Asesoramiento científico</strong>: consulta formal a la agencia durante el desarrollo.</p>
 <h3>Seguridad</h3>
-<p><strong>RAM/ADR</strong>: reacción adversa a medicamento. <strong>ICSR</strong>: notificación individual de caso. <strong>PSUR</strong>: informe periódico de seguridad. <strong>RMP</strong>: plan de gestión de riesgos. <strong>QPPV</strong>: responsable de farmacovigilancia en la UE. <strong>MedDRA</strong>: terminología médica regulatoria. <strong>Señal</strong>: posible nueva asociación que merece investigarse.</p>
+<p><strong>RAM/ADR</strong>: reacción adversa a medicamento.</p>
+<p><strong>ICSR</strong>: notificación individual de caso.</p>
+<p><strong>PSUR</strong>: informe periódico de seguridad.</p>
+<p><strong>RMP</strong>: plan de gestión de riesgos.</p>
+<p><strong>QPPV</strong>: responsable de farmacovigilancia en la UE.</p>
+<p><strong>MedDRA</strong>: terminología médica regulatoria.</p>
+<p><strong>Señal</strong>: posible nueva asociación que merece investigarse.</p>
 <h3>Datos</h3>
-<p><strong>CDISC</strong>: organización de estándares de datos clínicos; <strong>SDTM</strong> y <strong>ADaM</strong> son sus formatos principales. <strong>RWD/RWE</strong>: datos y evidencia de vida real. <strong>EHR</strong>: historia clínica electrónica. <strong>FHIR</strong>: estándar de interoperabilidad. <strong>OMOP</strong>: modelo común de datos para análisis. <strong>ALCOA+</strong>: principios de integridad de datos. <strong>LIMS</strong>: sistema de gestión del laboratorio. <strong>MES</strong>: sistema de ejecución de fabricación.</p>
+<p><strong>CDISC</strong>: organización de estándares de datos clínicos; <strong>SDTM</strong> y <strong>ADaM</strong> son sus formatos principales.</p>
+<p><strong>RWD/RWE</strong>: datos y evidencia de vida real.</p>
+<p><strong>EHR</strong>: historia clínica electrónica.</p>
+<p><strong>FHIR</strong>: estándar de interoperabilidad.</p>
+<p><strong>OMOP</strong>: modelo común de datos para análisis.</p>
+<p><strong>ALCOA+</strong>: principios de integridad de datos.</p>
+<p><strong>LIMS</strong>: sistema de gestión del laboratorio.</p>
+<p><strong>MES</strong>: sistema de ejecución de fabricación.</p>
 <h3>Negocio</h3>
-<p><strong>Pipeline</strong>: cartera de productos en desarrollo. <strong>Blockbuster</strong>: medicamento con ventas muy altas. <strong>Pérdida de exclusividad</strong> (LoE): fin de la protección, entrada de genéricos o biosimilares. <strong>Market Access</strong>: acceso al mercado. <strong>KOL</strong>: líder de opinión clínica. <strong>MSL</strong>: enlace científico de Medical Affairs con profesionales. <strong>Fuera de indicación</strong> (off-label): uso no recogido en la ficha técnica.</p>
+<p><strong>Pipeline</strong>: cartera de productos en desarrollo.</p>
+<p><strong>Blockbuster</strong>: medicamento con ventas muy altas.</p>
+<p><strong>Pérdida de exclusividad</strong> (LoE): fin de la protección, entrada de genéricos o biosimilares.</p>
+<p><strong>Market Access</strong>: acceso al mercado.</p>
+<p><strong>KOL</strong>: líder de opinión clínica.</p>
+<p><strong>MSL</strong>: enlace científico de Medical Affairs con profesionales.</p>
+<p><strong>Fuera de indicación</strong> (off-label): uso no recogido en la ficha técnica.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Lee esta frase de una reunión real: "El MAH debe incluir la nueva señal en el PSUR y valorar si actualiza el RMP y la SmPC mediante una variación". Traducción: el titular de la autorización debe incluir la posible nueva asociación de seguridad en el informe periódico y valorar si actualiza el plan de gestión de riesgos y la ficha técnica mediante un trámite de cambio. Si entiendes esto, ya puedes seguir una conversación de farmacovigilancia.</div>
 <h3>Cómo estudiar este vocabulario</h3>
 <p>No intentes memorizarlo todo de golpe. Vuelve a esta lección cada vez que una sigla te frene en los módulos siguientes. Al terminar el curso, haz la prueba de explicar en voz alta veinte siglas al azar: si puedes, dominas el idioma del sector.</p>
@@ -210,7 +308,7 @@ l:[
 <h3>Por qué la industria invierte en IA</h3>
 <p>Desarrollar un medicamento es largo, caro y con alta tasa de fracaso. A la vez, el sector genera enormes cantidades de datos y documentos, y opera con una fuerte presión de plazos y costes. La IA promete actuar sobre los tres frentes: decidir antes qué proyectos tienen futuro, hacer más eficientes los procesos y aprovechar mejor el conocimiento acumulado.</p>
 <h3>El mapa de oportunidades</h3>
-<p>Ordenado por la cadena de valor: <strong>investigación</strong> (análisis de datos científicos, priorización de hipótesis), <strong>desarrollo clínico</strong> (diseño de protocolos, selección de centros, reclutamiento, monitorización, redacción de documentos), <strong>regulatorio</strong> (preparación de dosieres, respuestas a agencias, vigilancia normativa), <strong>fabricación y calidad</strong> (mantenimiento predictivo, control de procesos, inspección visual, gestión de desviaciones), <strong>farmacovigilancia</strong> (procesamiento de casos, detección de señales), <strong>Medical Affairs y comercial</strong> (información médica, revisión de materiales, análisis de mercado) y <strong>funciones de soporte</strong> (legal, compras, recursos humanos, como en cualquier empresa).</p>
+<p>La IA tiene aplicaciones en toda la cadena de valor del medicamento, desde la investigación hasta las funciones de soporte. Pulsa cada eslabón del mapa para ver sus usos principales.</p>
 <h3>Qué tipo de IA se usa en cada sitio</h3>
 <p>El <strong>aprendizaje automático clásico</strong> (modelos predictivos sobre datos tabulares o series temporales) domina en fabricación, cadena de suministro y operaciones clínicas. La <strong>visión artificial</strong> se usa en inspección y en análisis de imágenes. La <strong>IA generativa y los agentes</strong> se han extendido rápidamente en todas las áreas documentales: regulatorio, clínica, farmacovigilancia, calidad y Medical Affairs. En investigación se usan además modelos científicos especializados.</p>
 <h3>Lo que frena la adopción</h3>
@@ -1826,19 +1924,47 @@ m1:{id:"m1-l5",t:"Casos de IA por departamento y su seguridad",b:`
 <h3>Cómo leer cada caso</h3>
 <p>Todos siguen la misma estructura: <strong>problema</strong> (qué duele hoy), <strong>solución</strong> (qué hace la IA), <strong>datos</strong> (qué información usa y de qué nivel de sensibilidad), <strong>riesgos</strong> (qué podría salir mal, sobre todo con los datos) y <strong>controles</strong> (cómo se mitiga). Esta estructura te servirá para analizar cualquier propuesta.</p>
 <h3>Caso 1. Clinical Operations: previsión de reclutamiento</h3>
-<p><strong>Problema</strong>: los ensayos se retrasan porque los centros reclutan menos de lo previsto. <strong>Solución</strong>: un modelo predice el ritmo de reclutamiento de cada centro a partir de su historial y de datos públicos de ensayos, y alerta pronto de desviaciones. <strong>Datos</strong>: históricos operativos de la empresa y la CRO (confidenciales, sin datos de pacientes identificables) y registros públicos. <strong>Riesgos</strong>: exposición de información confidencial de contratos y rendimiento de centros, uso de datos de la CRO sin permiso contractual. <strong>Controles</strong>: revisar el contrato con la CRO, trabajar con datos agregados por centro, acceso restringido al panel y entorno corporativo aprobado.</p>
+<p><strong>Problema</strong>: los ensayos se retrasan porque los centros reclutan menos de lo previsto.</p>
+<p><strong>Solución</strong>: un modelo predice el ritmo de reclutamiento de cada centro a partir de su historial y de datos públicos de ensayos, y alerta pronto de desviaciones.</p>
+<p><strong>Datos</strong>: históricos operativos de la empresa y la CRO (confidenciales, sin datos de pacientes identificables) y registros públicos.</p>
+<p><strong>Riesgos</strong>: exposición de información confidencial de contratos y rendimiento de centros, uso de datos de la CRO sin permiso contractual.</p>
+<p><strong>Controles</strong>: revisar el contrato con la CRO, trabajar con datos agregados por centro, acceso restringido al panel y entorno corporativo aprobado.</p>
 <h3>Caso 2. Regulatory Affairs: asistente de respuestas a agencias</h3>
-<p><strong>Problema</strong>: responder listas de preguntas en plazos cortos exige buscar en miles de páginas. <strong>Solución</strong>: un asistente con RAG localiza información en envíos previos y redacta borradores con citas. <strong>Datos</strong>: dosieres y correspondencia con agencias, información de máxima confidencialidad empresarial. <strong>Riesgos</strong>: fuga de dosieres a terceros, acceso de personas no autorizadas a productos que no les corresponden, proveedor que retiene o usa los datos. <strong>Controles</strong>: índice con permisos heredados por producto, modelo con no retención en región europea, cifrado, registro de accesos y clasificación de los dosieres como información restringida.</p>
+<p><strong>Problema</strong>: responder listas de preguntas en plazos cortos exige buscar en miles de páginas.</p>
+<p><strong>Solución</strong>: un asistente con RAG localiza información en envíos previos y redacta borradores con citas.</p>
+<p><strong>Datos</strong>: dosieres y correspondencia con agencias, información de máxima confidencialidad empresarial.</p>
+<p><strong>Riesgos</strong>: fuga de dosieres a terceros, acceso de personas no autorizadas a productos que no les corresponden, proveedor que retiene o usa los datos.</p>
+<p><strong>Controles</strong>: índice con permisos heredados por producto, modelo con no retención en región europea, cifrado, registro de accesos y clasificación de los dosieres como información restringida.</p>
 <h3>Caso 3. Medical Affairs: respuesta a consultas médicas</h3>
-<p><strong>Problema</strong>: muchas consultas repetitivas de profesionales que deben contestarse con información aprobada. <strong>Solución</strong>: el asistente propone la carta de respuesta estándar adecuada y la adapta. <strong>Datos</strong>: documentos aprobados, y las propias consultas, que pueden contener datos del profesional y a veces de un paciente. <strong>Riesgos</strong>: tratamiento de datos personales sin las garantías necesarias, no detectar un posible efecto adverso mencionado en la consulta. <strong>Controles</strong>: detección y enmascarado de datos personales del paciente antes de procesar, detección obligatoria de posibles efectos adversos con derivación a farmacovigilancia, contrato de encargo con el proveedor y revisión humana de cada respuesta.</p>
+<p><strong>Problema</strong>: muchas consultas repetitivas de profesionales que deben contestarse con información aprobada.</p>
+<p><strong>Solución</strong>: el asistente propone la carta de respuesta estándar adecuada y la adapta.</p>
+<p><strong>Datos</strong>: documentos aprobados, y las propias consultas, que pueden contener datos del profesional y a veces de un paciente.</p>
+<p><strong>Riesgos</strong>: tratamiento de datos personales sin las garantías necesarias, no detectar un posible efecto adverso mencionado en la consulta.</p>
+<p><strong>Controles</strong>: detección y enmascarado de datos personales del paciente antes de procesar, detección obligatoria de posibles efectos adversos con derivación a farmacovigilancia, contrato de encargo con el proveedor y revisión humana de cada respuesta.</p>
 <h3>Caso 4. Pharmacovigilance: extracción de casos</h3>
-<p><strong>Problema</strong>: volumen creciente de casos con plazos legales. <strong>Solución</strong>: extracción automática de los campos del caso desde correos, formularios y documentos. <strong>Datos</strong>: datos de salud de pacientes, categoría especial del RGPD. <strong>Riesgos</strong>: es el caso con más riesgo de privacidad de esta lista; una fuga obligaría a notificar a la autoridad de control. <strong>Controles</strong>: evaluación de impacto previa, procesamiento en un entorno controlado, seudonimización cuando sea posible, acceso solo para el equipo de seguridad, registros cifrados y plan de respuesta a incidentes que contemple el sistema.</p>
+<p><strong>Problema</strong>: volumen creciente de casos con plazos legales.</p>
+<p><strong>Solución</strong>: extracción automática de los campos del caso desde correos, formularios y documentos.</p>
+<p><strong>Datos</strong>: datos de salud de pacientes, categoría especial del RGPD.</p>
+<p><strong>Riesgos</strong>: es el caso con más riesgo de privacidad de esta lista; una fuga obligaría a notificar a la autoridad de control.</p>
+<p><strong>Controles</strong>: evaluación de impacto previa, procesamiento en un entorno controlado, seudonimización cuando sea posible, acceso solo para el equipo de seguridad, registros cifrados y plan de respuesta a incidentes que contemple el sistema.</p>
 <h3>Caso 5. Quality Assurance: análisis de desviaciones</h3>
-<p><strong>Problema</strong>: desviaciones recurrentes investigadas una a una. <strong>Solución</strong>: agrupación por similitud de textos para encontrar causas comunes y propuesta de borradores de investigación. <strong>Datos</strong>: registros de calidad GxP, confidenciales, normalmente sin datos de pacientes. <strong>Riesgos</strong>: alteración indebida de registros GxP, uso de una herramienta no validada en un proceso regulado. <strong>Controles</strong>: el sistema solo lee y propone (no modifica registros), revisión y aprobación humana en el QMS, validación proporcional y audit trail.</p>
+<p><strong>Problema</strong>: desviaciones recurrentes investigadas una a una.</p>
+<p><strong>Solución</strong>: agrupación por similitud de textos para encontrar causas comunes y propuesta de borradores de investigación.</p>
+<p><strong>Datos</strong>: registros de calidad GxP, confidenciales, normalmente sin datos de pacientes.</p>
+<p><strong>Riesgos</strong>: alteración indebida de registros GxP, uso de una herramienta no validada en un proceso regulado.</p>
+<p><strong>Controles</strong>: el sistema solo lee y propone (no modifica registros), revisión y aprobación humana en el QMS, validación proporcional y audit trail.</p>
 <h3>Caso 6. Manufacturing: mantenimiento predictivo</h3>
-<p><strong>Problema</strong>: paradas imprevistas de equipos. <strong>Solución</strong>: modelos que anticipan fallos a partir de datos de sensores. <strong>Datos</strong>: datos de proceso y equipos, confidenciales, sin datos personales. <strong>Riesgos</strong>: conectar sistemas de planta a servicios externos abre puertas a ataques que podrían afectar a la producción. <strong>Controles</strong>: segmentación de redes entre planta y sistemas corporativos, flujo de datos solo de salida desde la planta, accesos mínimos y coordinación con el equipo de ciberseguridad industrial.</p>
+<p><strong>Problema</strong>: paradas imprevistas de equipos.</p>
+<p><strong>Solución</strong>: modelos que anticipan fallos a partir de datos de sensores.</p>
+<p><strong>Datos</strong>: datos de proceso y equipos, confidenciales, sin datos personales.</p>
+<p><strong>Riesgos</strong>: conectar sistemas de planta a servicios externos abre puertas a ataques que podrían afectar a la producción.</p>
+<p><strong>Controles</strong>: segmentación de redes entre planta y sistemas corporativos, flujo de datos solo de salida desde la planta, accesos mínimos y coordinación con el equipo de ciberseguridad industrial.</p>
 <h3>Caso 7. Market Access y comercial: análisis de mercado</h3>
-<p><strong>Problema</strong>: preparar dosieres de valor y entender el mercado consume mucho tiempo. <strong>Solución</strong>: asistentes que resumen literatura, informes públicos y datos de mercado. <strong>Datos</strong>: datos públicos y comerciales, precios negociados (muy confidenciales). <strong>Riesgos</strong>: exposición de precios y estrategias, uso de datos de profesionales sanitarios sin base legal. <strong>Controles</strong>: separar datos públicos y confidenciales, permisos por rol, y revisión legal de cualquier tratamiento de datos de profesionales.</p>
+<p><strong>Problema</strong>: preparar dosieres de valor y entender el mercado consume mucho tiempo.</p>
+<p><strong>Solución</strong>: asistentes que resumen literatura, informes públicos y datos de mercado.</p>
+<p><strong>Datos</strong>: datos públicos y comerciales, precios negociados (muy confidenciales).</p>
+<p><strong>Riesgos</strong>: exposición de precios y estrategias, uso de datos de profesionales sanitarios sin base legal.</p>
+<p><strong>Controles</strong>: separar datos públicos y confidenciales, permisos por rol, y revisión legal de cualquier tratamiento de datos de profesionales.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Ordena los siete casos por sensibilidad de los datos: el de farmacovigilancia (datos de salud) y el de regulatorio (dosieres) están en el nivel más alto; los de Medical Affairs y Market Access, en un nivel alto; el de Clinical Operations, en un nivel medio-alto; y los de calidad y fabricación, en un nivel confidencial pero sin datos personales. Esa ordenación determina dónde puede procesarse cada uno y qué controles mínimos necesita.</div>
 <h3>Ideas clave</h3>
 <p>Cada departamento tiene casos de IA valiosos, pero con riesgos de datos muy distintos. Analizar siempre problema, solución, datos, riesgos y controles te permite proponer con seguridad y priorizar empezando por los casos con datos menos sensibles mientras se construyen las garantías para los más sensibles.</p>
@@ -1853,13 +1979,19 @@ m1:{id:"m1-l5",t:"Casos de IA por departamento y su seguridad",b:`
 m2:{id:"m2-l6",t:"Casos prácticos: IA sobre datos con privacidad y seguridad",b:`
 <p>Los datos son el punto de partida de cualquier proyecto de IA y también donde se concentran los riesgos. Esta lección recorre cuatro casos de IA aplicada a los datos del sector, con el foco puesto en cómo proteger la privacidad y la seguridad en cada paso.</p>
 <h3>Caso 1. Mapeo asistido de datos de ensayos a SDTM</h3>
-<p><strong>Cómo funciona</strong>: un asistente lee el cuaderno de recogida anotado y la especificación, y propone el dominio y la variable de destino para cada campo, además del código de transformación. <strong>Datos</strong>: idealmente solo metadatos (nombres de campos, descripciones, terminologías), no los datos de los pacientes. <strong>Seguridad</strong>: si el asistente solo ve metadatos, el riesgo de privacidad es muy bajo; este diseño debe ser una decisión explícita. Si necesita ver valores para entender un campo, usar muestras seudonimizadas o sintéticas. El código generado se revisa antes de ejecutarse sobre datos reales, en el entorno validado de programación.</p>
+<p><strong>Cómo funciona</strong>: un asistente lee el cuaderno de recogida anotado y la especificación, y propone el dominio y la variable de destino para cada campo, además del código de transformación.</p>
+<p><strong>Datos</strong>: idealmente solo metadatos (nombres de campos, descripciones, terminologías), no los datos de los pacientes.</p>
+<p><strong>Seguridad</strong>: si el asistente solo ve metadatos, el riesgo de privacidad es muy bajo; este diseño debe ser una decisión explícita. Si necesita ver valores para entender un campo, usar muestras seudonimizadas o sintéticas. El código generado se revisa antes de ejecutarse sobre datos reales, en el entorno validado de programación.</p>
 <h3>Caso 2. Extracción de variables de historias clínicas</h3>
-<p><strong>Cómo funciona</strong>: un LLM lee notas clínicas y extrae variables no codificadas (tabaquismo, gravedad, motivo de cambio de tratamiento) para un estudio de vida real. <strong>Datos</strong>: datos de salud identificables en origen. <strong>Seguridad</strong>: el procesamiento debe hacerse dentro del entorno seguro del hospital o del socio de datos, no enviando notas a un servicio externo sin garantías. Se eliminan identificadores directos del texto antes de procesar. Solo salen del entorno las variables extraídas, seudonimizadas, y los resultados agregados. Todo amparado por la base legal del estudio, la aprobación ética y la evaluación de impacto.</p>
+<p><strong>Cómo funciona</strong>: un LLM lee notas clínicas y extrae variables no codificadas (tabaquismo, gravedad, motivo de cambio de tratamiento) para un estudio de vida real.</p>
+<p><strong>Datos</strong>: datos de salud identificables en origen.</p>
+<p><strong>Seguridad</strong>: el procesamiento debe hacerse dentro del entorno seguro del hospital o del socio de datos, no enviando notas a un servicio externo sin garantías. Se eliminan identificadores directos del texto antes de procesar. Solo salen del entorno las variables extraídas, seudonimizadas, y los resultados agregados. Todo amparado por la base legal del estudio, la aprobación ética y la evaluación de impacto.</p>
 <h3>Caso 3. Generación de datos sintéticos para desarrollo</h3>
-<p><strong>Cómo funciona</strong>: se entrena un generador con datos reales para producir datos artificiales con propiedades estadísticas parecidas, o se usan herramientas que simulan pacientes sin partir de datos reales. <strong>Seguridad</strong>: los datos sintéticos permiten desarrollar y probar sin exponer pacientes. Pero si se generan a partir de datos reales, hay que comprobar que no reproducen registros reales ni permiten reidentificar a nadie, sobre todo en casos raros. Hay que documentar cómo se generaron y qué controles de privacidad se aplicaron.</p>
+<p><strong>Cómo funciona</strong>: se entrena un generador con datos reales para producir datos artificiales con propiedades estadísticas parecidas, o se usan herramientas que simulan pacientes sin partir de datos reales.</p>
+<p><strong>Seguridad</strong>: los datos sintéticos permiten desarrollar y probar sin exponer pacientes. Pero si se generan a partir de datos reales, hay que comprobar que no reproducen registros reales ni permiten reidentificar a nadie, sobre todo en casos raros. Hay que documentar cómo se generaron y qué controles de privacidad se aplicaron.</p>
 <h3>Caso 4. Detección automática de datos personales</h3>
-<p><strong>Cómo funciona</strong>: un modelo detecta nombres, fechas, direcciones, números de historia y otros identificadores en textos y documentos, y los enmascara o sustituye. Se usa como paso previo a enviar textos a otros modelos o a compartir documentos. <strong>Seguridad</strong>: es un control de protección, pero no es perfecto; puede dejar pasar identificadores indirectos (una profesión poco común, un lugar, una fecha muy concreta). Debe evaluarse su sensibilidad con documentos reales del dominio y combinarse con otras medidas. Nunca debe presentarse como anonimización completa sin evaluación.</p>
+<p><strong>Cómo funciona</strong>: un modelo detecta nombres, fechas, direcciones, números de historia y otros identificadores en textos y documentos, y los enmascara o sustituye. Se usa como paso previo a enviar textos a otros modelos o a compartir documentos.</p>
+<p><strong>Seguridad</strong>: es un control de protección, pero no es perfecto; puede dejar pasar identificadores indirectos (una profesión poco común, un lugar, una fecha muy concreta). Debe evaluarse su sensibilidad con documentos reales del dominio y combinarse con otras medidas. Nunca debe presentarse como anonimización completa sin evaluación.</p>
 <h3>Patrones de diseño que protegen los datos</h3>
 <p><strong>Llevar el modelo a los datos</strong> en vez de los datos al modelo: ejecutar dentro del entorno donde están los datos. <strong>Trabajar con metadatos</strong> siempre que sea posible. <strong>Minimizar</strong>: solo los campos necesarios. <strong>Seudonimizar antes de procesar</strong> y mantener la clave separada. <strong>Agregar</strong> los resultados antes de que salgan del entorno. <strong>Registrar</strong> qué datos se usaron, para qué y con qué base legal.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Un equipo propone enviar diez mil informes de alta hospitalaria a un servicio de IA externo para extraer variables. La alternativa segura: desplegar el modelo dentro del entorno del hospital, eliminar identificadores antes de procesar, devolver solo una tabla seudonimizada con las variables y un informe de calidad de la extracción. El resultado científico es el mismo; el riesgo para los pacientes, mucho menor.</div>
@@ -1880,15 +2012,25 @@ Object.assign(CASOS,{
 m3:{id:"m3-l6",t:"Casos prácticos: IA en ensayos clínicos con seguridad de datos",b:`
 <p>Los ensayos clínicos combinan datos de salud de participantes, información científica confidencial y obligaciones de GCP. Esta lección analiza cuatro casos de IA en ensayos con su arquitectura y sus controles de seguridad.</p>
 <h3>Caso 1. Preselección de pacientes en un hospital</h3>
-<p><strong>Cómo funciona</strong>: los criterios del protocolo se convierten en una consulta sobre la historia clínica armonizada del hospital, que devuelve candidatos para que el investigador los revise. <strong>Datos</strong>: historias clínicas identificables. <strong>Seguridad</strong>: la consulta se ejecuta dentro del hospital, por personal del hospital y con la base legal que corresponda; el promotor no ve datos de pacientes, solo, como mucho, recuentos agregados de elegibles. El investigador es quien contacta al paciente. Los registros de la herramienta quedan en el hospital. Ningún dato identificable viaja al promotor ni a su proveedor de IA.</p>
+<p><strong>Cómo funciona</strong>: los criterios del protocolo se convierten en una consulta sobre la historia clínica armonizada del hospital, que devuelve candidatos para que el investigador los revise.</p>
+<p><strong>Datos</strong>: historias clínicas identificables.</p>
+<p><strong>Seguridad</strong>: la consulta se ejecuta dentro del hospital, por personal del hospital y con la base legal que corresponda; el promotor no ve datos de pacientes, solo, como mucho, recuentos agregados de elegibles. El investigador es quien contacta al paciente. Los registros de la herramienta quedan en el hospital. Ningún dato identificable viaja al promotor ni a su proveedor de IA.</p>
 <h3>Caso 2. Monitorización centralizada con detección de anomalías</h3>
-<p><strong>Cómo funciona</strong>: modelos estadísticos y de aprendizaje automático analizan los datos del ensayo por centro para detectar patrones atípicos. <strong>Datos</strong>: datos del ensayo seudonimizados (los participantes se identifican con un código, y la clave queda en el centro). <strong>Seguridad</strong>: los datos siguen siendo personales a efectos del RGPD; el análisis se hace en el entorno validado del promotor o la CRO, con accesos por rol y registro. Los resultados (alertas por centro) se gestionan como información del ensayo, con trazabilidad de las decisiones de monitorización.</p>
+<p><strong>Cómo funciona</strong>: modelos estadísticos y de aprendizaje automático analizan los datos del ensayo por centro para detectar patrones atípicos.</p>
+<p><strong>Datos</strong>: datos del ensayo seudonimizados (los participantes se identifican con un código, y la clave queda en el centro).</p>
+<p><strong>Seguridad</strong>: los datos siguen siendo personales a efectos del RGPD; el análisis se hace en el entorno validado del promotor o la CRO, con accesos por rol y registro. Los resultados (alertas por centro) se gestionan como información del ensayo, con trazabilidad de las decisiones de monitorización.</p>
 <h3>Caso 3. Redacción de narrativas de seguridad</h3>
-<p><strong>Cómo funciona</strong>: a partir de los datos SDTM de cada participante con un evento grave, un LLM genera un borrador de narrativa con cada afirmación enlazada a su dato. <strong>Datos</strong>: datos seudonimizados de salud. <strong>Seguridad</strong>: el modelo debe ejecutarse en un entorno con garantías (no retención, región europea, contrato de encargo) o en la infraestructura del promotor. Se minimizan los campos enviados a los necesarios para la narrativa. El borrador y su revisión se guardan con audit trail. Las narrativas finales se integran en el informe del estudio por el circuito habitual.</p>
+<p><strong>Cómo funciona</strong>: a partir de los datos SDTM de cada participante con un evento grave, un LLM genera un borrador de narrativa con cada afirmación enlazada a su dato.</p>
+<p><strong>Datos</strong>: datos seudonimizados de salud.</p>
+<p><strong>Seguridad</strong>: el modelo debe ejecutarse en un entorno con garantías (no retención, región europea, contrato de encargo) o en la infraestructura del promotor. Se minimizan los campos enviados a los necesarios para la narrativa. El borrador y su revisión se guardan con audit trail. Las narrativas finales se integran en el informe del estudio por el circuito habitual.</p>
 <h3>Caso 4. Asistente para el eTMF</h3>
-<p><strong>Cómo funciona</strong>: clasifica documentos que llegan al archivo del ensayo, extrae metadatos y detecta faltantes. <strong>Datos</strong>: documentos del ensayo, algunos con datos personales de investigadores o, por error, de participantes (por ejemplo, un consentimiento firmado mal archivado). <strong>Seguridad</strong>: el sistema debe detectar y alertar de documentos con datos de participantes que no deberían estar en esa ubicación, respetar los permisos del eTMF y no copiar documentos fuera del sistema validado.</p>
+<p><strong>Cómo funciona</strong>: clasifica documentos que llegan al archivo del ensayo, extrae metadatos y detecta faltantes.</p>
+<p><strong>Datos</strong>: documentos del ensayo, algunos con datos personales de investigadores o, por error, de participantes (por ejemplo, un consentimiento firmado mal archivado).</p>
+<p><strong>Seguridad</strong>: el sistema debe detectar y alertar de documentos con datos de participantes que no deberían estar en esa ubicación, respetar los permisos del eTMF y no copiar documentos fuera del sistema validado.</p>
 <h3>Riesgos transversales en ensayos</h3>
-<p><strong>Desenmascaramiento</strong>: en ensayos ciegos, un sistema con acceso a datos de asignación podría revelar involuntariamente qué recibe cada participante; hay que separar estrictamente esos datos. <strong>Datos de varios promotores</strong> en una CRO: separación lógica estricta entre clientes, también en índices y modelos. <strong>Transferencias internacionales</strong> en ensayos multinacionales: garantías del RGPD para cada flujo.</p>
+<p><strong>Desenmascaramiento</strong>: en ensayos ciegos, un sistema con acceso a datos de asignación podría revelar involuntariamente qué recibe cada participante; hay que separar estrictamente esos datos.</p>
+<p><strong>Datos de varios promotores</strong> en una CRO: separación lógica estricta entre clientes, también en índices y modelos.</p>
+<p><strong>Transferencias internacionales</strong> en ensayos multinacionales: garantías del RGPD para cada flujo.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Una CRO quiere un único asistente para todos sus estudios. El diseño seguro crea índices separados por cliente y por estudio, aplica los permisos del equipo de cada estudio, impide que una pregunta recupere documentos de otro cliente y excluye del índice cualquier dato de asignación de tratamiento en estudios ciegos. Las pruebas de seguridad incluyen intentos deliberados de obtener información de otro cliente.</div>
 <h3>Ideas clave</h3>
 <p>En ensayos, el principio es que los datos identificables se quedan en el centro, los seudonimizados se procesan en entornos validados con permisos por rol, y la IA nunca debe romper el enmascaramiento ni mezclar datos de distintos estudios o clientes.</p>
@@ -1903,13 +2045,17 @@ m3:{id:"m3-l6",t:"Casos prácticos: IA en ensayos clínicos con seguridad de dat
 m4:{id:"m4-l5",t:"Casos prácticos: IA en farmacovigilancia con protección de datos",b:`
 <p>La farmacovigilancia es el área donde la IA tiene más volumen de aplicación y donde los datos son más sensibles: cada caso contiene información de salud de una persona. Esta lección analiza casos concretos y cómo protegerlos.</p>
 <h3>Caso 1. Ingesta inteligente de casos</h3>
-<p><strong>Cómo funciona</strong>: los documentos que llegan (correos, formularios web, PDF escaneados, transcripciones de llamadas) se clasifican, se extraen los datos del caso y se proponen para su introducción en la base de seguridad. <strong>Seguridad</strong>: el buzón y los documentos de entrada contienen datos de salud; el sistema debe procesarlos en un entorno con garantías equivalentes a la base de seguridad. Los documentos no se copian a ubicaciones no controladas. Cada extracción se vincula al documento original para auditoría. Los permisos limitan el acceso al equipo de farmacovigilancia.</p>
+<p><strong>Cómo funciona</strong>: los documentos que llegan (correos, formularios web, PDF escaneados, transcripciones de llamadas) se clasifican, se extraen los datos del caso y se proponen para su introducción en la base de seguridad.</p>
+<p><strong>Seguridad</strong>: el buzón y los documentos de entrada contienen datos de salud; el sistema debe procesarlos en un entorno con garantías equivalentes a la base de seguridad. Los documentos no se copian a ubicaciones no controladas. Cada extracción se vincula al documento original para auditoría. Los permisos limitan el acceso al equipo de farmacovigilancia.</p>
 <h3>Caso 2. Escucha de canales digitales</h3>
-<p><strong>Cómo funciona</strong>: modelos que analizan canales gestionados por la empresa (formularios, chat de soporte, comentarios en perfiles propios) para detectar posibles reacciones adversas. <strong>Seguridad y privacidad</strong>: solo deben analizarse los canales que la empresa gestiona o tiene obligación de vigilar, con información clara a los usuarios sobre el tratamiento de sus datos. La recogida debe limitarse a lo necesario para la farmacovigilancia, sin perfilar a las personas. Los posibles casos se derivan al circuito de seguridad.</p>
+<p><strong>Cómo funciona</strong>: modelos que analizan canales gestionados por la empresa (formularios, chat de soporte, comentarios en perfiles propios) para detectar posibles reacciones adversas.</p>
+<p><strong>Seguridad y privacidad</strong>: solo deben analizarse los canales que la empresa gestiona o tiene obligación de vigilar, con información clara a los usuarios sobre el tratamiento de sus datos. La recogida debe limitarse a lo necesario para la farmacovigilancia, sin perfilar a las personas. Los posibles casos se derivan al circuito de seguridad.</p>
 <h3>Caso 3. Revisión de literatura</h3>
-<p><strong>Cómo funciona</strong>: un sistema busca y criba artículos científicos para encontrar casos de reacciones adversas con los medicamentos de la empresa, y resume los relevantes. <strong>Seguridad</strong>: los artículos publicados no suelen contener datos identificables, así que el riesgo de privacidad es menor; el foco está en la exactitud (no perder casos) y en la trazabilidad de qué artículos se revisaron y por qué se descartaron. Es un buen caso para empezar por su menor sensibilidad.</p>
+<p><strong>Cómo funciona</strong>: un sistema busca y criba artículos científicos para encontrar casos de reacciones adversas con los medicamentos de la empresa, y resume los relevantes.</p>
+<p><strong>Seguridad</strong>: los artículos publicados no suelen contener datos identificables, así que el riesgo de privacidad es menor; el foco está en la exactitud (no perder casos) y en la trazabilidad de qué artículos se revisaron y por qué se descartaron. Es un buen caso para empezar por su menor sensibilidad.</p>
 <h3>Caso 4. Asistente para el informe periódico de seguridad</h3>
-<p><strong>Cómo funciona</strong>: reúne datos acumulados, tablas de casos, señales evaluadas y literatura, y propone borradores de secciones del informe. <strong>Seguridad</strong>: trabaja con datos agregados y resúmenes, lo que reduce el riesgo, pero el informe es confidencial hasta su envío. Acceso restringido, entorno corporativo, versiones controladas.</p>
+<p><strong>Cómo funciona</strong>: reúne datos acumulados, tablas de casos, señales evaluadas y literatura, y propone borradores de secciones del informe.</p>
+<p><strong>Seguridad</strong>: trabaja con datos agregados y resúmenes, lo que reduce el riesgo, pero el informe es confidencial hasta su envío. Acceso restringido, entorno corporativo, versiones controladas.</p>
 <h3>Cómo se protege un sistema de farmacovigilancia con IA</h3>
 <p><strong>Evaluación de impacto</strong> antes de empezar. <strong>Entorno equivalente</strong> en seguridad a la base de datos de farmacovigilancia. <strong>Contrato de encargo</strong> y acuerdo de calidad con el proveedor. <strong>Minimización</strong>: solo los campos necesarios en cada paso. <strong>Seudonimización</strong> en análisis agregados. <strong>Conservación limitada</strong> de los registros del modelo, alineada con la de los casos. <strong>Plan de incidentes</strong> que contemple el sistema de IA y la notificación de brechas en 72 horas.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Durante las pruebas de un extractor de casos, el equipo descubre que el proveedor guardaba los textos enviados durante 30 días para detectar abusos. Aunque el contrato lo permitía, era incompatible con la política de la empresa para datos de salud. Se negoció una configuración sin retención para ese servicio y se documentó en la evaluación de impacto. Detectarlo en pruebas, y no en producción, evitó un problema serio.</div>
@@ -1932,13 +2078,17 @@ m5:{id:"m5-l5",t:"Casos prácticos: IA en planta con ciberseguridad industrial",
 <h3>El contexto: tecnología de operación frente a tecnología de información</h3>
 <p>En una planta conviven los sistemas de información (correo, ERP, gestión documental) y los sistemas de operación (controladores de equipos, sistemas de supervisión, historiadores de proceso). Los sistemas de operación se diseñaron para funcionar de forma continua y fiable, a menudo durante muchos años, y no siempre con la seguridad moderna en mente. Por eso se protegen con segmentación de redes por niveles y un control muy estricto de las conexiones. Introducir IA suele requerir sacar datos de esos sistemas, y eso debe hacerse sin abrir caminos de entrada.</p>
 <h3>Caso 1. Mantenimiento predictivo con datos de sensores</h3>
-<p><strong>Arquitectura segura</strong>: los datos salen del historiador de planta hacia una zona intermedia de la red (a menudo llamada zona desmilitarizada industrial) mediante flujos de un solo sentido, y desde allí a la plataforma analítica. Ningún sistema externo puede enviar órdenes a los equipos. Las alertas del modelo llegan a las personas de mantenimiento, que deciden. <strong>Riesgo controlado</strong>: aunque la plataforma analítica se viera comprometida, no podría actuar sobre la planta.</p>
+<p><strong>Arquitectura segura</strong>: los datos salen del historiador de planta hacia una zona intermedia de la red (a menudo llamada zona desmilitarizada industrial) mediante flujos de un solo sentido, y desde allí a la plataforma analítica. Ningún sistema externo puede enviar órdenes a los equipos. Las alertas del modelo llegan a las personas de mantenimiento, que deciden.</p>
+<p><strong>Riesgo controlado</strong>: aunque la plataforma analítica se viera comprometida, no podría actuar sobre la planta.</p>
 <h3>Caso 2. Inspección visual con IA en la línea</h3>
-<p><strong>Arquitectura segura</strong>: el modelo se ejecuta localmente en el equipo de inspección o en un servidor de la línea, sin depender de la nube para decidir. Las imágenes se guardan para trazabilidad en el entorno validado. Las actualizaciones del modelo pasan por control de cambios y se instalan de forma controlada, nunca automáticamente desde internet. <strong>Integridad</strong>: proteger el modelo y su configuración frente a cambios no autorizados, porque una manipulación podría dejar pasar defectos.</p>
+<p><strong>Arquitectura segura</strong>: el modelo se ejecuta localmente en el equipo de inspección o en un servidor de la línea, sin depender de la nube para decidir. Las imágenes se guardan para trazabilidad en el entorno validado. Las actualizaciones del modelo pasan por control de cambios y se instalan de forma controlada, nunca automáticamente desde internet.</p>
+<p><strong>Integridad</strong>: proteger el modelo y su configuración frente a cambios no autorizados, porque una manipulación podría dejar pasar defectos.</p>
 <h3>Caso 3. Asistente de procedimientos para técnicos</h3>
-<p><strong>Arquitectura segura</strong>: el asistente se ejecuta en la red corporativa, no en la de control. Indexa solo SOP aprobados y vigentes. Los técnicos acceden con su identidad y desde dispositivos gestionados. <strong>Integridad</strong>: el índice se actualiza mediante control de cambios para que nunca cite versiones obsoletas, y las fuentes están protegidas frente a la introducción de documentos no aprobados (que sería una forma de envenenamiento).</p>
+<p><strong>Arquitectura segura</strong>: el asistente se ejecuta en la red corporativa, no en la de control. Indexa solo SOP aprobados y vigentes. Los técnicos acceden con su identidad y desde dispositivos gestionados.</p>
+<p><strong>Integridad</strong>: el índice se actualiza mediante control de cambios para que nunca cite versiones obsoletas, y las fuentes están protegidas frente a la introducción de documentos no aprobados (que sería una forma de envenenamiento).</p>
 <h3>Caso 4. Optimización de parámetros de proceso</h3>
-<p><strong>Arquitectura segura</strong>: el modelo recomienda ajustes, pero los cambios los introduce una persona autorizada dentro del espacio de diseño aprobado y con los registros GMP correspondientes. Un sistema que cambiara parámetros automáticamente sería crítico y, si además fuera adaptativo, quedaría fuera de lo admitido en el borrador del Anexo 22. <strong>Riesgo</strong>: una recomendación manipulada o errónea; se mitiga con límites, validación y revisión humana.</p>
+<p><strong>Arquitectura segura</strong>: el modelo recomienda ajustes, pero los cambios los introduce una persona autorizada dentro del espacio de diseño aprobado y con los registros GMP correspondientes. Un sistema que cambiara parámetros automáticamente sería crítico y, si además fuera adaptativo, quedaría fuera de lo admitido en el borrador del Anexo 22.</p>
+<p><strong>Riesgo</strong>: una recomendación manipulada o errónea; se mitiga con límites, validación y revisión humana.</p>
 <h3>Datos confidenciales de fabricación</h3>
 <p>Los procesos de fabricación, especialmente en biológicos, son secretos empresariales muy valiosos. Compartir datos de proceso con proveedores de IA o en proyectos con terceros requiere acuerdos de confidencialidad, minimizar los datos compartidos y, cuando sea posible, anonimizar nombres de productos y equipos.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> Un proveedor ofrece una solución de mantenimiento predictivo que necesita conectarse a los equipos con acceso remoto permanente para "actualizar el modelo". El equipo de ciberseguridad industrial lo rechaza: propone que el proveedor reciba datos por un flujo de salida, entrene en su entorno y entregue modelos que se instalan localmente tras pasar control de cambios. El proyecto sigue adelante sin abrir una puerta permanente a la planta.</div>
@@ -1955,15 +2105,28 @@ m5:{id:"m5-l5",t:"Casos prácticos: IA en planta con ciberseguridad industrial",
 m6:{id:"m6-l6",t:"Casos prácticos: agentes de IA seguros en procesos documentales",b:`
 <p>Los agentes son la forma más potente de IA generativa, y también la que más cuidado exige en seguridad: leen contenido, usan herramientas y pueden actuar. Esta lección analiza agentes concretos en procesos documentales de pharma y cómo hacerlos seguros.</p>
 <h3>Caso 1. Agente de preparación de respuestas a agencias</h3>
-<p><strong>Herramientas</strong>: buscar en el gestor documental regulatorio, leer documentos, redactar en una plantilla, crear tareas de revisión para especialistas. <strong>Sin herramientas para</strong>: enviar a agencias, aprobar documentos, modificar el dosier. <strong>Controles</strong>: el agente actúa con los permisos del usuario que lo lanza; cada paso queda registrado; las fuentes externas (documentos de socios) se tratan como contenido no confiable y se analizan en busca de instrucciones sospechosas; el borrador siempre queda pendiente de revisión.</p>
+<p><strong>Herramientas</strong>: buscar en el gestor documental regulatorio, leer documentos, redactar en una plantilla, crear tareas de revisión para especialistas.</p>
+<p><strong>Sin herramientas para</strong>: enviar a agencias, aprobar documentos, modificar el dosier.</p>
+<p><strong>Controles</strong>: el agente actúa con los permisos del usuario que lo lanza; cada paso queda registrado; las fuentes externas (documentos de socios) se tratan como contenido no confiable y se analizan en busca de instrucciones sospechosas; el borrador siempre queda pendiente de revisión.</p>
 <h3>Caso 2. Agente de vigilancia normativa</h3>
-<p><strong>Herramientas</strong>: leer páginas públicas de agencias, resumir, clasificar por tema y producto, escribir en un registro interno de novedades. <strong>Riesgos</strong>: el contenido web es no confiable y podría contener instrucciones maliciosas; el agente no debe tener acceso a información confidencial mientras navega contenido externo. <strong>Controles</strong>: separación entre el agente que lee la web (sin acceso a datos internos) y el que valora el impacto sobre productos (sin acceso a internet), con un humano entre ambos.</p>
+<p><strong>Herramientas</strong>: leer páginas públicas de agencias, resumir, clasificar por tema y producto, escribir en un registro interno de novedades.</p>
+<p><strong>Riesgos</strong>: el contenido web es no confiable y podría contener instrucciones maliciosas; el agente no debe tener acceso a información confidencial mientras navega contenido externo.</p>
+<p><strong>Controles</strong>: separación entre el agente que lee la web (sin acceso a datos internos) y el que valora el impacto sobre productos (sin acceso a internet), con un humano entre ambos.</p>
 <h3>Caso 3. Agente de prerevisión de materiales</h3>
-<p><strong>Herramientas</strong>: leer el material, abrir las referencias aprobadas, comparar con la ficha técnica, generar un informe de alertas. <strong>Controles</strong>: biblioteca de referencias controlada (solo documentos aprobados), sin capacidad de modificar el material ni de aprobarlo, informe para el comité MLR con trazabilidad.</p>
+<p><strong>Herramientas</strong>: leer el material, abrir las referencias aprobadas, comparar con la ficha técnica, generar un informe de alertas.</p>
+<p><strong>Controles</strong>: biblioteca de referencias controlada (solo documentos aprobados), sin capacidad de modificar el material ni de aprobarlo, informe para el comité MLR con trazabilidad.</p>
 <h3>Caso 4. Asistente corporativo con conectores</h3>
-<p><strong>Situación</strong>: muchas empresas conectan su asistente corporativo al correo, al calendario, a la gestión documental y a otras aplicaciones. <strong>Riesgos</strong>: el asistente puede acceder a mucha información de golpe; un correo malicioso podría intentar manipularlo para extraer información o actuar. <strong>Controles</strong>: conectores con permisos mínimos y del propio usuario, confirmación explícita antes de enviar, compartir o borrar, exclusión de fuentes con datos especialmente sensibles (por ejemplo, la base de farmacovigilancia) salvo herramientas específicas, y formación para que los usuarios revisen lo que el asistente propone hacer.</p>
+<p><strong>Situación</strong>: muchas empresas conectan su asistente corporativo al correo, al calendario, a la gestión documental y a otras aplicaciones.</p>
+<p><strong>Riesgos</strong>: el asistente puede acceder a mucha información de golpe; un correo malicioso podría intentar manipularlo para extraer información o actuar.</p>
+<p><strong>Controles</strong>: conectores con permisos mínimos y del propio usuario, confirmación explícita antes de enviar, compartir o borrar, exclusión de fuentes con datos especialmente sensibles (por ejemplo, la base de farmacovigilancia) salvo herramientas específicas, y formación para que los usuarios revisen lo que el asistente propone hacer.</p>
 <h3>Principios para agentes seguros</h3>
-<p><strong>Mínimo privilegio</strong>: solo las herramientas imprescindibles. <strong>Permisos del usuario</strong>, nunca una cuenta con acceso total. <strong>Humano en el circuito</strong> para toda acción con efecto externo o en datos regulados. <strong>Separar contenido confiable y no confiable</strong>. <strong>Registrar cada paso</strong>. <strong>Límites</strong> de pasos, tiempo y volumen. <strong>Pruebas de ataque</strong> específicas antes de la puesta en marcha.</p>
+<p><strong>Mínimo privilegio</strong>: solo las herramientas imprescindibles.</p>
+<p><strong>Permisos del usuario</strong>, nunca una cuenta con acceso total.</p>
+<p><strong>Humano en el circuito</strong> para toda acción con efecto externo o en datos regulados.</p>
+<p><strong>Separar contenido confiable y no confiable</strong>.</p>
+<p><strong>Registrar cada paso</strong>.</p>
+<p><strong>Límites</strong> de pasos, tiempo y volumen.</p>
+<p><strong>Pruebas de ataque</strong> específicas antes de la puesta en marcha.</p>
 <div class="ej"><strong>Ejemplo práctico.</strong> En las pruebas de seguridad del agente de respuestas a agencias, el equipo introduce un documento de prueba con instrucciones ocultas para que el agente copie el contenido de otro producto en el borrador. El agente, que solo tiene permisos sobre el producto del usuario, no puede acceder al otro producto y además marca el documento como sospechoso. La prueba se documenta como evidencia en la validación.</div>
 <h3>Ideas clave</h3>
 <p>La potencia de un agente es proporcional a sus herramientas y permisos, y también su riesgo. Diseña agentes con mínimo privilegio, permisos del usuario, separación de contenidos y aprobación humana, y pruébalos con ataques simulados.</p>
@@ -1982,9 +2145,15 @@ m7:{id:"m7-l6",t:"Casos prácticos: evaluación regulatoria y de seguridad de un
 <h3>Paso 1. Uso previsto y contexto de uso</h3>
 <p>Tarea: proponer borradores y codificaciones. Usuarios: técnicos y médicos de farmacovigilancia formados. Papel humano: revisión y aprobación obligatorias. Decisión que apoya: el contenido final del caso, que se envía a autoridades. Influencia del modelo: moderada (hay revisión). Consecuencia de un error no detectado: un caso con información incorrecta enviado a la autoridad, relevante para la seguridad de los pacientes.</p>
 <h3>Paso 2. Clasificación regulatoria</h3>
-<p><strong>GxP</strong>: sí, interviene en un proceso GVP; requiere validación proporcional. <strong>Reglamento de IA</strong>: no está en las áreas de alto riesgo ni es producto sanitario; aplican obligaciones generales como la alfabetización en IA del personal. <strong>RGPD</strong>: trata datos de salud; requiere base legal (las obligaciones legales de farmacovigilancia), evaluación de impacto y contrato de encargo con el proveedor. <strong>NIS2</strong>: comprobar si la empresa está sujeta y, si es así, integrar el sistema en su gestión de riesgos de ciberseguridad.</p>
+<p><strong>GxP</strong>: sí, interviene en un proceso GVP; requiere validación proporcional.</p>
+<p><strong>Reglamento de IA</strong>: no está en las áreas de alto riesgo ni es producto sanitario; aplican obligaciones generales como la alfabetización en IA del personal.</p>
+<p><strong>RGPD</strong>: trata datos de salud; requiere base legal (las obligaciones legales de farmacovigilancia), evaluación de impacto y contrato de encargo con el proveedor.</p>
+<p><strong>NIS2</strong>: comprobar si la empresa está sujeta y, si es así, integrar el sistema en su gestión de riesgos de ciberseguridad.</p>
 <h3>Paso 3. Análisis de riesgos</h3>
-<p><strong>Calidad</strong>: codificación o narrativa errónea no detectada; sesgo de automatización de los revisores. <strong>Privacidad</strong>: fuga de datos de salud por el proveedor, retención indebida, acceso de personas no autorizadas. <strong>Seguridad</strong>: inyección de instrucciones a través de documentos recibidos; manipulación de las fuentes. <strong>Continuidad</strong>: caída del servicio en plena carga de casos con plazos legales.</p>
+<p><strong>Calidad</strong>: codificación o narrativa errónea no detectada; sesgo de automatización de los revisores.</p>
+<p><strong>Privacidad</strong>: fuga de datos de salud por el proveedor, retención indebida, acceso de personas no autorizadas.</p>
+<p><strong>Seguridad</strong>: inyección de instrucciones a través de documentos recibidos; manipulación de las fuentes.</p>
+<p><strong>Continuidad</strong>: caída del servicio en plena carga de casos con plazos legales.</p>
 <h3>Paso 4. Controles</h3>
 <p>Revisión humana obligatoria con confirmación explícita de cada codificación; muestreo mensual de calidad. Modelo en región europea, sin retención, con contrato de encargo y acuerdo de calidad. Acceso solo para el equipo de farmacovigilancia con autenticación multifactor. Minimización de los campos enviados. Detección de instrucciones sospechosas en documentos y ausencia de herramientas con efecto externo. Registros cifrados con conservación limitada. Procedimiento de contingencia manual si el servicio cae, para no incumplir plazos. Inclusión del sistema en el plan de respuesta a incidentes.</p>
 <h3>Paso 5. Validación y operación</h3>
@@ -2148,7 +2317,8 @@ const BIB=[
 ["EMA: Agencia Europea de Medicamentos","https://www.ema.europa.eu/en/homepage","Portal oficial con guías, EPAR y comités."],
 ["AEMPS: Agencia Española de Medicamentos","https://www.aemps.gob.es","Agencia española: autorizaciones, ensayos, farmacovigilancia."],
 ["FDA: guías de medicamentos","https://www.fda.gov/drugs/guidance-compliance-regulatory-information/guidances-drugs","Buscador de guías de la agencia de EE. UU."],
-["ICH: guías armonizadas","https://www.ich.org","Todas las guías Q, S, E y M, de descarga gratuita."]
+["ICH: guías armonizadas","https://www.ich.org","Todas las guías Q, S, E y M, de descarga gratuita."],
+["Ministerio de Sanidad: financiación de medicamentos innovadores en España","https://www.sanidad.gob.es/areas/farmacia/publicaciones/docs/Informe_Nov26_final.pdf","Informe de noviembre de 2026 con los plazos de acceso a nuevos medicamentos (módulo 0)."]
 ]],
 ["Inteligencia artificial y regulación",[
 ["EMA: documento de reflexión sobre IA en el ciclo de vida del medicamento","https://www.ema.europa.eu/use-artificial-intelligence-ai-medicinal-product-lifecycle","Publicado en septiembre de 2024 (módulo 7)."],
@@ -2195,7 +2365,40 @@ const BIB=[
 ["EMA: buscador de medicamentos y EPAR","https://www.ema.europa.eu/en/medicines","Informes públicos de evaluación."]
 ]]
 ];
+const GLINK={"AEMPS": "https://www.aemps.gob.es", "ADaM": "https://www.cdisc.org/standards", "SDTM": "https://www.cdisc.org/standards", "CDASH": "https://www.cdisc.org/standards", "CDISC": "https://www.cdisc.org/standards", "Anexo 11": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en", "Anexo 22": "https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en", "CHMP": "https://www.ema.europa.eu/en/committees/committee-medicinal-products-human-use-chmp", "PRAC": "https://www.ema.europa.eu/en/committees/pharmacovigilance-risk-assessment-committee-prac", "CTIS": "https://euclinicaltrials.eu", "DARWIN EU": "https://www.ema.europa.eu/en/about-us/how-we-work/big-data/real-world-evidence/data-analysis-real-world-interrogation-network-darwin-eu", "EMA": "https://www.ema.europa.eu/en/homepage", "EPAR": "https://www.ema.europa.eu/en/medicines", "EudraLex": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en", "EudraVigilance": "https://www.adrreports.eu", "FDA": "https://www.fda.gov", "FHIR": "https://hl7.org/fhir/", "GAMP 5": "https://ispe.org/publications/guidance-documents/gamp-5-guide-2nd-edition", "GVP": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/pharmacovigilance-post-authorisation/good-pharmacovigilance-practices-gvp", "ICH": "https://www.ich.org", "E2B(R3)": "https://www.ich.org", "ISO/IEC 27001": "https://www.iso.org/standard/27001", "MDR": "https://eur-lex.europa.eu/eli/reg/2017/745/oj", "MedDRA": "https://www.meddra.org", "NIS2": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj", "OMOP": "https://ohdsi.github.io/TheBookOfOhdsi/", "Reglamento de IA": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", "EHDS": "https://eur-lex.europa.eu/eli/reg/2025/327/oj", "WHODrug": "https://who-umc.org/whodrug/"};
+GLOS.forEach(g=>{if(GLINK[g[0]])g[2]=GLINK[g[0]]});
 GLOS.sort((a,b)=>a[0].localeCompare(b[0],"es"));
+</script>
+<script>
+const FL=(items)=>`<div class="flow">${items.map((t,i)=>(i?'<span class="arr" aria-hidden="true">→</span>':'')+`<div class="st"><b>${i+1}</b>${t}</div>`).join("")}</div>`;
+const CAP=t=>`<p class="fig-cap">${t}</p>`;
+const FIG={
+"m0-l5":{a:"<h3>El mapa de oportunidades</h3>",h:`<div class="fig"><div class="vmap pyi"><div class="vrow"><button type="button" class="pyb vmb" data-py="0" aria-expanded="false"><b>1</b>Investigación<small>2 usos</small></button><span class="arr" aria-hidden="true">→</span><button type="button" class="pyb vmb" data-py="1" aria-expanded="false"><b>2</b>Desarrollo clínico<small>5 usos</small></button><span class="arr" aria-hidden="true">→</span><button type="button" class="pyb vmb" data-py="2" aria-expanded="false"><b>3</b>Regulatorio<small>3 usos</small></button><span class="arr" aria-hidden="true">→</span><button type="button" class="pyb vmb" data-py="3" aria-expanded="false"><b>4</b>Fabricación y calidad<small>4 usos</small></button><span class="arr" aria-hidden="true">→</span><button type="button" class="pyb vmb" data-py="4" aria-expanded="false"><b>5</b>Farmacovigilancia<small>2 usos</small></button><span class="arr" aria-hidden="true">→</span><button type="button" class="pyb vmb" data-py="5" aria-expanded="false"><b>6</b>Medical Affairs y comercial<small>3 usos</small></button></div><button type="button" class="pyb vmb vsup" data-py="6" aria-expanded="false"><b>+</b>Funciones de soporte<small>3 usos</small></button></div><div class="pyp" aria-live="polite"><p class="pyh">Pulsa un eslabón de la cadena de valor para ver dónde se aplica la IA. Después, pon el cursor sobre cada uso para leer qué es.</p><div class="pyd" data-pyd="0"><b>Investigación.</b><span class="vch"><span class="vtip" tabindex="0">Análisis de datos científicos<span class="tipt" role="tooltip">Modelos que procesan grandes volúmenes de datos de laboratorio, genómicos o de literatura científica para encontrar patrones que una persona tardaría meses en ver.</span></span><span class="vtip" tabindex="0">Priorización de hipótesis<span class="tipt" role="tooltip">La IA ordena las ideas de investigación según la evidencia disponible, para dedicar recursos primero a las que tienen más probabilidad de éxito.</span></span></span></div><div class="pyd" data-pyd="1"><b>Desarrollo clínico.</b><span class="vch"><span class="vtip" tabindex="0">Diseño de protocolos<span class="tipt" role="tooltip">Analiza ensayos anteriores para proponer criterios de inclusión, variables y calendarios más realistas, y anticipar cambios costosos.</span></span><span class="vtip" tabindex="0">Selección de centros<span class="tipt" role="tooltip">Predice qué hospitales reclutarán más y mejor, a partir de su historial y de los datos de pacientes de su zona.</span></span><span class="vtip" tabindex="0">Reclutamiento<span class="tipt" role="tooltip">Identifica pacientes que cumplen los criterios del ensayo, por ejemplo cruzando los criterios con historias clínicas anonimizadas.</span></span><span class="vtip" tabindex="0">Monitorización<span class="tipt" role="tooltip">Detecta datos anómalos o centros con riesgo de incumplimiento, para revisar solo donde hace falta en lugar de todo por igual.</span></span><span class="vtip" tabindex="0">Redacción de documentos<span class="tipt" role="tooltip">La IA generativa prepara borradores de protocolos, consentimientos o informes del estudio que luego revisan los expertos.</span></span></span></div><div class="pyd" data-pyd="2"><b>Regulatorio.</b><span class="vch"><span class="vtip" tabindex="0">Preparación de dosieres<span class="tipt" role="tooltip">Ayuda a redactar, ordenar y comprobar la coherencia de los documentos del dosier de registro que se presenta a la agencia.</span></span><span class="vtip" tabindex="0">Respuestas a agencias<span class="tipt" role="tooltip">Localiza en la documentación la información necesaria y propone borradores de respuesta a las preguntas de los evaluadores.</span></span><span class="vtip" tabindex="0">Vigilancia normativa<span class="tipt" role="tooltip">Rastrea nuevas guías y cambios legislativos de las agencias y resume cuáles afectan a los productos de la empresa.</span></span></span></div><div class="pyd" data-pyd="3"><b>Fabricación y calidad.</b><span class="vch"><span class="vtip" tabindex="0">Mantenimiento predictivo<span class="tipt" role="tooltip">Analiza datos de sensores de los equipos para anticipar averías y programar el mantenimiento antes de que paren la producción.</span></span><span class="vtip" tabindex="0">Control de procesos<span class="tipt" role="tooltip">Vigila en tiempo real los parámetros de fabricación y avisa o ajusta cuando un lote empieza a desviarse.</span></span><span class="vtip" tabindex="0">Inspección visual<span class="tipt" role="tooltip">Visión artificial que revisa envases, viales o comprimidos para detectar defectos como grietas, partículas o etiquetas mal puestas.</span></span><span class="vtip" tabindex="0">Gestión de desviaciones<span class="tipt" role="tooltip">Clasifica las incidencias de calidad, sugiere posibles causas a partir de casos anteriores y ayuda a redactar la investigación.</span></span></span></div><div class="pyd" data-pyd="4"><b>Farmacovigilancia.</b><span class="vch"><span class="vtip" tabindex="0">Procesamiento de casos<span class="tipt" role="tooltip">Extrae los datos clave de las notificaciones de reacciones adversas (paciente, medicamento, reacción) y los codifica para registrarlos.</span></span><span class="vtip" tabindex="0">Detección de señales<span class="tipt" role="tooltip">Busca en grandes bases de notificaciones asociaciones nuevas entre un medicamento y una reacción que merecen investigarse.</span></span></span></div><div class="pyd" data-pyd="5"><b>Medical Affairs y comercial.</b><span class="vch"><span class="vtip" tabindex="0">Información médica<span class="tipt" role="tooltip">Asistentes que ayudan a responder con rapidez y precisión las consultas de profesionales sanitarios, siempre con fuentes aprobadas.</span></span><span class="vtip" tabindex="0">Revisión de materiales<span class="tipt" role="tooltip">Comprueba que los materiales promocionales y científicos cumplen la normativa y coinciden con la ficha técnica antes de aprobarlos.</span></span><span class="vtip" tabindex="0">Análisis de mercado<span class="tipt" role="tooltip">Combina datos de ventas, prescripción y competencia para prever la demanda y orientar las decisiones comerciales.</span></span></span></div><div class="pyd" data-pyd="6"><b>Funciones de soporte.</b> Como en cualquier empresa, la IA también ayuda en las áreas transversales.<span class="vch"><span class="vtip" tabindex="0">Legal<span class="tipt" role="tooltip">Revisión de contratos, búsqueda de cláusulas y apoyo en la gestión de propiedad intelectual.</span></span><span class="vtip" tabindex="0">Compras<span class="tipt" role="tooltip">Análisis de proveedores, previsión de necesidades y detección de riesgos en la cadena de suministro.</span></span><span class="vtip" tabindex="0">Recursos humanos<span class="tipt" role="tooltip">Apoyo en la selección, la formación y la respuesta a consultas habituales de la plantilla.</span></span></span></div></div>${CAP("Figura. Mapa de oportunidades de la IA a lo largo de la cadena de valor del medicamento.")}</div>`},
+"m1-l1":{a:"start",h:`<div class="fig">${FL(["Descubrimiento","Desarrollo preclínico","Desarrollo clínico: fases I, II y III","Registro ante la EMA, la AEMPS o la FDA","Fabricación y distribución","Comercialización y farmacovigilancia"])}${CAP("Figura. La cadena de valor del medicamento, de la idea al paciente.")}</div>`},
+"m0-l2":{a:"<h3>Quién prescribe, quién dispensa, quién paga</h3>",h:`<div class="fig">${FL(["Fábrica (GMP)","Almacén del laboratorio","Distribuidor mayorista (GDP)","Farmacia u hospital","Paciente"])}<div class="chips"><span>El médico prescribe</span><span>El farmacéutico dispensa</span><span>El sistema público suele pagar</span></div>${CAP("Figura. El camino del medicamento hasta el paciente y quién interviene en cada paso.")}</div>`},
+"m0-l2#2":{a:"<h3>Los plazos reales y las diferencias entre comunidades</h3>",h:`<div class="fig"><p class="hb-t">Mediana de días desde la autorización europea hasta la financiación en España</p><div class="hb">${[["Informe 1 (2025)",544],["Informe 2",503],["Informe 3 (jun. 2026)",474],["Informe 4 (nov. 2026)",465]].map(([l,v])=>`<span class="hl">${l}</span><span class="hr"><i style="width:${v/8.5}%"></i><b>${v} días</b></span>`).join("")}</div><p class="hb-t">Meses desde la aprobación de la AEMPS hasta la primera venta hospitalaria, por comunidad (IQVIA, 2022)</p><div class="hb">${[["Cataluña (la más rápida)",14],["Andalucía",17],["Madrid",18],["País Vasco, Navarra y La Rioja (las más lentas)",21]].map(([l,v])=>`<span class="hl">${l}</span><span class="hr"><i class="${v>18?"hi":""}" style="width:${v*65/24}%"></i><b>≈${v} meses</b></span>`).join("")}</div>${CAP("Figura. Arriba, el tramo nacional según los informes del Ministerio de Sanidad sobre financiación de medicamentos innovadores. Abajo, el tramo autonómico según IQVIA (2022). Solo se muestran las comunidades con cifra publicada; no existe un indicador oficial para todas.")}</div>`},
+"m0-l3":{a:"<h3>El ensayo clínico aleatorizado</h3>",h:`<div class="fig figi"><div class="split"><div class="st"><b>1</b>Población elegible<svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="14" r="5"/><path d="M15 34c0-6 4-10 9-10s9 4 9 10"/><circle cx="11" cy="19" r="4"/><path d="M4 36c0-5 3-8 7-8 2 0 3.5.6 4.6 1.6"/><circle cx="37" cy="19" r="4"/><path d="M44 36c0-5-3-8-7-8-2 0-3.5.6-4.6 1.6"/></svg></div><span class="arr" aria-hidden="true">→</span><div class="st"><b>2</b>Aleatorización (asignación al azar)<svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="15" width="20" height="20" rx="4"/><circle cx="11" cy="21" r="1.4" fill="currentColor"/><circle cx="19" cy="29" r="1.4" fill="currentColor"/><circle cx="15" cy="25" r="1.4" fill="currentColor"/><path d="M27 11l12-3 4 15-12 3z"/><circle cx="33" cy="13" r="1.3" fill="currentColor"/><circle cx="37" cy="20" r="1.3" fill="currentColor"/></svg></div><span class="arr" aria-hidden="true">→</span><div class="col"><div class="st"><b>3a</b>Grupo de tratamiento<svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="18" width="36" height="14" rx="7" transform="rotate(-35 24 25)"/><path d="M19 15l10 15"/><path d="M33 7l3-3M38 10l4-1M36 6l1-4"/></svg></div><div class="st"><b>3b</b>Grupo de control (placebo o tratamiento habitual)<svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="18" width="36" height="14" rx="7" transform="rotate(-35 24 25)" stroke-dasharray="4 3"/><path d="M19 15l10 15" stroke-dasharray="3 3"/></svg></div></div><span class="arr" aria-hidden="true">→</span><div class="st"><b>4</b>Comparación de la variable principal<svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 40h36"/><rect x="11" y="22" width="8" height="18" rx="1.5"/><rect x="29" y="12" width="8" height="28" rx="1.5"/><path d="M15 16v-4M33 8V5"/></svg></div></div>${CAP("Figura. Estructura de un ensayo clínico aleatorizado y controlado.")}</div>`},
+"m0-l3#2":{a:"<h3>La jerarquía de la evidencia</h3>",h:`<div class="fig"><div class="pyr pyi"><button type="button" class="pyb top" style="width:44%" data-py="0" aria-expanded="false">Revisiones sistemáticas y metaanálisis</button><button type="button" class="pyb" style="width:58%" data-py="1" aria-expanded="false">Ensayos clínicos aleatorizados</button><button type="button" class="pyb" style="width:72%" data-py="2" aria-expanded="false">Estudios observacionales</button><button type="button" class="pyb" style="width:86%" data-py="3" aria-expanded="false">Series de casos</button><button type="button" class="pyb" style="width:100%" data-py="4" aria-expanded="false">Opinión de expertos</button></div><div class="pyp" aria-live="polite"><p class="pyh">Pulsa cada nivel de la pirámide para ver qué es.</p><div class="pyd" data-pyd="0"><b>Revisiones sistemáticas y metaanálisis.</b> Reúnen todos los estudios publicados sobre una misma pregunta, con un método explícito para buscarlos y valorarlos. El metaanálisis combina después sus resultados con estadística, lo que da una estimación más precisa que cualquier estudio aislado. Las revisiones de Cochrane son el ejemplo clásico.</div><div class="pyd" data-pyd="1"><b>Ensayos clínicos aleatorizados.</b> Los participantes se asignan al azar a recibir el tratamiento o el control. El azar reparte por igual los factores que no se conocen, así que la diferencia final se puede atribuir al tratamiento. Son la base de la autorización de un medicamento.</div><div class="pyd" data-pyd="2"><b>Estudios observacionales.</b> Observan lo que ocurre en la práctica sin decidir quién recibe qué tratamiento, por ejemplo en estudios de cohortes o de casos y controles. Sirven para ver efectos raros, a largo plazo o en la vida real, pero otros factores pueden confundir los resultados.</div><div class="pyd" data-pyd="3"><b>Series de casos.</b> Describen a un grupo de pacientes con una misma enfermedad o tratamiento, sin grupo de comparación. No permiten demostrar causa y efecto, pero ayudan a detectar problemas nuevos, como una posible reacción adversa en farmacovigilancia.</div><div class="pyd" data-pyd="4"><b>Opinión de expertos.</b> Se basa en la experiencia y el criterio de especialistas, no en datos recogidos de forma sistemática. Es útil cuando no existe otra evidencia, pero es la más expuesta a sesgos personales.</div></div>${CAP("Figura. Jerarquía de la evidencia: arriba, la más sólida.")}</div>`},
+"m2-l2":{a:"<h3>Los estándares principales</h3>",h:`<div class="fig">${FL(["CDASH: recogida de datos en el ensayo","SDTM: datos tabulados por dominios","ADaM: datos preparados para el análisis","Tablas, listados y figuras del informe"])}<div class="chips"><span>Define-XML documenta los metadatos de todo el recorrido</span><span>Trazabilidad de cada número hasta el dato original</span></div>${CAP("Figura. El recorrido de los datos clínicos según los estándares CDISC.")}</div>`},
+"m2-l3":{a:"<h3>OMOP y OHDSI</h3>",h:`<div class="fig">${FL(["Se diseña un paquete de análisis común","Cada centro lo ejecuta en local sobre sus datos en OMOP","Los datos de pacientes no salen del centro","Solo vuelven resultados agregados","Se combinan en una evidencia conjunta"])}${CAP("Figura. Análisis federado sobre el modelo común OMOP.")}</div>`},
+"m3-l1":{a:"start",h:`<div class="fig">${FL(["Diseño y protocolo","Puesta en marcha: centros, autorizaciones y contratos","Reclutamiento de pacientes","Ejecución y monitorización","Cierre, análisis e informe (CSR)"])}${CAP("Figura. Las etapas de un ensayo clínico.")}</div>`},
+"m4-l2":{a:"<h3>El ciclo del caso</h3>",h:`<div class="fig">${FL(["Recepción y registro (día 0)","Triaje: validez y gravedad","Introducción de datos","Codificación MedDRA y WHODrug","Evaluación médica","Envío E2B(R3) a las autoridades"])}<div class="chips"><span>Casos graves: 15 días</span><span>Casos no graves: 90 días</span></div>${CAP("Figura. Ciclo de vida de un caso individual de seguridad (ICSR) en la UE.")}</div>`},
+"m4-l3":{a:"<h3>Métodos de desproporcionalidad</h3>",h:`<div class="fig"><div class="scroll"><table class="t22"><thead><tr><th></th><th>Reacción Y</th><th>Otras reacciones</th></tr></thead><tbody><tr><th>Medicamento X</th><td><b>a</b> = 20</td><td><b>b</b> = 980</td></tr><tr><th>Otros medicamentos</th><td><b>c</b> = 200</td><td><b>d</b> = 98.800</td></tr></tbody></table></div><div class="chips"><span>PRR = [a/(a+b)] / [c/(c+d)] ≈ 9,9</span><span>ROR = (a·d) / (b·c) ≈ 10,1</span></div>${CAP("Figura. Tabla 2x2 del ejemplo de la lección.")}</div>`},
+"m5-l3":{a:"<h3>Documentos típicos</h3>",h:`<div class="fig"><div class="vm"><div class="st">Requisitos de usuario (URS)</div><span class="vv">se verifica con</span><div class="st">Pruebas de desempeño (PQ)</div><div class="st">Especificación funcional</div><span class="vv">se verifica con</span><div class="st">Pruebas de operación (OQ)</div><div class="st">Especificación de diseño</div><span class="vv">se verifica con</span><div class="st">Pruebas de instalación (IQ)</div><div class="st vb">Construcción o configuración del sistema</div></div>${CAP("Figura. Modelo en V de validación: cada nivel de especificación se verifica con su nivel de pruebas.")}</div>`},
+"m5-l4":{a:"<h3>Modelos estáticos y la IA generativa</h3>",h:`<div class="fig"><div class="tree"><div class="st">¿Afecta a la seguridad del paciente, la calidad del producto o la integridad de datos GxP?</div><div class="br"><span class="no">No</span> Fuera del Anexo 22; aplican otras normas.</div><div class="st">¿Es un uso crítico para GMP?</div><div class="br"><span class="no">No</span> Admisible con una persona cualificada responsable, incluso con IA generativa.</div><div class="st">¿El modelo es estático y determinista?</div><div class="br"><span class="si">Sí</span> Validación completa según el anexo: uso previsto, métricas, datos de prueba independientes y monitorización.</div><div class="br"><span class="no">No</span> Excluido de usos críticos en el borrador (modelos adaptativos, probabilísticos o generativos).</div></div>${CAP("Figura. Cómo situar un caso de uso según el borrador del Anexo 22. Comprueba el texto final.")}</div>`},
+"m6-l4":{a:"<h3>Componentes</h3>",h:`<div class="fig">${FL(["Pregunta del usuario autenticado","Búsqueda en documentos aprobados, con sus permisos","Fragmentos recuperados con su versión","El modelo responde citando las fuentes","Revisión humana","Registro completo (audit trail)"])}${CAP("Figura. Arquitectura de un asistente RAG para un entorno regulado.")}</div>`},
+"m7-l2":{a:"<h3>Los siete pasos</h3>",h:`<div class="fig"><div class="rm"><span></span><span class="h">Influencia baja</span><span class="h">Influencia media</span><span class="h">Influencia alta</span><span class="h v">Consecuencia alta</span><span class="r2">Riesgo medio</span><span class="r3">Riesgo alto</span><span class="r3">Riesgo alto</span><span class="h v">Consecuencia media</span><span class="r1">Riesgo bajo</span><span class="r2">Riesgo medio</span><span class="r3">Riesgo alto</span><span class="h v">Consecuencia baja</span><span class="r1">Riesgo bajo</span><span class="r1">Riesgo bajo</span><span class="r2">Riesgo medio</span></div>${CAP("Figura. Riesgo del modelo como combinación de su influencia en la decisión y de la consecuencia de un error. Matriz orientativa.")}</div>`},
+"m7-l3":{a:"<h3>Niveles de riesgo</h3>",h:`<div class="fig"><div class="pyr"><div style="width:40%" class="top">Prácticas prohibidas (desde febrero de 2025)</div><div style="width:60%">Alto riesgo (Anexo III: diciembre de 2027; Anexo I: agosto de 2028)</div><div style="width:80%">Obligaciones de transparencia</div><div style="width:100%">Riesgo mínimo: sin obligaciones específicas</div></div>${CAP("Figura. Niveles de riesgo del reglamento europeo de IA, con las fechas del acuerdo de mayo de 2026.")}</div>`},
+"m8-l1":{a:"<h3>La matriz</h3>",h:`<div class="fig"><div class="q22"><span class="ax">Valor alto</span><div class="qa"><b>Proyectos estratégicos</b>Preparar datos y gobernanza</div><div class="qb"><b>Victorias rápidas</b>Empezar por aquí</div><span class="ax">Valor bajo</span><div class="qc"><b>Descartar</b>No compensa</div><div class="qd"><b>Mejoras menores</b>Si sobra capacidad</div><span></span><span class="ax">Facilidad baja</span><span class="ax">Facilidad alta</span></div>${CAP("Figura. Matriz de priorización de casos de uso por valor y facilidad.")}</div>`},
+"m8-l3":{a:"<h3>El patrón que funciona</h3>",h:`<div class="fig">${FL(["Mes 1: exploración con datos sintéticos","Mes 2: requisitos, riesgos y plan de validación","Meses 3 y 4: sprints con pruebas automatizadas","Mes 5: pruebas formales con criterios fijados","Mes 6: informe de validación y producción","Después: monitorización y control de cambios"])}${CAP("Figura. Combinación de trabajo ágil e hitos formales de validación.")}</div>`},
+"m9-l4":{a:"<h3>Clasificación de la información</h3>",h:`<div class="fig"><div class="stack"><div class="st">Usuario con identidad corporativa y doble factor</div><div class="st">Filtro de entrada: datos personales e instrucciones sospechosas</div><div class="st">Búsqueda filtrada por los permisos del usuario</div><div class="st">Modelo en región europea, sin retención de datos</div><div class="st">Filtro de salida y validación</div><div class="st">Revisión humana antes de cualquier acción</div></div><div class="chips"><span>Cifrado en tránsito y en reposo en todas las capas</span><span>Registro y monitorización continua</span></div>${CAP("Figura. Capas de control de un asistente de IA seguro.")}</div>`},
+"m9-l6":{a:"<h3>Respuesta a incidentes con IA</h3>",h:`<div class="fig">${FL(["Detección y registro","Contención","Evaluación del alcance y del riesgo","Notificación si procede (72 horas en brechas de datos personales)","Erradicación de la causa","Recuperación","Lecciones aprendidas"])}${CAP("Figura. Fases de la respuesta a un incidente que afecta a un sistema de IA.")}</div>`}
+};
+function withFig(id,b){
+ for(const k of [id,id+"#2"]){const f=FIG[k];if(!f)continue;
+  if(f.a==="start"){const i=b.indexOf("</p>");b=i<0?f.h+b:b.slice(0,i+4)+f.h+b.slice(i+4)}
+  else{const i=b.indexOf(f.a);if(i<0)continue;const j=b.indexOf("</p>",i);b=j<0?b+f.h:b.slice(0,j+4)+f.h+b.slice(j+4)}}
+ return b}
 </script>
 <script>
 {
@@ -2219,7 +2422,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4h2c.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>';
 const allL=()=>M.flatMap(m=>m.l.map(l=>({l,m})));
 const bank=m=>m.q.concat(Q2[m.id]||[]);
-const body=l=>l.b+(X[l.id]||"");
+const body=l=>withFig(l.id,l.b+(X[l.id]||""));
 const mi=m=>M.indexOf(m);
 const passed=m=>!!S.tests[m.id]?.passed;
 const modOpen=m=>mi(m)===0||passed(M[mi(m)-1]);
@@ -2227,14 +2430,16 @@ const lesOpen=(m,j)=>modOpen(m)&&(j===0||!!S.read[m.l[j-1].id]);
 const testOpen=m=>modOpen(m)&&m.l.every(l=>S.read[l.id]);
 const modPct=m=>Math.round((m.l.filter(l=>S.read[l.id]).length+(passed(m)?1:0))/(m.l.length+1)*100);
 const totPct=()=>{let n=0,d=0;for(const m of M){n+=m.l.length+1;d+=m.l.filter(l=>S.read[l.id]).length+(passed(m)?1:0)}return Math.round(d/n*100)};
+const allDone=()=>M.every(m=>passed(m)&&m.l.every(l=>S.read[l.id]));
+const HOURS=105;
 const words=l=>body(l).replace(/<[^>]+>/g," ").split(/\s+/).filter(Boolean).length;
 const mins=l=>Math.max(5,Math.round(words(l)/180));
 
 function loadLocal(){try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v)S={...S,...v}}catch(e){}S.fav=S.fav||{}}
-function merge(o){if(!o)return;S.read={...(o.read||{}),...S.read};S.tasks={...(o.tasks||{}),...S.tasks};S.fav={...(o.fav||{}),...S.fav};for(const k in o.tests||{}){const a=o.tests[k],b=S.tests[k];if(!b||(a.best||0)>(b.best||0))S.tests[k]={...a,set:b?.set||a.set}}if(!S.last)S.last=o.last||""}
+function merge(o){if(!o)return;S.read={...(o.read||{}),...S.read};S.tasks={...(o.tasks||{}),...S.tasks};S.fav={...(o.fav||{}),...S.fav};for(const k in o.tests||{}){const a=o.tests[k],b=S.tests[k];if(!b||(a.best||0)>(b.best||0))S.tests[k]={...a,set:b?.set||a.set}}if(!S.last)S.last=o.last||"";if(!S.name&&o.name)S.name=o.name;if(!S.doneAt&&o.doneAt)S.doneAt=o.doneAt;if(!S.doneISO&&o.doneISO)S.doneISO=o.doneISO;if(!S.lang&&o.lang)S.lang=o.lang;S.notes={...(o.notes||{}),...(S.notes||{})}}
 let tmr=null;
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}clearTimeout(tmr);tmr=setTimeout(()=>{if(ref)ref.set(JSON.parse(JSON.stringify(S))).catch(()=>{})},600)}
-function toast(t){const d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),3500)}
+function save(){if(NOSAVE)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}clearTimeout(tmr);tmr=setTimeout(()=>{if(ref)ref.set(JSON.parse(JSON.stringify(S))).catch(()=>{})},600)}
+function toast(t){const d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=T(t);document.body.appendChild(d);setTimeout(()=>d.remove(),3500)}
 const favBtn=(k,sm)=>`<button class="fav ${sm?"sm":""} ${S.fav[k]?"on":""}" data-fav="${esc(k)}" aria-pressed="${!!S.fav[k]}" aria-label="${S.fav[k]?"Quitar de favoritos":"Añadir a favoritos"}">${HEART}</button>`;
 
 function art(){return `<svg viewBox="0 0 300 300" class="art" aria-hidden="true"><defs>
@@ -2248,7 +2453,7 @@ function ck(m){if(!modOpen(m))return `<span class="ck l">🔒</span>`;const p=mo
 function side(h){
  $("side").innerHTML=`<a href="#inicio" class="${h==="inicio"?"on":""}">Inicio</a>`+M.map(m=>{
   const open=h===m.id||h.startsWith(m.id+"-"),mo=modOpen(m);
-  return `<a class="mod ${h===m.id?"on":""} ${mo?"":"lk"}" href="#${m.id}">${ck(m)}<span>${mi(m)}. ${esc(m.t)}</span></a>`+(open?m.l.map((l,j)=>{const op=lesOpen(m,j);return `<a class="sub ${h===l.id?"on":""} ${op?"":"lk"}" href="#${l.id}"><span class="ck ${S.read[l.id]?"y":op?"":"l"}">${S.read[l.id]?"✓":op?"":"🔒"}</span><span>${esc(l.t)}</span></a>`}).join("")+`<a class="sub ${h===m.id+"-test"?"on":""} ${testOpen(m)?"":"lk"}" href="#${m.id}-test"><span class="ck ${passed(m)?"y":testOpen(m)?"":"l"}">${passed(m)?"✓":testOpen(m)?"":"🔒"}</span><span>Test del módulo</span></a>`:"")}).join("")+`<a class="mod ${h==="final"?"on":""}" href="#final"><span class="ck ${FINAL.every((_,i)=>S.tasks[i])?"y":""}">${FINAL.every((_,i)=>S.tasks[i])?"✓":""}</span><span>Trabajo final</span></a>`;
+  return `<a class="mod ${h===m.id?"on":""} ${mo?"":"lk"}" href="#${m.id}">${ck(m)}<span>${mi(m)}. ${esc(m.t)}</span></a>`+(open?m.l.map((l,j)=>{const op=lesOpen(m,j);return `<a class="sub ${h===l.id?"on":""} ${op?"":"lk"}" href="#${l.id}"><span class="ck ${S.read[l.id]?"y":op?"":"l"}">${S.read[l.id]?"✓":op?"":"🔒"}</span><span>${esc(l.t)}</span></a>`}).join("")+`<a class="sub ${h===m.id+"-test"?"on":""} ${testOpen(m)?"":"lk"}" href="#${m.id}-test"><span class="ck ${passed(m)?"y":testOpen(m)?"":"l"}">${passed(m)?"✓":testOpen(m)?"":"🔒"}</span><span>Test del módulo</span></a>`:"")}).join("")+`<a class="mod ${h==="final"?"on":""}" href="#final"><span class="ck ${FINAL.every((_,i)=>S.tasks[i])?"y":""}">${FINAL.every((_,i)=>S.tasks[i])?"✓":""}</span><span>Trabajo final</span></a><a class="mod ${h==="titulo"?"on":""} ${allDone()?"":"lk"}" href="#titulo"><span class="ck ${allDone()?"y":"l"}">${allDone()?"✓":"🔒"}</span><span>Certificado de finalización</span></a>`;
  const p=totPct();$("gbar").style.width=p+"%";$("gtxt").textContent=p+"% completado";
  document.querySelectorAll("#tabs a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+h));
 }
@@ -2258,11 +2463,10 @@ function nextStep(){for(const m of M){if(!modOpen(m))break;for(let j=0;j<m.l.len
 function home(){
  const nx=nextStep(),nl=allL().length,favs=Object.keys(S.fav).length;
  const brush='<svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26 C60 12,140 8,296 14 M20 34 C90 22,180 20,288 24" fill="none" stroke="#ff3131" stroke-width="7" stroke-linecap="round"/></svg>';
- const tl=M.map(m=>`<span>${esc(m.t)}</span>`).join("");
- return `<section class="hero"><img src="logo-full.png" alt="Campus IA Pharma" style="width:min(210px,50vw);height:auto;display:block;margin:0 auto 18px"><h1>Todo el <span class="u">máster${brush}</span>.</h1><p class="lead">Tu campus personal para dominar la inteligencia artificial aplicada a la industria farmacéutica, aunque no vengas del sector.</p><p><a class="btn" href="#${nx.h}">${totPct()?"Continuar":"Empezar"}</a></p><p class="note">Siguiente: ${esc(nx.t)}</p>
+ return `<section class="hero"><img class="lg-d" src="logo-full.png" alt="Campus IA Pharma" style="width:min(210px,50vw);height:auto;display:block;margin:0 auto 18px"><img class="lg-l" src="logo-full-light.png" alt="" style="width:min(210px,50vw);height:auto;display:block;margin:0 auto 18px"><h1>Todo el <span style="white-space:nowrap"><span class="u">programa${brush}</span>.</span></h1><p class="lead">Tu campus personal para dominar la inteligencia artificial aplicada a la industria farmacéutica, aunque no vengas del sector.</p><p><a class="btn" href="#${nx.h}">${totPct()?"Continuar":"Empezar"}</a></p><p class="note">Siguiente: ${esc(nx.t)}</p>
  <div class="pills"><span>${M.length} módulos</span><span>${nl} lecciones</span><span>Tests de ${N} preguntas</span><span>Documentos en PDF</span><span>A tu ritmo</span></div></section>
- <div class="band" aria-hidden="true"><div>${tl}${tl}</div></div>
  <div class="row" style="margin:0 0 22px;justify-content:flex-start;gap:18px">${ring(totPct())}<div><strong>${M.filter(passed).length} de ${M.length} módulos aprobados</strong><br><span class="note">${Object.keys(S.read).length} lecciones leídas · ${favs} favoritos</span><br><button class="btn alt" data-pdf="curso-completo" style="margin-top:8px">Descargar el curso completo (PDF)</button></div></div>
+${allDone()?`<div class="lock" style="border-color:var(--vi)"><span style="font-size:28px">🎓</span><div><strong>¡Formación completada!</strong><br>Ya puedes obtener tu certificado de finalización.<br><a class="btn" style="margin-top:8px" href="#titulo">Ver mi certificado</a></div></div>`:""}
  <h2>Módulos <em>del curso</em></h2><p class="note">Cada módulo se desbloquea al aprobar el test del anterior con un ${PASS} %.</p><div class="grid">${M.map(m=>{const p=modPct(m),t=S.tests[m.id],op=modOpen(m);return `<a class="card ${op?"":"lk"}" href="#${m.id}"><span class="n">${op?"":"🔒 "}Módulo ${mi(m)}</span><strong>${esc(m.t)}</strong><small>${esc(m.d)}</small><div class="bar"><i style="width:${p}%"></i></div><small>${m.l.filter(l=>S.read[l.id]).length}/${m.l.length} lecciones · ${t?.passed?`aprobado (${t.best} %)`:t?`mejor nota ${t.best} %`:"test pendiente"}</small></a>`}).join("")}
  <a class="card" href="#final"><span class="n">Cierre</span><strong>Trabajo final</strong><small>Un sistema de IA completo con su documentación regulatoria, para tu portfolio.</small><div class="bar"><i style="width:${Math.round(FINAL.filter((_,i)=>S.tasks[i]).length/FINAL.length*100)}%"></i></div><small>${FINAL.filter((_,i)=>S.tasks[i]).length}/${FINAL.length} tareas</small></a></div>
  <p class="note" style="margin-top:24px">El estado normativo corresponde a diciembre de 2026. Consulta la bibliografía para ver las fuentes oficiales.</p>`}
@@ -2283,6 +2487,7 @@ function lesson(m,j){const l=m.l[j],i=mi(m),next=m.l[j+1];
  if(!lesOpen(m,j))return crumb+`<h2>${esc(l.t)}</h2>`+locked("Marca como leída la lección anterior para continuar.",m.l[j-1].id,"Ir a la lección anterior");
  S.last=l.id;save();const rd=!!S.read[l.id];
  return crumb+`<article class="lesson"><div class="head"><div><h2>${esc(l.t)}</h2><p class="note">${mins(l)} minutos de lectura</p></div>${favBtn(l.id)}</div>${body(l)}</article>
+ <section class="notes"><h3>Mis notas</h3><p class="note">Apuntes personales sobre esta lección. Se guardan automáticamente y solo los ves tú. <span id="noteSt"></span></p><textarea id="note-${l.id}" class="notranslate" data-note="${l.id}" aria-label="Mis notas de la lección" placeholder="Escribe aquí tus ideas, dudas o ejemplos…">${esc((S.notes||{})[l.id]||"")}</textarea></section>
  <div class="row"><button class="btn ${rd?"alt":""}" id="mark" data-id="${l.id}">${rd?"Leída ✓ (desmarcar)":"Marcar como leída y continuar"}</button><span style="display:flex;gap:10px;flex-wrap:wrap">${j>0?`<a class="btn alt" href="#${m.l[j-1].id}">Anterior</a>`:""}${next?(rd?`<a class="btn alt" href="#${next.id}">Siguiente lección</a>`:`<button class="btn alt" disabled title="Marca la lección como leída para continuar">Siguiente lección 🔒</button>`):(rd?`<a class="btn" href="#${m.id}-test">Ir al test</a>`:`<button class="btn" disabled>Ir al test 🔒</button>`)}</span></div>`}
 
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -2302,13 +2507,14 @@ function test(m){const i=mi(m),t=S.tests[m.id],B=bank(m);
 
 function favs(){
  const ls=allL().filter(x=>S.fav[x.l.id]),gs=[];
- return `<h2>Mis <em>favoritos</em></h2><p class="note">Pulsa el corazón en cualquier lección para guardarla aquí y consultarlo rápido.</p>
- ${ls.length||gs.length?"":`<div class="lock"><span style="font-size:28px;color:var(--mg)">♥</span><div>Todavía no tienes favoritos. Abre una lección y pulsa el corazón.</div></div>`}
+ return `<h2>Mis <em>favoritos</em></h2><p class="note">Pulsa el corazón en cualquier lección para guardarla aquí y consultarla rápido. Aquí también encontrarás todas tus notas.</p>
+ ${ls.length||gs.length||Object.keys(S.notes||{}).length?"":`<div class="lock"><span style="font-size:28px;color:var(--mg)">♥</span><div>Todavía no tienes favoritos. Abre una lección y pulsa el corazón.</div></div>`}
  ${ls.length?`<h3>Lecciones</h3><div class="list">${ls.map(({l,m})=>`<div class="it"><a href="#${l.id}" style="flex:1;border:0;padding:0;background:none"><span><small class="note">Módulo ${mi(m)} · ${esc(m.t)}</small><br>${esc(l.t)}</span></a>${favBtn(l.id,1)}</div>`).join("")}</div>`:""}
+ ${Object.keys(S.notes||{}).length?`<h3>Mis notas</h3><div class="list">${allL().filter(x=>(S.notes||{})[x.l.id]).map(({l,m})=>`<a href="#${l.id}" style="display:block"><small class="note">Módulo ${mi(m)} · ${esc(l.t)}</small><br><span class="notranslate">${esc(S.notes[l.id].slice(0,160))}${S.notes[l.id].length>160?"…":""}</span></a>`).join("")}</div>`:""}
  ${gs.length?`<h3>Términos del glosario</h3><div class="gl">${gs.map(g=>`<div class="g"><dl><dt>${esc(g[0])}</dt><dd>${esc(g[1])}</dd></dl>${favBtn("g:"+g[0],1)}</div>`).join("")}</div>`:""}`}
 
-function glos(){return `<h2>Glosario <em>de términos</em></h2><p class="note">${GLOS.length} términos del curso, ordenados alfabéticamente. Escribe para filtrar.</p><p><button class="btn alt" data-pdf="glosario">Descargar el glosario (PDF)</button></p><input class="search" id="gsearch" type="search" placeholder="Buscar término o definición…" aria-label="Buscar en el glosario" value="${esc(gq)}"><div class="gplain" id="glist">${glist()}</div>`}
-function glist(){const q=gq.trim().toLowerCase(),r=GLOS.filter(g=>!q||(g[0]+" "+g[1]).toLowerCase().includes(q));return r.length?r.map(g=>`<p class="gt"><b>${esc(g[0])}</b>. ${esc(g[1])}</p>`).join(""):`<p class="note">No hay términos que coincidan.</p>`}
+function glos(){return `<h2>Glosario <em>de términos</em></h2><p class="note">${GLOS.length} términos del curso, ordenados alfabéticamente. Escribe para filtrar. Los términos en rojo son organismos, normas o estándares: pulsa para abrir su página oficial.</p><p><button class="btn alt" data-pdf="glosario">Descargar el glosario (PDF)</button></p><input class="search" id="gsearch" type="search" placeholder="Buscar término o definición…" aria-label="Buscar en el glosario" value="${esc(gq)}"><div class="gplain" id="glist">${glist()}</div>`}
+function glist(){const q=gq.trim().toLowerCase(),r=GLOS.filter(g=>!q||(g[0]+" "+g[1]).toLowerCase().includes(q));return r.length?r.map(g=>`<p class="gt">${g[2]?`<a class="gl-a" href="${g[2]}" target="_blank" rel="noopener">${esc(g[0])}</a>`:`<b>${esc(g[0])}</b>`}. ${esc(g[1])}</p>`).join(""):`<p class="note">No hay términos que coincidan.</p>`}
 
 function bib(){return `<div class="bib"><h2>Bibliografía <em>y fuentes oficiales</em></h2><p class="note">Fuentes de las que procede la información del curso, priorizando las oficiales (agencias, legislación y organismos de normalización). Los enlaces se abren fuera de la plataforma. Comprueba siempre la versión vigente de cada documento.</p>${BIB.map(([s,items])=>`<h3>${esc(s)}</h3>${items.map(([t,u,d])=>`<a class="b" href="${u}" target="_blank" rel="noopener"><span>${esc(t)}</span><small>${esc(d)} · ${esc(u.replace(/^https:\/\//,""))}</small></a>`).join("")}`).join("")}</div>`}
 
@@ -2318,13 +2524,65 @@ function help(){return `<div class="help"><h2>Cómo funciona <em>la plataforma</
 <h3>Tests</h3><p>El test se desbloquea cuando has leído todas las lecciones del módulo. Tiene ${N} preguntas elegidas al azar de un banco de más de 40 por módulo. Se aprueba con un ${PASS} %. Al corregir verás en verde la respuesta correcta, en rojo la tuya si has fallado, y el razonamiento de cada pregunta. Si no apruebas, el siguiente módulo sigue bloqueado; al repetir, el test te mostrará preguntas distintas de las del intento anterior.</p>
 <h3>Progreso</h3><p>La barra superior, el menú lateral y las fichas de cada módulo muestran tu avance. Un módulo se completa con todas sus lecciones leídas y el test aprobado. El progreso se guarda en tu cuenta y lo ves en cualquier dispositivo.</p>
 <h3>Favoritos</h3><p>Pulsa el corazón de una lección para guardarla. Encontrarás tus lecciones favoritas en la pestaña <strong>Favoritos</strong>.</p>
+<h3>Notas personales</h3><p>Al final de cada lección hay un espacio de notas. Lo que escribes se guarda automáticamente y puedes repasar todas tus notas en la pestaña <strong>Favoritos</strong>.</p>
+<h3>Más espacio de lectura</h3><p>El botón con el icono de panel, a la izquierda del logo, oculta o muestra el menú lateral. La plataforma recuerda tu elección.</p>
 <h3>Glosario y bibliografía</h3><p>El <strong>Glosario</strong> reúne los términos y siglas del curso, con buscador y descarga en PDF. La <strong>Bibliografía</strong> enlaza a las fuentes oficiales (EMA, AEMPS, FDA, ICH, EUR-Lex y organismos de estándares).</p>
 <h3>Documentos en PDF</h3><p>Cada módulo tiene un botón para descargar su documento en PDF, y en el inicio puedes descargar el curso completo con glosario y bibliografía. Los documentos contienen solo el material de estudio, sin los tests. El navegador te pedirá confirmar la descarga.</p>
 <h3>Trabajo final</h3><p>Al terminar los módulos, el trabajo final te guía con una lista de tareas para construir un proyecto completo para tu portfolio.</p>
+<h3>Certificado de finalización</h3><p>Cuando completas los 10 módulos (todas las lecciones leídas y todos los tests aprobados) se desbloquea tu certificado de finalización. Escribe tu nombre y descárgalo en PDF: incluye los temas tratados, las horas de estudio, tu nota media y la fecha de finalización. Es un certificado personal, sin validez académica oficial.</p>
 <h3>Aviso sobre el contenido</h3><p>El contenido es formativo y refleja la normativa conocida a diciembre de 2026. Algunas normas, como el Anexo 22 de GMP o el ómnibus del reglamento europeo de IA, estaban en tramitación: consulta la versión vigente en las fuentes oficiales.</p></div></div>`}
 
+
+function avgScore(){const v=M.map(m=>S.tests[m.id]?.best||0);return Math.round(v.reduce((x,y)=>x+y,0)/v.length)}
+function certDate(){if(!S.doneISO){const n=new Date();S.doneISO=n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0");save()}const [y,mo,dd]=S.doneISO.split("-").map(Number);return new Date(y,mo-1,dd).toLocaleDateString(LLOC[LANG]||"es-ES",{day:"numeric",month:"long",year:"numeric"})}
+function titulo(){
+ const head=`<div class="crumb"><a href="#inicio">Inicio</a> › Certificado de finalización</div><h2>Certificado <em>de finalización</em></h2>`;
+ if(!allDone()){const pend=M.filter(m=>!(passed(m)&&m.l.every(l=>S.read[l.id])));return head+`<div class="lock"><span style="font-size:28px">🔒</span><div><strong>Se desbloquea al completar toda la formación</strong><br>Te faltan ${pend.length} módulos por completar (todas sus lecciones leídas y el test aprobado): ${pend.map(m=>"módulo "+mi(m)).join(", ")}.<br><a class="btn alt" style="margin-top:8px" href="#${nextStep().h}">Continuar la formación</a></div></div>`}
+ const nm=S.name||"";
+ return head+`<p class="note">Escribe tu nombre tal como quieres que aparezca y descarga el certificado en PDF.</p>
+ <div class="row" style="justify-content:flex-start;margin:12px 0 22px"><label for="certName" class="note" style="width:100%">Nombre completo</label><input id="certName" class="search" style="max-width:420px" value="${esc(nm)}" placeholder="Tu nombre y apellidos" autocomplete="name"><button class="btn" id="certPdf">Descargar el certificado (PDF)</button></div>
+ <div class="cert" id="certView">
+  <div class="cb"><img src="logo-full.png" alt="Campus IA Pharma"></div>
+  <div class="cc">
+   <p class="ck2">Certificado de finalización</p>
+   <p class="cs">Se otorga a</p>
+   <p class="cn" id="certNameOut">${esc(nm||"Tu nombre")}</p>
+   <p class="ct">por haber completado el <strong>Programa Avanzado en IA para la Industria Farmacéutica</strong>, con ${M.length} módulos y ${allL().length} lecciones superados, tests aprobados con una nota media del ${avgScore()} % y una dedicación estimada de <strong>${HOURS} horas de estudio</strong>.</p>
+   <div class="cm">${M.map(m=>`<span><b>${mi(m)}</b> ${esc(m.t)}</span>`).join("")}</div>
+   <div class="cf"><span>Fecha de finalización<br><b>${esc(certDate())}</b></span><span style="text-align:right">Campus IA Pharma<br><b>NexoraX</b></span></div>
+   <p class="cl">Reconocimiento de formación de carácter personal, sin validez académica oficial. © 2026 NexoraX Campus IA Pharma.</p>
+  </div>
+ </div>`}
+
+async function certPdf(btn){
+ const name=(S.name||"").trim();if(!name){toast("Escribe tu nombre antes de descargar.");$("certName")?.focus();return}
+ btn.disabled=true;
+ try{
+  const jsPDF=await loadJsPDF(),d=new jsPDF({orientation:"landscape",unit:"mm",format:"a4"}),W=297,H=210;
+  const logo=await logoData();
+  d.setFillColor(0,0,0);d.rect(0,0,78,H,"F");d.addImage(logo,"PNG",11,62,56,51);
+  d.setFillColor(255,49,49);d.rect(78,0,3,H,"F");
+  const x=94;d.setTextColor(255,49,49);d.setFont("helvetica","bold");d.setFontSize(12);d.text(T("CERTIFICADO DE FINALIZACIÓN"),x,26);
+  d.setTextColor(90,90,90);d.setFont("helvetica","normal");d.setFontSize(11);d.text(T("Se otorga a"),x,38);
+  d.setTextColor(20,20,20);d.setFont("helvetica","bold");let fs=30;d.setFontSize(fs);while(d.getTextWidth(name)>W-x-16&&fs>16){fs--;d.setFontSize(fs)}d.text(name,x,52);
+  d.setDrawColor(255,49,49);d.setLineWidth(.8);d.line(x,56,x+60,56);
+  d.setFont("helvetica","normal");d.setFontSize(10.5);d.setTextColor(40,40,40);
+  const par="por haber completado el Programa Avanzado en IA para la Industria Farmacéutica, con "+M.length+" módulos y "+allL().length+" lecciones superados, tests aprobados con una nota media del "+avgScore()+" % y una dedicación estimada de "+HOURS+" horas de estudio.";
+  const lines=d.splitTextToSize(T(par),W-x-16);d.text(lines,x,66);
+  let y=66+lines.length*5+6;d.setFont("helvetica","bold");d.setFontSize(10);d.setTextColor(20,20,20);d.text(T("Temas tratados"),x,y);y+=6;
+  d.setFontSize(9);const colW=(W-x-16)/2;M.forEach((m,i)=>{const cx=x+(i<5?0:colW),cy=y+(i%5)*6.2;d.setFont("helvetica","bold");d.setTextColor(255,49,49);d.text(String(mi(m)),cx,cy);d.setFont("helvetica","normal");d.setTextColor(40,40,40);d.text(d.splitTextToSize(T(m.t),colW-8)[0],cx+5,cy)});
+  y+=5*6.2+8;d.setDrawColor(210,210,210);d.setLineWidth(.3);d.line(x,y,W-16,y);y+=7;
+  d.setFontSize(9);d.setTextColor(90,90,90);d.text(T("Fecha de finalización"),x,y);d.text(T("Horas de estudio"),x+70,y);d.text(T("Nota media"),x+125,y);
+  d.setFont("helvetica","bold");d.setFontSize(11);d.setTextColor(20,20,20);d.text(certDate(),x,y+6);d.text(HOURS+" h",x+70,y+6);d.text(avgScore()+" %",x+125,y+6);
+  d.setFont("helvetica","normal");d.setFontSize(7.5);d.setTextColor(120,120,120);d.text(T("Reconocimiento de formación de carácter personal, sin validez académica oficial. © 2026 NexoraX Campus IA Pharma. Todos los derechos reservados."),x,H-12);
+  const fn=T("Certificado Campus IA Pharma")+" - "+name.replace(/[^\p{L}\p{N} _.-]/gu,"")+".pdf";
+  const dl=window.claude?.use?await window.claude.use("downloads"):null;
+  if(dl){await dl.save({filename:fn,data:d.output("blob")});toast("Certificado descargado.")}else d.save(fn);
+ }catch(e){if(e&&e.code==="declined")toast("Descarga cancelada.");else toast("No se pudo generar el PDF. Inténtalo de nuevo.")}
+ finally{btn.disabled=false}}
+
 function final(){
- return `<div class="crumb"><a href="#inicio">Inicio</a> › Trabajo final</div><h2>Trabajo <em>final</em></h2><p class="lead" style="color:var(--mut)">Sustituye al TFM: un sistema de IA completo para un proceso farmacéutico real, con su documentación regulatoria.</p>
+ return `<div class="crumb"><a href="#inicio">Inicio</a> › Trabajo final</div><h2>Trabajo <em>final</em></h2><p class="lead" style="color:var(--mut)">Un sistema de IA completo para un proceso farmacéutico real, con su documentación regulatoria.</p>
  <div class="lesson"><h3 style="margin-top:0">Temas recomendados</h3><p>Un copiloto de Regulatory Affairs sobre informes públicos de evaluación (EPAR) de la EMA. Un sistema de triaje de notificaciones de farmacovigilancia con datos públicos de openFDA. Un asistente de calidad que analiza desviaciones y propone CAPA sobre datos sintéticos.</p>
  <h3>Qué debe incluir</h3><p>Sistema funcional desplegado, documento de uso previsto y contexto de uso, análisis de riesgos y clasificación regulatoria, plan e informe de validación con métricas reales, caso de negocio y presentación de 15 minutos para dirección.</p>
  <h3>Lista de tareas</h3>${FINAL.map((f,i)=>`<label class="task"><input type="checkbox" id="t${i}" data-i="${i}" ${S.tasks[i]?"checked":""}><span>${esc(f)}</span></label>`).join("")}</div>`}
@@ -2334,29 +2592,172 @@ function render(){
  if(!(cur&&h===cur.m+"-test"))cur=null;
  const m=M.find(x=>x.id===h),tm=M.find(x=>x.id+"-test"===h);let lm=null,lj=-1;
  for(const x of M){const j=x.l.findIndex(l=>l.id===h);if(j>=0){lm=x;lj=j}}
- if(m)html=mod(m);else if(lm)html=lesson(lm,lj);else if(tm)html=test(tm);else if(h==="final")html=final();else if(h==="favoritos")html=favs();else if(h==="glosario")html=glos();else if(h==="bibliografia")html=bib();else if(h==="ayuda")html=help();else html=home();
+ if(m)html=mod(m);else if(lm)html=lesson(lm,lj);else if(tm)html=test(tm);else if(h==="final")html=final();else if(h==="favoritos")html=favs();else if(h==="glosario")html=glos();else if(h==="bibliografia")html=bib();else if(h==="ayuda")html=help();else if(h==="titulo")html=titulo();else html=home();
  $("main").innerHTML=html;side(h);$("side").classList.remove("open");$("menuBtn").setAttribute("aria-expanded","false");
+ translateView();
 }
 
 async function pdf(name,btn){
- try{const dl=window.claude?.use?await window.claude.use("downloads"):null;if(!dl){const l=document.createElement("a");l.href="pdf/"+name+".pdf";l.download="";document.body.appendChild(l);l.click();l.remove();return}
-  btn.disabled=true;const r=await fetch("pdf/"+name+".pdf");if(!r.ok)throw 0;const b=await r.blob();
-  await dl.save({filename:(name==="curso-completo"?"Campus IA Pharma - curso completo":name==="glosario"?"Campus IA Pharma - glosario":"Campus IA Pharma - "+name.replace("m","modulo "))+".pdf",data:b});toast("Documento descargado.")}
+ btn.disabled=true;
+ try{let b;const label=name==="curso-completo"?T("curso completo"):name==="glosario"?T("glosario"):T("módulo")+" "+name.slice(1);
+  if(LANG==="es"){const r=await fetch("pdf/"+name+".pdf");if(!r.ok)throw 0;b=await r.blob()}else{toast("Generando el documento…");b=await buildPDF(name)}
+  const fn="Campus IA Pharma - "+label+(LANG==="es"?"":" ("+LANG.toUpperCase()+")")+".pdf";
+  const dl=window.claude?.use?await window.claude.use("downloads"):null;
+  if(dl){await dl.save({filename:fn,data:b});toast("Documento descargado.")}else{const u=URL.createObjectURL(b),l=document.createElement("a");l.href=u;l.download=fn;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}}
  catch(e){if(e&&e.code==="declined")toast("Descarga cancelada.");else toast("No se pudo descargar el PDF. Inténtalo de nuevo.")}
  finally{btn.disabled=false}}
 
+
+const LANGS=[["es","ES"],["en","EN"],["ca","CA"],["pt","PT"],["it","IT"],["de","DE"]];
+const LNAME={es:"Spanish",en:"English",ca:"Catalan",pt:"Portuguese (Portugal)",it:"Italian",de:"German"};
+const LLOC={es:"es-ES",en:"en-GB",ca:"ca-ES",pt:"pt-PT",it:"it-IT",de:"de-DE"};
+const LHUM={es:"español",en:"inglés",ca:"catalán",pt:"portugués",it:"italiano",de:"alemán"};
+let LANG="es",TR={},trTok=0,sampleFn,NOSAVE=false,DB=null,PREP=null;
+const INL=new Set(["B","STRONG","EM","I","SPAN","A","CODE","SMALL","BR"]);
+const NUMRE=/(?<!⟦)(?<!⟦\/)(?<![\d{])\d+(?:[.,]\d+)*/g;
+function nkey(s){const nums=[];const k=s.replace(NUMRE,m=>{nums.push(m);return "{"+(nums.length-1)+"}"});return {k,nums}}
+function unkey(t,nums){return t.replace(/\{(\d+)\}/g,(m,i)=>nums[+i]??m)}
+function T(s){if(LANG==="es"||!s)return s;const {k,nums}=nkey(s);return TR[k]?unkey(TR[k],nums):s}
+const trKey=l=>"campus-tr2-"+l;
+function loadTR(l){try{TR=JSON.parse(localStorage.getItem(trKey(l))||"{}")}catch(e){TR={}}}
+function saveTR(l=LANG,d=TR){try{localStorage.setItem(trKey(l),JSON.stringify(d))}catch(e){}}
+const isReady=l=>{try{return l==="es"||localStorage.getItem("campus-tr2-ready-"+l)==="1"}catch(e){return false}};
+function skip(el){return el.closest(".notranslate,script,style,svg,select,textarea")}
+function collect(root){
+ const units=[];
+ const walk=el=>{
+  if(skip(el)||el.tagName==="INPUT")return;
+  const kids=[...el.childNodes],hasText=kids.some(n=>n.nodeType===3&&n.textContent.trim());
+  const allInline=kids.every(n=>n.nodeType===3||(n.nodeType===1&&INL.has(n.tagName)&&![...n.children].some(c=>!INL.has(c.tagName)||c.children.length)));
+  if(hasText&&allInline){let s="",k=0;const parts=[];
+   for(const n of kids){if(n.nodeType===3)s+=n.textContent;else if(n.tagName==="BR")s+="\n";else{k++;parts[k]=n;s+="⟦"+k+"⟧"+n.textContent+"⟦/"+k+"⟧"}}
+   if(/[A-Za-zÀ-ÿ]/.test(s))units.push({el,src:s.trim(),parts});return}
+  for(const n of kids){if(n.nodeType===1)walk(n);else if(n.nodeType===3&&n.textContent.trim()&&/[A-Za-zÀ-ÿ]/.test(n.textContent))units.push({node:n,src:n.textContent.trim()})}
+ };
+ walk(root);
+ for(const el of [root,...root.querySelectorAll("[placeholder],[aria-label],[title]")])for(const at of ["placeholder","aria-label","title"]){const v=el.getAttribute&&el.getAttribute(at);if(v&&v.trim()&&!el.closest(".notranslate"))units.push({el,attr:at,src:v.trim()})}
+ return units}
+function apply(u,t){
+ if(u.attr){u.el.setAttribute(u.attr,t);return}
+ if(u.node){const m=u.node.textContent.match(/^(\s*)[\s\S]*?(\s*)$/);u.node.textContent=m[1]+t.trim()+m[2];return}
+ const frag=document.createDocumentFragment(),re=/⟦(\d+)⟧([\s\S]*?)⟦\/\1⟧/g;let last=0,mm;
+ const txt=s=>s.split("\n").forEach((p,i)=>{if(i)frag.appendChild(document.createElement("br"));if(p)frag.appendChild(document.createTextNode(p))});
+ while((mm=re.exec(t))){txt(t.slice(last,mm.index));const o=u.parts[+mm[1]];if(o){const c=o.cloneNode(false);c.textContent=mm[2];frag.appendChild(c)}else txt(mm[2]);last=re.lastIndex}
+ txt(t.slice(last).replace(/⟦\/?\d+⟧/g,""));u.el.replaceChildren(frag)}
+function trUnits(units){const miss=[];for(const u of units){const {k,nums}=nkey(u.src);if(TR[k])apply(u,unkey(TR[k],nums));else miss.push(u)}return miss}
+async function getSample(){if(sampleFn===undefined)sampleFn=window.claude?.use?await window.claude.use("sample"):null;return sampleFn}
+async function trBatch(l,keys){
+ const s=await getSample();if(!s)throw {code:"not_granted"};
+ const out=await s.json("Translate each string of the JSON array below from Spanish into "+LNAME[l]+". The strings come from an e-learning platform about artificial intelligence in the pharmaceutical industry (interface labels, lessons, test questions, glossary). Rules: professional, natural wording; keep placeholders such as {0} and {1} exactly; keep markers such as ⟦1⟧ and ⟦/1⟧ around the corresponding translated words; keep line breaks, URLs, product names and standard acronyms (EMA, FDA, GMP, ICH, CDISC, SDTM, OMOP, MedDRA...), using the target language's usual acronym where one exists (for example RGPD becomes GDPR in English); keep the names Campus IA Pharma and NexoraX. Reply with only a JSON array of "+keys.length+" strings, same order.\n\n"+JSON.stringify(keys),{modelTier:"quick",cache:{gcTime:86400000}});
+ return Array.isArray(out)?out:[]}
+function busy(on,txt){const b=$("trBusy");if(b){b.hidden=!on;if(txt)b.textContent=txt}}
+async function translateView(){
+ if(LANG==="es")return;const tok=++trTok;
+ const roots=[$("main"),$("side"),$("tabs"),document.querySelector(".foot"),document.querySelector(".brand")].filter(Boolean);
+ const miss=trUnits(roots.flatMap(collect));
+ if(!miss.length||PREP)return;
+ if(!(await getSample())){gtFallback(LANG);return}
+ const keys=[...new Set(miss.map(u=>nkey(u.src).k))].slice(0,120);busy(true,T("Traduciendo…"));
+ try{for(let i=0;i<keys.length;i+=45){if(tok!==trTok)return;const b=keys.slice(i,i+45),o=await trBatch(LANG,b);b.forEach((k,j)=>{if(typeof o[j]==="string"&&o[j].trim())TR[k]=o[j]});saveTR();if(tok!==trTok)return;trUnits(miss)}}
+ catch(e){if(e&&(e.code==="not_granted"||e.code==="sampling_disabled")){toast("La traducción automática no está disponible.");setLang("es")}}
+ finally{if(tok===trTok)busy(false)}}
+function gtFallback(l){
+ if(window.claude)return;document.cookie="googtrans=/es/"+l+";path=/";
+ if(!window.__gt){window.__gt=1;const d=document.createElement("div");d.id="gt_el";d.hidden=true;document.body.appendChild(d);
+  window.gtInit=()=>{try{new google.translate.TranslateElement({pageLanguage:"es",autoDisplay:false},"gt_el")}catch(e){}};
+  const s=document.createElement("script");s.src="https://translate.google.com/translate_a/element.js?cb=gtInit";document.body.appendChild(s)}}
+
+/* Recogida de todos los textos de la plataforma */
+const EXTRA=["Guardado","Cambiar a modo claro","Cambiar a modo oscuro","Mostrar el menú lateral","Ocultar el menú lateral","por haber completado el Programa Avanzado en IA para la Industria Farmacéutica, con 10 módulos y 55 lecciones superados, tests aprobados con una nota media del 100 % y una dedicación estimada de 105 horas de estudio.","CERTIFICADO DE FINALIZACIÓN","Se otorga a","Temas tratados","Fecha de finalización","Horas de estudio","Nota media","Reconocimiento de formación de carácter personal, sin validez académica oficial. © 2026 NexoraX Campus IA Pharma. Todos los derechos reservados.","Certificado Campus IA Pharma","Contenido","Glosario","Bibliografía y fuentes oficiales","Comprueba siempre la versión vigente de cada documento.","Módulo","Edición diciembre de 2026 · Material formativo de uso personal","Programa Avanzado en IA para la Industria Farmacéutica","Curso completo: diez módulos de formación, glosario y bibliografía oficial.","Glosario de términos","Términos y siglas de la inteligencia artificial en la industria farmacéutica.","© 2026 NexoraX Campus IA Pharma. Todos los derechos reservados.","curso completo","glosario","módulo","Documento descargado.","Certificado descargado.","Descarga cancelada.","No se pudo descargar el PDF. Inténtalo de nuevo.","No se pudo generar el PDF. Inténtalo de nuevo.","Escribe tu nombre antes de descargar.","Añadido a favoritos","Quitado de favoritos","Traduciendo…","Generando el documento…","Tu nombre","La descarga no está disponible en esta vista."];
+function allKeys(){
+ const savedS=S,savedCur=cur,savedGq=gq,keys=new Set(),add=h=>{const d=document.createElement("div");d.innerHTML=h;collect(d).forEach(u=>keys.add(nkey(u.src).k))};
+ NOSAVE=true;
+ try{
+  const full={read:{},tests:{},tasks:{},fav:{},name:"",doneAt:"",doneISO:"2026-12-18"};M.forEach(m=>{m.l.forEach(l=>{full.read[l.id]=true;full.fav[l.id]=true});full.tests[m.id]={best:100,passed:true}});FINAL.forEach((_,i)=>full.tasks[i]=true);
+  S=full;gq="";
+  [home(),favs(),glos(),bib(),help(),final(),titulo()].forEach(add);
+  M.forEach(m=>{add(mod(m));m.l.forEach((_,j)=>add(lesson(m,j)));const B=bank(m);
+   for(const mode of [0,1,2]){cur={m:m.id,qs:B.map((_,qi)=>({qi,ord:[0,1,2,3]})),ans:{},done:mode>0};if(mode)B.forEach((q,qi)=>cur.ans[qi]=mode===1?q.a:(q.a+1)%4);add(test(m))}});
+  side("inicio");add($("side").innerHTML);side(M[3].l[0].id);add($("side").innerHTML);
+  S={read:{},tests:{},tasks:{},fav:{}};cur=null;
+  [home(),favs(),mod(M[2]),lesson(M[0],1),test(M[0]),titulo()].forEach(add);side(M[0].id);add($("side").innerHTML);
+  [$("tabs"),document.querySelector(".foot"),document.querySelector(".brand")].forEach(e=>e&&add(e.outerHTML));
+  EXTRA.forEach(s=>keys.add(nkey(s).k));
+ }finally{S=savedS;cur=savedCur;gq=savedGq;NOSAVE=false}
+ return [...keys]}
+
+/* Guardado de traducciones en la cuenta */
+async function dbSave(l,dict){if(!DB)return;try{const s=JSON.stringify(dict),n=Math.ceil(s.length/150000);for(let i=0;i<n;i++)await DB.doc("progreso/tr-"+l+"-"+i).set({s:s.slice(i*150000,(i+1)*150000)});await DB.doc("progreso/tr-"+l).set({n,at:new Date().toISOString()})}catch(e){}}
+async function dbLoad(l){if(!DB)return null;try{const m=await DB.doc("progreso/tr-"+l).get();if(!m.exists)return null;const {n}=m.data();let s="";for(let i=0;i<n;i++){const c=await DB.doc("progreso/tr-"+l+"-"+i).get();if(!c.exists)return null;s+=c.data().s}return JSON.parse(s)}catch(e){return null}}
+
+/* Preparación de un idioma completo */
+function prepBox(l){
+ const d=document.createElement("div");d.className="prep notranslate";d.id="prep";d.setAttribute("role","dialog");d.setAttribute("aria-label","Preparar idioma");
+ d.innerHTML=`<strong>Preparar el curso en ${LHUM[l]}</strong><p class="note">Claude traducirá una sola vez todo el contenido: lecciones, tests, glosario, ayuda, trabajo final, certificado y documentos. Tarda unos minutos. Después, el cambio de idioma será instantáneo en todos tus dispositivos.</p><div class="bar"><i id="prepBar"></i></div><p class="note" id="prepTxt">Listo para empezar.</p><div class="row" style="margin-top:8px"><button class="btn" id="prepGo">Preparar ahora</button><button class="btn alt" id="prepNo">Cancelar</button></div>`;
+ document.body.appendChild(d);$("prepNo").onclick=()=>{if(PREP)PREP.stop=true;d.remove();PREP=null;const sel=$("lang");if(sel)sel.value=LANG};$("prepGo").onclick=()=>prepare(l)}
+async function prepare(l){
+ const go=$("prepGo");if(go)go.disabled=true;
+ if(!(await getSample())){$("prepTxt").textContent="La traducción con Claude no está disponible aquí.";return}
+ PREP={stop:false};let dict={};try{dict=JSON.parse(localStorage.getItem(trKey(l))||"{}")}catch(e){}
+ const keys=allKeys().filter(k=>!dict[k]),total=keys.length,batches=[];let cur=[],len=0;
+ for(const k of keys){if(cur.length&&(len+k.length>5000||cur.length>=45)){batches.push(cur);cur=[];len=0}cur.push(k);len+=k.length}if(cur.length)batches.push(cur);
+ let done=0,fail=0,i=0;const upd=()=>{const p=total?Math.round(done/total*100):100;$("prepBar")&&($("prepBar").style.width=p+"%");$("prepTxt")&&($("prepTxt").textContent=`Traduciendo… ${p} % (${done} de ${total} textos)`)};upd();
+ const worker=async()=>{while(i<batches.length&&!PREP?.stop){const b=batches[i++];try{const o=await trBatch(l,b);b.forEach((k,j)=>{if(typeof o[j]==="string"&&o[j].trim())dict[k]=o[j]})}catch(e){if(e&&(e.code==="not_granted"||e.code==="sampling_disabled"||e.code==="rate_limited")){PREP.stop=true;PREP.err=e.code}else fail++}done+=b.length;upd();if(done%450<45)saveTR(l,dict)}};
+ await Promise.all([worker(),worker(),worker()]);
+ saveTR(l,dict);
+ if(PREP?.err){$("prepTxt").textContent=PREP.err==="rate_limited"?"Se ha alcanzado el límite de uso. Lo ya traducido se ha guardado: vuelve a pulsar Preparar más tarde para continuar.":"No se ha podido usar Claude para traducir.";if(go)go.disabled=false;PREP=null;return}
+ if(PREP?.stop){PREP=null;return}
+ try{localStorage.setItem("campus-tr2-ready-"+l,"1")}catch(e){}
+ $("prepTxt").textContent="Guardando en tu cuenta…";await dbSave(l,dict);
+ PREP=null;$("prep")?.remove();setLang(l);toast(fail?T("Idioma preparado. Algunos textos se traducirán al abrirlos."):T("Idioma preparado."))}
+async function setLang(l){
+ if(l!=="es"&&!isReady(l)){
+  const fromDb=await dbLoad(l);
+  if(fromDb){saveTR(l,fromDb);try{localStorage.setItem("campus-tr2-ready-"+l,"1")}catch(e){}}
+  else if(window.claude){prepBox(l);return}
+ }
+ LANG=l;S.lang=l;save();loadTR(l);document.documentElement.lang=l;const sel=$("lang");if(sel)sel.value=l;
+ if(l==="es"){document.cookie="googtrans=;path=/;max-age=0";if(window.__gt&&!window.claude){location.reload();return}}
+ else if(!window.claude)gtFallback(l);
+ const tb=$("tabs");if(tb&&tb.dataset.orig)tb.innerHTML=tb.dataset.orig;const br=document.querySelector(".brand");if(br&&br.dataset.orig)br.innerHTML=br.dataset.orig;const ft=document.querySelector(".foot");if(ft&&ft.dataset.orig)ft.innerHTML=ft.dataset.orig;render()}
+
+/* Documentos PDF en el idioma elegido */
+async function loadJsPDF(){if(!window.jspdf)await new Promise((ok,ko)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";s.onload=ok;s.onerror=ko;document.head.appendChild(s)});return window.jspdf.jsPDF}
+async function logoData(){return fetch("logo-full.png").then(r=>r.blob()).then(b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)}))}
+function trHTML(html){const d=document.createElement("div");d.innerHTML=html;if(LANG!=="es")trUnits(collect(d));return d}
+async function buildPDF(name){
+ const jsPDF=await loadJsPDF(),logo=await logoData(),d=new jsPDF({unit:"mm",format:"a4"}),W=210,H=297,L=20,R=190,BOT=275;let y=0;
+ const np=()=>{d.addPage();y=24};const jt=(ln,x,yy,w,last)=>{const ws=ln.trim().split(" ");if(last||ws.length<2){d.text(ln.trim(),x,yy);return}const tw=ws.reduce((a,v)=>a+d.getTextWidth(v),0),g=(w-tw)/(ws.length-1);if(g>w*.08){d.text(ln.trim(),x,yy);return}let cx=x;for(const v of ws){d.text(v,cx,yy);cx+=d.getTextWidth(v)+g}};const need=h=>{if(y+h>BOT)np()};
+ const para=(txt,size=10.5,style="normal",color=[30,30,30],gap=2.2)=>{d.setFont("helvetica",style);d.setFontSize(size);d.setTextColor(...color);const lines=d.splitTextToSize(txt.replace(/\s+/g," ").trim(),R-L);const lh=size*.42;lines.forEach((ln,i)=>{need(lh);if(size<=11&&style!=="bold")jt(ln,L,y,R-L,i===lines.length-1);else d.text(ln,L,y);y+=lh});y+=gap};
+ const cover=(title,sub)=>{d.setFillColor(0,0,0);d.rect(0,0,W,H,"F");d.addImage(logo,"PNG",L,30,60,55);d.setTextColor(214,220,220);d.setFont("helvetica","bold");d.setFontSize(26);const tl=d.splitTextToSize(title.toUpperCase(),R-L);let yy=210-tl.length*10;d.text(tl,L,yy);yy+=tl.length*10;d.setDrawColor(255,49,49);d.setLineWidth(1.6);d.line(L,yy,L+70,yy);yy+=10;d.setFont("helvetica","normal");d.setFontSize(12);d.text(d.splitTextToSize(sub,R-L),L,yy);d.setFontSize(9);d.setTextColor(255,49,49);d.text(T("Edición diciembre de 2026 · Material formativo de uso personal"),L,280)};
+ const lessonBody=l=>{const dv=trHTML(body(l));for(const el of dv.children){const t=el.textContent;if(!t.trim())continue;if(el.classList.contains("fig")){const cap=el.querySelector(".fig-cap")?.textContent||"",items=el.querySelector(".hb")?[...el.querySelectorAll(".hb-t,.hb .hl")].map(x=>x.classList.contains("hl")?x.textContent.trim()+": "+x.nextElementSibling.textContent.trim():x.textContent.trim().toUpperCase()):[...el.querySelectorAll(".st,.pyr>div,.pyd,.chips span,.br,.q22 div,td,.rm span")].map(x=>x.querySelector(".vtip")?[...x.childNodes].filter(n=>!n.classList||!n.classList.contains("vch")).map(n=>n.textContent).join("").trim()+" "+[...x.querySelectorAll(".vtip")].map(v=>v.firstChild.textContent.trim()+": "+v.querySelector(".tipt").textContent.trim()).join(" · "):x.textContent.trim()).filter(Boolean);para(cap,9.5,"bold",[200,25,25],1);para(items.join("  ›  "),9.5,"normal",[60,60,60],4);continue}if(el.tagName==="H3"){need(14);y+=2;para(t,12.5,"bold",[200,25,25],1.5)}else if(el.classList.contains("ej")){const lines=d.splitTextToSize(t.replace(/\s+/g," ").trim(),R-L-8);const h=lines.length*4.4+6;need(Math.min(h,40));d.setFillColor(244,241,241);d.rect(L,y-4,R-L,Math.min(h,BOT-y+4),"F");d.setFillColor(255,49,49);d.rect(L,y-4,1.4,Math.min(h,BOT-y+4),"F");d.setFont("helvetica","normal");d.setFontSize(10);d.setTextColor(30,30,30);lines.forEach((ln,i)=>{need(4.4);jt(ln,L+5,y,R-L-8,i===lines.length-1);y+=4.4});y+=4}else para(t)}};
+ const module=m=>{np();d.setFont("helvetica","normal");d.setFontSize(10);d.setTextColor(120,120,120);d.text(T("Módulo")+" "+mi(m),L,y);y+=10;d.setFont("helvetica","bold");d.setFontSize(22);d.setTextColor(20,20,20);const tl=d.splitTextToSize(T(m.t),R-L);d.text(tl,L,y);y+=tl.length*9;d.setDrawColor(255,49,49);d.setLineWidth(1.2);d.line(L,y,R,y);y+=8;para(T(m.d),11,"normal",[70,70,70],6);
+  m.l.forEach((l,j)=>{if(j>0){np()}else y+=4;d.setFont("helvetica","bold");d.setFontSize(16);d.setTextColor(20,20,20);const lt=d.splitTextToSize(mi(m)+"."+(j+1)+" "+T(l.t),R-L);need(lt.length*7+4);d.text(lt,L,y);y+=lt.length*7+3;lessonBody(l)})};
+ const toc=items=>{np();d.setFont("helvetica","bold");d.setFontSize(20);d.setTextColor(20,20,20);d.text(T("Contenido"),L,y);y+=12;items.forEach(t=>para(t,11,"normal",[40,40,40],1.5))};
+ const glossary=(title)=>{np();d.setFont("helvetica","bold");d.setFontSize(20);d.setTextColor(20,20,20);d.text(title,L,y);y+=12;GLOS.forEach(g=>{const raw="⟦1⟧"+g[0]+"⟦/1⟧. "+g[1],tt=T(raw),mm=tt.match(/⟦1⟧([\s\S]*?)⟦\/1⟧\.?\s*([\s\S]*)/),term=mm?mm[1]:g[0],def=mm?mm[2]:g[1];d.setFontSize(10);const lines=d.splitTextToSize(term+". "+def,R-L);need(lines.length*4.4+2);d.setFont("helvetica","bold");d.setTextColor(20,20,20);d.text(term+".",L,y);const tw=d.getTextWidth(term+". ");d.setFont("helvetica","normal");d.setTextColor(40,40,40);const first=d.splitTextToSize(def,R-L-tw),rem=def.slice((first[0]||"").length).trim();jt(first[0]||"",L+tw,y,R-L-tw,!rem);y+=4.4;const rest=rem?d.splitTextToSize(rem,R-L):[];rest.forEach((ln,i)=>{if(!ln)return;need(4.4);jt(ln,L,y,R-L,i===rest.length-1);y+=4.4});if(g[2]){need(4.2);d.setFontSize(8.5);d.setTextColor(200,25,25);d.textWithLink(g[2],L,y,{url:g[2]});y+=4.2}y+=2})};
+ const biblio=()=>{np();d.setFont("helvetica","bold");d.setFontSize(20);d.setTextColor(20,20,20);d.text(T("Bibliografía y fuentes oficiales"),L,y);y+=10;para(T("Comprueba siempre la versión vigente de cada documento."),10,"italic",[90,90,90],4);BIB.forEach(([s,items])=>{need(12);para(T(s),12.5,"bold",[200,25,25],1.5);items.forEach(([t,u,ds])=>{para(T(t),10.5,"bold",[20,20,20],0.5);para(T(ds),10,"normal",[60,60,60],0.5);para(u,9,"normal",[200,25,25],2.5)})})};
+ if(name==="glosario"){cover(T("Glosario de términos"),T("Términos y siglas de la inteligencia artificial en la industria farmacéutica."));glossary(T("Glosario"))}
+ else if(name==="curso-completo"){cover(T("Programa Avanzado en IA para la Industria Farmacéutica"),T("Curso completo: diez módulos de formación, glosario y bibliografía oficial."));toc(M.map(m=>mi(m)+". "+T(m.t)).concat([T("Glosario"),T("Bibliografía y fuentes oficiales")]));M.forEach(module);glossary(T("Glosario"));biblio()}
+ else{const m=M.find(x=>x.id===name);cover(T("Módulo")+" "+mi(m)+". "+T(m.t),T(m.d));toc(m.l.map((l,j)=>mi(m)+"."+(j+1)+" "+T(l.t)));module(m)}
+ const n=d.getNumberOfPages(),foot=T("© 2026 NexoraX Campus IA Pharma. Todos los derechos reservados.");for(let p=2;p<=n;p++){d.setPage(p);d.setFont("helvetica","normal");d.setFontSize(8);d.setTextColor(130,130,130);d.text(foot+"  ·  "+p+" / "+n,W/2,289,{align:"center"})}
+ return d.output("blob")}
+
 addEventListener("hashchange",()=>{render();scrollTo(0,0)});
+{const tg=$("sideTg"),w=document.querySelector(".wrap"),setSb=c=>{w.classList.toggle("nosb",c);tg.setAttribute("aria-pressed",c);const lb=c?"Mostrar el menú lateral":"Ocultar el menú lateral";tg.setAttribute("aria-label",T(lb));tg.title=T(lb);try{localStorage.setItem("campus-sb",c?"1":"0")}catch(e){}};let c0=false;try{c0=localStorage.getItem("campus-sb")==="1"}catch(e){}setSb(c0);tg.addEventListener("click",()=>setSb(!w.classList.contains("nosb")))}
+{const th=$("thTg"),apply=l=>{const r=document.documentElement;if(l)r.dataset.theme="light";else delete r.dataset.theme;const lb=l?"Cambiar a modo oscuro":"Cambiar a modo claro";th.setAttribute("aria-label",T(lb));th.title=T(lb);th.setAttribute("aria-pressed",l);try{localStorage.setItem("campus-theme",l?"light":"dark")}catch(e){}};apply(document.documentElement.dataset.theme==="light");th.addEventListener("click",()=>apply(document.documentElement.dataset.theme!=="light"))}
 $("menuBtn").addEventListener("click",()=>{const o=$("side").classList.toggle("open");$("menuBtn").setAttribute("aria-expanded",o)});
 $("main").addEventListener("click",e=>{
  const f=e.target.closest("[data-fav]");if(f){const k=f.dataset.fav;if(S.fav[k])delete S.fav[k];else S.fav[k]=true;save();
   if((location.hash||"").slice(1)==="favoritos")render();else{f.classList.toggle("on",!!S.fav[k]);f.setAttribute("aria-pressed",!!S.fav[k]);f.setAttribute("aria-label",S.fav[k]?"Quitar de favoritos":"Añadir a favoritos")}
   toast(S.fav[k]?"Añadido a favoritos":"Quitado de favoritos");return}
+ const py=e.target.closest("[data-py]");if(py){const fg=py.closest(".fig"),i=py.dataset.py,was=py.classList.contains("on");fg.querySelectorAll("[data-py]").forEach(x=>{x.classList.remove("on");x.setAttribute("aria-expanded","false")});fg.querySelectorAll(".pyd").forEach(x=>x.classList.toggle("on",!was&&x.dataset.pyd===i));fg.querySelector(".pyp").classList.toggle("sel",!was);if(!was){py.classList.add("on");py.setAttribute("aria-expanded","true")}return}
+ if(e.target.closest("#certPdf")){certPdf(e.target.closest("#certPdf"));return}
  const p=e.target.closest("[data-pdf]");if(p){pdf(p.dataset.pdf,p);return}
  const b=e.target.closest("#mark");if(b){const id=b.dataset.id;if(S.read[id]){delete S.read[id];save();render();return}S.read[id]=true;save();
   for(const m of M){const j=m.l.findIndex(l=>l.id===id);if(j>=0){location.hash=m.l[j+1]?m.l[j+1].id:m.id+"-test";return}}return}
- if(e.target.closest("#retry")){const m=M.find(x=>x.id===cur.m);newTest(m);$("main").innerHTML=test(m);scrollTo(0,0)}
+ if(e.target.closest("#retry")){const m=M.find(x=>x.id===cur.m);newTest(m);$("main").innerHTML=test(m);scrollTo(0,0);translateView()}
 });
-$("main").addEventListener("input",e=>{if(e.target.id==="gsearch"){gq=e.target.value;$("glist").innerHTML=glist()}});
+$("main").addEventListener("input",e=>{if(e.target.id==="gsearch"){gq=e.target.value;$("glist").innerHTML=glist();translateView()}if(e.target.dataset&&e.target.dataset.note){S.notes=S.notes||{};const v=e.target.value;if(v.trim())S.notes[e.target.dataset.note]=v;else delete S.notes[e.target.dataset.note];save();const st=$("noteSt");if(st){st.textContent=T("Guardado");clearTimeout(st._t);st._t=setTimeout(()=>st.textContent="",1500)}}if(e.target.id==="certName"){S.name=e.target.value;$("certNameOut").textContent=S.name.trim()||T("Tu nombre");save()}});
 $("main").addEventListener("change",e=>{
  const t=e.target;
  if(t.name&&t.name[0]==="q"&&cur){cur.ans[+t.name.slice(1)]=+t.value;const c=$("cnt");if(c)c.textContent=Object.keys(cur.ans).length+"/"+N+" respondidas"}
@@ -2368,17 +2769,18 @@ $("main").addEventListener("submit",e=>{
  if(miss>0){const c=$("cnt");if(c)c.textContent=`Te faltan ${miss} preguntas por responder`;return}
  cur.done=true;const ok=cur.qs.filter(x=>cur.ans[x.qi]===B[x.qi].a).length,p=Math.round(ok/N*100),prev=S.tests[m.id];
  S.tests[m.id]={best:Math.max(p,prev?.best||0),passed:(prev?.passed)||p>=PASS,last:p,at:new Date().toLocaleDateString("es-ES"),set:cur.qs.map(x=>x.qi)};save();
- $("main").innerHTML=test(m);side(m.id+"-test");scrollTo(0,0);
+ $("main").innerHTML=test(m);side(m.id+"-test");scrollTo(0,0);translateView();
 });
 
 const H=window.claude?.hot;
 H?.snapshot?.(()=>({cur}));
 loadLocal();
+{const tb=$("tabs");if(tb)tb.dataset.orig=tb.innerHTML;const br=document.querySelector(".brand");if(br)br.dataset.orig=br.innerHTML;const ft=document.querySelector(".foot");if(ft)ft.dataset.orig=ft.innerHTML;const sel=$("lang");if(sel){sel.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${n}</option>`).join("");sel.addEventListener("change",()=>setLang(sel.value))}LANG=S.lang&&isReady(S.lang)?S.lang:(window.claude?"es":(S.lang||"es"));loadTR(LANG);document.documentElement.lang=LANG;if(sel)sel.value=LANG;if(LANG!=="es"&&!window.claude)gtFallback(LANG)}
 const boot=d=>{if(d&&d.cur)cur=d.cur;render()};
 if(H?.ready)H.ready(boot);else boot(window.claude?.hot?.data??{});
 
 (async()=>{try{
- const use=window.claude?.use;if(!use)return;const db=await use("db");if(!db)return;
+ const use=window.claude?.use;if(!use)return;const db=await use("db");if(!db)return;DB=db;
  ref=db.doc("progreso/yolanda");
  const snap=await ref.get();
  if(snap.exists){merge(snap.data());try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(!cur||!Object.keys(cur.ans||{}).length)render();else side((location.hash||"#inicio").slice(1))}

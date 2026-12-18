@@ -113,7 +113,8 @@ const BIB=[
 ["EMA: Agencia Europea de Medicamentos","https://www.ema.europa.eu/en/homepage","Portal oficial con guías, EPAR y comités."],
 ["AEMPS: Agencia Española de Medicamentos","https://www.aemps.gob.es","Agencia española: autorizaciones, ensayos, farmacovigilancia."],
 ["FDA: guías de medicamentos","https://www.fda.gov/drugs/guidance-compliance-regulatory-information/guidances-drugs","Buscador de guías de la agencia de EE. UU."],
-["ICH: guías armonizadas","https://www.ich.org","Todas las guías Q, S, E y M, de descarga gratuita."]
+["ICH: guías armonizadas","https://www.ich.org","Todas las guías Q, S, E y M, de descarga gratuita."],
+["Ministerio de Sanidad: financiación de medicamentos innovadores en España","https://www.sanidad.gob.es/areas/farmacia/publicaciones/docs/Informe_Nov26_final.pdf","Informe de noviembre de 2026 con los plazos de acceso a nuevos medicamentos (módulo 0)."]
 ]],
 ["Inteligencia artificial y regulación",[
 ["EMA: documento de reflexión sobre IA en el ciclo de vida del medicamento","https://www.ema.europa.eu/use-artificial-intelligence-ai-medicinal-product-lifecycle","Publicado en septiembre de 2024 (módulo 7)."],
@@ -160,4 +161,6 @@ const BIB=[
 ["EMA: buscador de medicamentos y EPAR","https://www.ema.europa.eu/en/medicines","Informes públicos de evaluación."]
 ]]
 ];
+const GLINK={"AEMPS": "https://www.aemps.gob.es", "ADaM": "https://www.cdisc.org/standards", "SDTM": "https://www.cdisc.org/standards", "CDASH": "https://www.cdisc.org/standards", "CDISC": "https://www.cdisc.org/standards", "Anexo 11": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en", "Anexo 22": "https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en", "CHMP": "https://www.ema.europa.eu/en/committees/committee-medicinal-products-human-use-chmp", "PRAC": "https://www.ema.europa.eu/en/committees/pharmacovigilance-risk-assessment-committee-prac", "CTIS": "https://euclinicaltrials.eu", "DARWIN EU": "https://www.ema.europa.eu/en/about-us/how-we-work/big-data/real-world-evidence/data-analysis-real-world-interrogation-network-darwin-eu", "EMA": "https://www.ema.europa.eu/en/homepage", "EPAR": "https://www.ema.europa.eu/en/medicines", "EudraLex": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en", "EudraVigilance": "https://www.adrreports.eu", "FDA": "https://www.fda.gov", "FHIR": "https://hl7.org/fhir/", "GAMP 5": "https://ispe.org/publications/guidance-documents/gamp-5-guide-2nd-edition", "GVP": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/pharmacovigilance-post-authorisation/good-pharmacovigilance-practices-gvp", "ICH": "https://www.ich.org", "E2B(R3)": "https://www.ich.org", "ISO/IEC 27001": "https://www.iso.org/standard/27001", "MDR": "https://eur-lex.europa.eu/eli/reg/2017/745/oj", "MedDRA": "https://www.meddra.org", "NIS2": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj", "OMOP": "https://ohdsi.github.io/TheBookOfOhdsi/", "Reglamento de IA": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", "EHDS": "https://eur-lex.europa.eu/eli/reg/2025/327/oj", "WHODrug": "https://who-umc.org/whodrug/"};
+GLOS.forEach(g=>{if(GLINK[g[0]])g[2]=GLINK[g[0]]});
 GLOS.sort((a,b)=>a[0].localeCompare(b[0],"es"));
